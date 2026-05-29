@@ -8,7 +8,9 @@ This is the answer-level counterpart to `sl-automations`, which captures solutio
 
 ## Architecture
 
-See `architecture.mermaid` for the system diagram. Lucid version: https://lucid.app/lucidchart/c23c9b85-330a-4fed-8d19-5e36812ddbf3/view
+See `architecture.mermaid` for the system diagram. Lucid versions:
+- Architecture flow: https://lucid.app/lucidchart/a71fdc77-ee79-4bc7-9d1b-dc61237e9a22/view
+- Repo structure reference (tree + legend + inventory + rules): https://lucid.app/lucidchart/356259cf-2a50-4e1e-bdf1-56ae649d8daa/view
 
 ## Structure
 
