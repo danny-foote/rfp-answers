@@ -120,7 +120,10 @@ def cmd_write(args):
         hm[name.upper()] = col
         return col
 
-    ans_col = hm.get("ANSWER") or hm.get("RESPONSE") or ensure_col("Answer")
+    if meta.get("answer_col"):
+        ans_col = col_to_idx(meta["answer_col"], hm)
+    else:
+        ans_col = hm.get("ANSWER") or hm.get("RESPONSE") or hm.get("VENDOR RESPONSE") or ensure_col("Answer")
     status_col = ensure_col("Status")
     source_col = ensure_col("Source")
 

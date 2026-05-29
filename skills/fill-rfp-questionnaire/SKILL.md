@@ -20,13 +20,21 @@ The archive lives in the `rfp-answers` repo, normally mounted under `~/Documents
 
 ## How to run
 
+### Step 1: Confirm inputs (always ask for the RFP)
+
+Before doing anything else, confirm what was provided. The questionnaire is required; the surrounding RFP/RFI document is not, but it materially improves tailoring, so **always ask for it explicitly**:
+
+> "Is there an RFP/RFI document beyond this questionnaire? It lets me tailor answers to the actual scope, evaluation criteria, incumbent vendors, and timeline. If not, I'll build the context brief from the questionnaire alone and note that in the output."
+
+Only proceed without the RFP once the user confirms there isn't one (or to proceed anyway). When the skill runs without the RFP, state that clearly in the Step 4 hand-off summary so the reviewer knows the answers were built from the questionnaire alone.
+
 ### Stage 0: Comprehend the RFP first
 
-Before answering anything, read the RFP and build a context brief held in memory (do not save it). Follow the shared procedure in `sl-automations/knowledge/rfp-comprehension.md` (the sibling repo, also under `GitHub/`): classify the engagement archetype, extract key signals, and produce the brief — client name, client type, industry, the core ask, primary archetype, named technologies, constraints, evaluation criteria, and tone.
+With inputs confirmed, build a context brief held in memory (do not save it). Follow the shared procedure in `sl-automations/knowledge/rfp-comprehension.md` (the sibling repo, also under `GitHub/`): classify the engagement archetype, extract key signals, and produce the brief — client name, client type, industry, the core ask, primary archetype, named technologies, constraints, evaluation criteria, and tone.
 
 This brief governs every answer below: correct client name, RFP-appropriate framing, and answers that reflect the broader ask rather than generic library text. If the RFP was not provided, build as much of the brief as the questionnaire allows and flag the limitation.
 
-### Step 1: Read the questions
+### Step 2: Read the questions
 
 ```bash
 python3 <RFP_ANSWERS_ROOT>/skills/fill-rfp-questionnaire/fill_questionnaire.py read \
@@ -35,7 +43,7 @@ python3 <RFP_ANSWERS_ROOT>/skills/fill-rfp-questionnaire/fill_questionnaire.py r
 
 The script auto-detects the question column; override with flags if needed. Inspect `questions.json` to confirm the questions were picked up correctly.
 
-### Step 2: Answer each question against the archive
+### Step 3: Answer each question against the archive
 
 For each question:
 
@@ -49,14 +57,16 @@ For each question:
 Assemble an answers JSON:
 
 ```json
-{"sheet": "<from questions.json>", "header_row": <n>, "question_col": <n>,
+{"sheet": "<from questions.json>", "header_row": <n>, "question_col": <n>, "answer_col": "<existing answer column name, if any>",
  "answers": [
    {"row": 5, "answer": "...", "status": "verbatim", "source": "Shake Shack RFP"},
    {"row": 6, "answer": "...", "status": "review", "source": ""}
  ]}
 ```
 
-### Step 3: Write the completed questionnaire
+`answer_col` is optional: set it to the questionnaire's existing answer column (e.g. "Vendor Response") to fill that column in place; omit it to add a new "Answer" column.
+
+### Step 4: Write the completed questionnaire
 
 ```bash
 python3 <RFP_ANSWERS_ROOT>/skills/fill-rfp-questionnaire/fill_questionnaire.py write \
@@ -65,9 +75,9 @@ python3 <RFP_ANSWERS_ROOT>/skills/fill-rfp-questionnaire/fill_questionnaire.py w
 
 This writes a copy of the questionnaire with the answers, plus a `Status` column (`verbatim`/`drafted`/`review`) and a separate `Source` column so a reviewer sees certainty and provenance at a glance.
 
-### Step 4: Hand off for review
+### Step 5: Hand off for review
 
-Save the output to the outputs folder and present it. Summarize: how many answered verbatim vs. drafted vs. review, and which questions most need a human (the `review` ones). Remind the reviewer that every answer is a first draft.
+Save the output to the outputs folder and present it. Summarize: how many answered verbatim vs. drafted vs. review, and which questions most need a human (the `review` ones). If no RFP was provided, state that the answers were built from the questionnaire alone. Remind the reviewer that every answer is a first draft.
 
 ## Principles
 
