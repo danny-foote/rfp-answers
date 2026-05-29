@@ -1,0 +1,43 @@
+{
+  "_comment": "Reviewable, editable mapping of spreadsheet labels to archive files. Edit this to add or re-route competencies. 'competency_labels' maps values found in a master-tab Competency column. 'tab_names' maps per-competency worksheet tab names. Anything not found here routes to competencies/_review.md.",
+  "competency_labels": {
+    "Technology": "technology.md",
+    "technology": "technology.md",
+    "Project Management": "project-management.md",
+    "About Bounteous": "about-bounteous.md",
+    "Analytics": "analytics.md",
+    "Growth Marketing": "growth-marketing.md",
+    "Legal/Security": "legal-security.md",
+    "Legal": "legal-security.md",
+    "Legal / Security": "legal-security.md",
+    "QA": "quality-assurance.md",
+    "Commerce": "commerce.md",
+    "Experience Design": "experience-design.md",
+    "Strategy": "strategy.md"
+  },
+  "tab_names": {
+    "About Bounteous + Experience": "about-bounteous.md",
+    "Analytics": "analytics.md",
+    "Commerce": "commerce.md",
+    "Experience Design": "experience-design.md",
+    "LegalSecurity": "legal-security.md",
+    "Growth Marketing": "growth-marketing.md",
+    "QA": "quality-assurance.md",
+    "Strategy": "strategy.md",
+    "Technology": "technology.md",
+    "Project Management": "project-management.md"
+  },
+  "competency_titles": {
+    "technology.md": "Technology",
+    "project-management.md": "Project Management",
+    "about-bounteous.md": "About Bounteous + Experience",
+    "analytics.md": "Analytics",
+    "growth-marketing.md": "Growth Marketing",
+    "legal-security.md": "Legal / Security",
+    "quality-assurance.md": "Quality Assurance",
+    "commerce.md": "Commerce",
+    "experience-design.md": "Experience Design",
+    "strategy.md": "Strategy",
+    "_review.md": "Needs Review (unmapped competency labels)"
+  }
+}
