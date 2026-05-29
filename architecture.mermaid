@@ -1,0 +1,87 @@
+graph LR
+
+    %% ── INPUTS ──────────────────────────────────────────────────────────────
+    subgraph INPUTS["Inputs"]
+        I1["Seed pilot spreadsheet\n(initial load)"]
+        I2["Completed RFP questionnaire"]
+        I3["Blank client RFP questionnaire"]
+        I4["RFP / RFI document\n(optional - improves tailoring)"]
+    end
+
+    %% ── SKILLS (runtime) ────────────────────────────────────────────────────
+    subgraph SKILLS["Skills (installed in Cowork)"]
+        S1["questionnaire-to-rfp-answers\nload / update archive\n(dedup by question identity)"]
+        S2["fill-rfp-questionnaire\nStage 0 comprehend RFP,\nthen draft + tailor each answer"]
+    end
+
+    %% ── SHARED ──────────────────────────────────────────────────────────────
+    subgraph SHARED["sl-automations repo (shared)"]
+        SH1["knowledge/rfp-comprehension.md"]
+    end
+
+    %% ── REPO ────────────────────────────────────────────────────────────────
+    subgraph REPO["rfp-answers - Git repo (local-only, no remote)"]
+        F1["README.md"]
+        F2["CHANGELOG.md"]
+        F3[".gitignore"]
+
+        subgraph COMP["competencies/ (10 files)"]
+            C1["technology - legal-security -\nproject-management - analytics - commerce"]
+            C2["experience-design - growth-marketing -\nquality-assurance - strategy - about-bounteous"]
+        end
+
+        subgraph REF["reference/ (static facts, injected directly)"]
+            R1["company-information.md"]
+            R2["team-roles.md"]
+        end
+
+        subgraph SK["skills/"]
+            subgraph SK1["questionnaire-to-rfp-answers/"]
+                Q1["SKILL.md\nREADME.md\nextract_qa.py\nlabel_map.json\n.skill package"]
+            end
+            subgraph SK2["fill-rfp-questionnaire/"]
+                Q2["SKILL.md\nfill_questionnaire.py\n.skill package"]
+            end
+        end
+    end
+
+    %% ── OUTPUTS ─────────────────────────────────────────────────────────────
+    subgraph OUTPUTS["Outputs"]
+        O1["Filled questionnaire (.xlsx)\nwith Status + Source columns"]
+        O2["Updated archive committed to git"]
+    end
+
+    %% ── FLOWS ───────────────────────────────────────────────────────────────
+    I1 --> S1
+    I2 --> S1
+    I3 --> S2
+    I4 -. optional .-> S2
+
+    S1 -- "writes entries" --> COMP
+    S1 -- "writes facts" --> REF
+    COMP -- "reads" --> S2
+    REF -- "reads" --> S2
+    SH1 -- "Stage 0 reads" --> S2
+
+    S2 --> O1
+    S1 -- "commit" --> O2
+
+    SK1 -. "installed from" .-> S1
+    SK2 -. "installed from" .-> S2
+
+    %% ── STYLES ──────────────────────────────────────────────────────────────
+    classDef skill fill:#33139F,stroke:#33139F,color:#fff
+    classDef input fill:#F2F2FF,stroke:#33139F,color:#080239
+    classDef output fill:#F2F2FF,stroke:#853EFF,color:#080239
+    classDef comp fill:#0B111C,stroke:#34B4FF,color:#34B4FF
+    classDef ref fill:#0B111C,stroke:#853EFF,color:#853EFF
+    classDef file fill:#FFFFFF,stroke:#33139F,color:#080239
+    classDef shared fill:#853EFF,stroke:#853EFF,color:#fff
+
+    class S1,S2 skill
+    class I1,I2,I3,I4 input
+    class O1,O2 output
+    class C1,C2 comp
+    class R1,R2 ref
+    class F1,F2,F3,Q1,Q2 file
+    class SH1 shared

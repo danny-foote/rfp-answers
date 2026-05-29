@@ -6,6 +6,10 @@ Many RFPs are (or include) a spreadsheet of questions a client wants answered â€
 
 This is the answer-level counterpart to `sl-automations`, which captures solution-level records of past engagements.
 
+## Architecture
+
+See `architecture.mermaid` for the system diagram. Lucid version: https://lucid.app/lucidchart/c23c9b85-330a-4fed-8d19-5e36812ddbf3/view
+
 ## Structure
 
 ```
