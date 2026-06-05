@@ -83,9 +83,19 @@ When merging a new questionnaire, classify each incoming question against existi
 
 `last_updated` is a review signal for stale facts (e.g. "As of January 2022, 8 apps"), never an automatic trigger to overwrite.
 
-### Step 5: Report and commit
+### Step 5: Regenerate the index
 
-Report the loader's summary (questions read, tab-only unioned, totals per file, any unmapped labels). Then commit to the local repo:
+The archive has a compact catalog at `INDEX.md` (repo root) that the `fill-rfp-questionnaire` skill reads first to shortlist matching questions before opening any competency file. It must be regenerated after every load so it never goes stale. Run:
+
+```bash
+python3 <REPO_ROOT>/skills/questionnaire-to-rfp-answers/build_index.py
+```
+
+The script is deterministic — it rescans every `competencies/*.md` file and rewrites `INDEX.md` with one line per question (question · category · source · last_updated), grouped by competency. Do not edit `INDEX.md` by hand. Confirm it printed the new question total.
+
+### Step 6: Report and commit
+
+Report the loader's summary (questions read, tab-only unioned, totals per file, any unmapped labels) and the new index total. Then commit to the local repo:
 
 ```bash
 cd <REPO_ROOT> && git add -A && git commit -m "Load RFP answers from <source>"

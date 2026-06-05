@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-06-05
+
+- Added the archive index (`INDEX.md`) and its generator (`skills/questionnaire-to-rfp-answers/build_index.py`). The index is a compact catalog of all 680 questions (question · category · source · last_updated) grouped by competency, so `fill-rfp-questionnaire` can scan one small file to shortlist matches before opening any competency file. This keeps matching complete as the archive grows, rather than silently looking at only the first N results. Generator is deterministic — rescans `competencies/*.md`; excludes `reference/` (injected directly) and `_review.md`.
+- `questionnaire-to-rfp-answers` SKILL.md: new Step 5 regenerates `INDEX.md` after every load (commit step renumbered to Step 6).
+- `fill-rfp-questionnaire` SKILL.md: Step 3 now reads `INDEX.md` first to shortlist candidate questions, then opens only the competency file(s) those candidates live in.
+
 ## 2026-05-29
 
 - Created the `rfp-answers` repo (local-only sibling to `sl-automations`).

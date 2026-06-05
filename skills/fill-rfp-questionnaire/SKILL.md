@@ -15,7 +15,8 @@ Take a blank client RFP question spreadsheet and fill it with first-draft answer
 ## Archive location
 
 The archive lives in the `rfp-answers` repo, normally mounted under `~/Documents/GitHub/rfp-answers/`:
-- `competencies/*.md` — capability answers, searched by similarity.
+- `INDEX.md` — a compact catalog of every question (question · category · source · last_updated), grouped by competency. Read this first to shortlist matches; it points to which competency file each answer lives in.
+- `competencies/*.md` — capability answers, searched by similarity. Open only the file(s) the index points you to.
 - `reference/company-information.md` and `reference/team-roles.md` — static facts, injected directly (not similarity-matched).
 
 ## How to run
@@ -45,10 +46,12 @@ The script auto-detects the question column; override with flags if needed. Insp
 
 ### Step 3: Answer each question against the archive
 
+First, read `INDEX.md` (repo root) once — the full catalog of every archived question, grouped by competency. It is small enough to hold all candidate questions in view at once, which keeps matching complete as the archive grows. Use it to shortlist, per incoming question, the few archived questions that look closest, noting which competency file each lives in. Then open only those file(s) to read full answers — never read every competency file up front.
+
 For each question:
 
 1. **Static fact?** If the question asks for a company fact (address, incorporation, years in business, contact, certifications) or a team-role description, answer it directly from `reference/`. These are high confidence.
-2. **Otherwise, search the competency files** for the closest matching entries. Read the relevant competency file(s) — pick by topic (a testing question → `quality-assurance.md`, a hosting question → `technology.md`), and search across files when the topic is cross-cutting.
+2. **Otherwise, use the index shortlist.** Open the competency file(s) the shortlisted questions live in and read their full answers. The index already points you to the right files; search across files when a topic is cross-cutting and the index shows candidates in more than one.
 3. **Compute match confidence** (internal, never stored): how well the archive entry fits the question, weighing semantic match, freshness (`last_updated`), and provenance (`source`). This is the only place the word "confidence" applies.
 4. **Always draft a best-effort answer.** A strong match is reused near-verbatim; weaker matches are synthesized from related entries.
 5. **Tailor every answer using the Stage 0 brief**: insert the correct client name, drop clauses irrelevant to this RFP, match the framing and tone. Watch for stale facts flagged by an old `last_updated` and update or flag them.
