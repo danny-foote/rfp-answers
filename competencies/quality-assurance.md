@@ -438,3 +438,21 @@ March 2023
 Yes. Our QA function helps design and control the development process in a way that prevents critical issues throughout the product development lifecycle. The level of complexity, amount, and the order of QA activities may vary from project to project, depending heavily on the scope and nature of the work.
 
 Test automation is the practice of running tests automatically, managing test data, and utilizing results to improve software quality. The purpose is to reduce time, effort, and money that’s involved with testing over the course of a project. Our team can build a custom automation solution and tests to fit the project's needs. Additionally, we can build the solution using a technology that is familiar to you, or expand upon an existing framework. We can design and create an automation strategy, recommend automation tools, or maintain a framework post go-live to supplement any automation needs. Our offers typically fall under functional, visual, analytics, or API testing.
+
+---
+
+### What is Bounteous's approach to DevOps, QA, and release engineering — covering test automation, release cadence, monitoring, incident response, and how this maturity is reflected in estimates?
+- category: Quality Assurance / DevOps
+- source: Five Guys eCommerce RFP 2026
+- last_updated: 2026-06-25
+- links:
+
+Test automation coverage: today's baseline on legacy engagements is zero automated test coverage — complete reliance on manual QA. Target state: 100% unit test coverage from NomNom V5 at the API layer, automated integration, regression, and end-to-end suites generated and maintained with AI-assisted tooling (Arc). Target: 80%+ automated regression coverage within the first two sprints of each platform.
+
+Release cadence and gating: we recommend a regular monthly release cadence with defined sprint ceremonies. Every release goes through a gating model — CI pipeline enforces code quality thresholds (linting, coverage minimums, security scans via Snyk and SonarCloud), automated regression passes in staging, and a Go/No-Go review before production promotion. App store submission lead times for iOS and Android are built into the release calendar.
+
+Production monitoring and incident response: environments are monitored via CloudWatch, Sumo Logic, and ServiceNow for alerting. Defect intake is centralized through Jira with severity-based SLAs. P1 (severe revenue/business impact) — acknowledged within 30 minutes, resolved or mitigated within 4 hours. P2 (major revenue/business impact) — acknowledged within 1 hour, resolved within 6 hours. We follow an ITIL-aligned Major Incident Process with defined escalation tiers.
+
+Environment and deployment: infrastructure is managed as code (CloudFormation) with automated deployment pipelines via AWS CI/CD. Environments follow a standard promotion path: development → staging/QA → production. Branching uses a GitFlow-style model with branch protection rules. Deployments use rolling updates on AWS Lambda for zero-downtime releases. Release ownership sits with the delivery team — PDM coordinates release planning, tech lead and QA own Go/No-Go.
+
+Reflection in estimates: DevOps maturity means development estimates do not include meaningful DevOps, Cloud, or CI/CD work — infrastructure is built to be dynamic. Extensive automated testing and a unified codebase across all three platforms reduces QA cycle times materially, catching issues earlier in the development cycle rather than at the last mile.

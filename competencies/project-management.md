@@ -1518,3 +1518,17 @@ Our team relies on a variety of customer-specific monitoring tools, including Si
 
 These systems are configured and tuned to alert when performance criteria breach certain levels.
 While the above-mentioned monitoring and reporting solutions that Bounteous Managed Services employs are the same across many of our clients, implementation differs for each client-specific situation and strategy, and implementation is done in collaboration with the client and with a view toward delivering bottom-line value.
+
+---
+
+### What governance structure, decision-making forums, escalation mechanisms, and KPIs does Bounteous use to ensure transparency and accountability on an eCommerce program?
+- category: Project Management / Governance
+- source: Five Guys eCommerce RFP 2026
+- last_updated: 2026-06-25
+- links:
+
+Decision-making forums: we establish a tiered governance structure. Weekly — a delivery stand-up between Bounteous delivery leads and the client product owner to review sprint progress, unblock issues, and manage the backlog. Biweekly — a sprint review and demo with the broader stakeholder group to approve completed work and confirm upcoming priorities. Monthly — a top-to-top leadership check-in between Bounteous executive sponsorship and client leadership (CCO/digital leadership) to review program health, strategic alignment, and escalations.
+
+Approval steps and escalation: day-to-day decisions (story acceptance, design approval, scope clarifications) are handled within the sprint team. Scope changes that affect timeline or budget follow a defined change-control process — the delivery lead documents the impact, the client product owner approves or defers, and material changes are escalated to the monthly leadership forum. Escalations beyond the delivery team go to the Bounteous Account Director and then to VP-level leadership.
+
+KPIs and transparency: we track and report on three categories. Delivery KPIs — sprint velocity, story completion rate, backlog health, and release-on-time percentage. Quality KPIs — defect escape rate, automated test coverage, mean time to resolution by severity. Program KPIs — milestone completion against the 12-month plan, budget burn vs. forecast, and team utilization. These are reported in a weekly status summary and reviewed in detail at the biweekly sprint review. The monthly leadership check-in includes a program scorecard that rolls up delivery, quality, and program health into a single view. All project artifacts are visible to the client in shared tooling (Jira/Confluence) at all times.

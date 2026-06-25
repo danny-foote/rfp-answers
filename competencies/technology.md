@@ -2887,3 +2887,33 @@ Jan 2023
 - Category limits per store: Can be set in as added attribute to Restaurant and edited in NomNomAdmin; can be validated on basket modifications with custom Action by NomNomAPI.
 - Augmentation of menu with images: On Product level can be done natively in Olo (multiple sizes). Can be added with NomNom to Modifier level.
 - Changing text in emails (global, by channel, by device)):  While this should probably be re-evaluated for relevance, can be added as attribute to Restaurant in NomNomAdmin.
+
+---
+
+### What AI tools does Bounteous use across coding, testing, code review, documentation, and release support, and what productivity gains are reflected in estimates?
+- category: Technology / AI Tooling
+- source: Five Guys eCommerce RFP 2026
+- last_updated: 2026-06-25
+- links:
+
+Bounteous moves to an agentic software development lifecycle powered by Bounteous Arc (proprietary AI tooling). Current tooling: engineering uses Claude Code for code generation, refactoring, and inline documentation; QA uses AI-assisted test generation to produce unit, integration, and end-to-end tests from acceptance criteria and code diffs; code review is augmented with AI-powered static analysis (SonarCloud, ESLint) and automated PR summaries that flag risk areas for human reviewers; documentation — release notes, API references, runbooks — is drafted by AI agents and reviewed by engineers; ADA compliance uses Claude for on-demand scanning with CI/CD pipeline integration planned longer-term.
+
+On the Five Guys engagement specifically: AI-accelerated code migration during API v5 migration, front-end consolidation, automated component scaffolding from the NomNom Core design library, and AI-generated regression suites leveraging NomNom API v5's 100% unit test coverage as a baseline. We expect 30% productivity gains on migration and component build tasks, and those gains are reflected directly in estimates — the team model is smaller and more senior because velocity comes from agentic acceleration, not seat count.
+
+Guardrails: every AI-generated artifact (code, tests, documentation) goes through the same peer review and CI/CD gating as human-authored work. No AI output reaches production without human approval. Code quality thresholds are enforced in the pipeline (coverage minimums, linting rules, security scans via Snyk). AI-generated code is subject to the same branch protection and merge requirements. For privacy: no client code, customer data, or proprietary business logic is sent to public AI models — we use private instances and enterprise-tier tooling with data retention controls. Security scanning runs on every PR regardless of author.
+
+---
+
+### What is Bounteous's recommended front-end consolidation architecture, and what are the cost, speed, quality, and sequencing implications?
+- category: Technology / Architecture
+- source: Five Guys eCommerce RFP 2026
+- last_updated: 2026-06-25
+- links:
+
+Recommended architecture: consolidate separate iOS and Android native apps into a single hybrid codebase using Ionic/Capacitor on NomNom, alongside the existing NomNom web application, and upgrade to NomNom API V5. This gives the client one front-end codebase for mobile (with native device access via Capacitor) and a shared API layer that serves as a universal adapter between the front-end and all third-party platforms including loyalty, CRM, Olo, content, and data.
+
+Rationale: the current architecture requires every feature, fix, and integration to be built separately for web, iOS, and Android. NomNom API v4 lacks built-in integration modules. Upgrading to API v5 sets the foundation for rapid loyalty and CRM integration. Moving to NomNom hybrid apps allows all new features, changes, and integrations to be built once with no regrettable work. NomNom Core provides pre-built UX patterns covering common ordering, account, and loyalty flows — many backlog items map directly to existing Core patterns that can be configured rather than hand-built.
+
+Cost, speed, quality, and maintenance: this approach front-loads consolidation effort in the first 2–3 months. In return, backlog and loyalty work is built once instead of three times, QA runs against one codebase instead of three, and ongoing maintenance costs drop materially over a 12-month horizon and beyond. API v5's test coverage baseline and Arc-generated tests reduce the manual QA load.
+
+Sequence: Release 1 (approx. July–September) — hybrid app on NomNom Core, migration to V5, GA setup for web and apps, design of loyalty experience. Release 2 (October–November) — as many P1 backlog items as possible, dependent on loyalty/CRM/IDP integrations. Next milestone: loyalty screens. Mid-February pilot launch for new Loyalty Program.
