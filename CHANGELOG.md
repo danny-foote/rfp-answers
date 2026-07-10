@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-06-25
+
+- `questionnaire-to-rfp-answers` SKILL.md: expanded input support from spreadsheets-only to any format — PDF, DOCX, PPTX, and paired documents (RFP with questions + response with answers in separate files). New Step 1 detects which input pattern applies and routes accordingly; Steps 2–3 (loader script) are spreadsheet-only; Step 4 now includes a topic-to-competency classification table for document inputs where no tab name is available.
+- README.md: updated skill description and design decisions to reflect multi-format support.
+- architecture.mermaid: updated inputs subgraph to reflect PDF, DOCX, PPTX, and paired formats in addition to spreadsheets.
+- Loaded 4 new entries from the Five Guys eCommerce RFP 2026 (PDF RFP + PPTX response, paired): AI tooling and front-end consolidation to `technology.md`; DevOps/QA/release engineering to `quality-assurance.md`; governance and operating model to `project-management.md`. Index regenerated: 684 questions.
+
 ## 2026-06-05
 
 - Added the archive index (`INDEX.md`) and its generator (`skills/questionnaire-to-rfp-answers/build_index.py`). The index is a compact catalog of all 680 questions (question · category · source · last_updated) grouped by competency, so `fill-rfp-questionnaire` can scan one small file to shortlist matches before opening any competency file. This keeps matching complete as the archive grows, rather than silently looking at only the first N results. Generator is deterministic — rescans `competencies/*.md`; excludes `reference/` (injected directly) and `_review.md`.

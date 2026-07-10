@@ -1,11 +1,11 @@
 ---
 name: questionnaire-to-rfp-answers
-description: Load a completed RFP question-and-answer spreadsheet into the RFP Answers archive. Use whenever the team uploads a filled-out RFP questionnaire (a spreadsheet of questions Bounteous has already answered) to capture those answers for reuse. Triggers on phrases like "add this questionnaire to the RFP answers", "load these answers into the archive", "archive this RFP questionnaire", "update the RFP answers library", or whenever a spreadsheet of answered RFP questions is present. This is the counterpart to proposal-to-solution-archive — that skill captures how Bounteous built a solution; this one captures the questionnaire answers.
+description: Load completed RFP question-and-answer content into the RFP Answers archive. Accepts any combination of file formats — filled questionnaire spreadsheets (.xlsx, .xlsm), Word docs (.docx), PDFs, and PowerPoint decks (.pptx) — including a paired RFP document (questions) alongside a response deck or doc (answers). Use whenever the team uploads completed RFP materials to capture those answers for reuse. Triggers on phrases like "add this questionnaire to the RFP answers", "load these answers into the archive", "archive this RFP questionnaire", "update the RFP answers library", "add this RFP and response to the archive", or whenever answered RFP materials are present in any format. This is the counterpart to proposal-to-solution-archive — that skill captures how Bounteous built a solution; this one captures the questionnaire answers.
 ---
 
 # Questionnaire to RFP Answers
 
-Turn a completed RFP question-and-answer spreadsheet into structured entries in the RFP Answers archive. The archive is a library of vetted answers, organized by Bounteous competency, that the `fill-rfp-questionnaire` skill draws on to answer future RFP questionnaires.
+Turn completed RFP question-and-answer content — in any format — into structured entries in the RFP Answers archive. The archive is a library of vetted answers, organized by Bounteous competency, that the `fill-rfp-questionnaire` skill draws on to answer future RFP questionnaires.
 
 ## Operating principles
 
@@ -40,24 +40,42 @@ Each competency entry is a structured block:
 
 ## Inputs
 
-One or more RFP question spreadsheets. Two recognized shapes:
+This skill accepts multiple input formats and combinations:
 
-- **Seed / repository format** (the original pilot repository): a master "All Questions" tab with a Competency column, plus per-competency tabs, plus Company Information and Team Role Descriptions reference tabs.
-- **Single completed questionnaire**: a client's RFP question spreadsheet the team has filled in. Columns vary; identify the question, answer, and (if present) category and source columns.
+- **Filled questionnaire spreadsheet** (`.xlsx`, `.xlsm`): a client's RFP question spreadsheet the team has filled in, or the seed repository format (master "All Questions" tab + per-competency tabs). Questions and answers are in the same file.
+- **Single self-contained document** (`.pdf`, `.docx`, `.pptx`): a document that contains both questions and answers together — e.g., a completed Word questionnaire, or a response deck where each slide restates the question and then answers it.
+- **Paired documents — questions + answers in separate files**: the client's RFP (questions) in one file and Bounteous's response in another. Any combination of formats is valid: PDF RFP + PPTX response, DOCX RFP + DOCX response, etc. The skill reads both files, matches questions to answers, and writes the combined Q&A pairs into the archive.
+
+Multiple files can be uploaded in a single run. If the intent is ambiguous — e.g., two PDFs uploaded with no explanation — ask the user whether they are a pair (questions + answers) or independent self-contained documents.
 
 ## How to run
 
-### Step 1: Confirm the file and the mode
+### Step 1: Identify the input format and mode
 
-Confirm the uploaded spreadsheet. Determine whether this is the initial **seed** load of the repository or a **merge** of a newly completed questionnaire into an existing archive. If the archive's `competencies/` folder is empty, it is a seed load; otherwise it is a merge.
+Examine the uploaded files and determine which input pattern applies:
 
-Locate the `rfp-answers` repo root. It is normally mounted under `~/Documents/GitHub/rfp-answers/` (sibling to `sl-automations`). Confirm it exists before writing.
+**Spreadsheet input** → proceed to Step 2 (label mapping) then Step 3 (run the loader script).
 
-### Step 2: Review the label mapping
+**Single self-contained document (PDF / DOCX / PPTX)** → skip Steps 2–3. Use `markitdown` to extract the text, then identify Q&A pairs directly from the content. Questions and answers appear together — look for labeled sections, slide structures where the question is stated before the answer, or a clear Q&A layout. Proceed to Step 4 (dedup and write entries manually).
+
+**Paired documents (RFP + response)** → skip Steps 2–3. Use `markitdown` to read both files. From the RFP, extract the questions (look for "Narrative questions", "Response requirements", numbered question lists, or section prompts). From the response document, extract the answers (match by section heading, slide title, or question restatement). Pair each question with its answer. Proceed to Step 4 (dedup and write entries manually).
+
+In all cases, also determine whether this is an initial **seed** load (archive `competencies/` folder is empty) or a **merge** into an existing archive.
+
+Locate the `rfp-answers` repo root — normally mounted at `~/Documents/GitHub/rfp-answers/`. Confirm it exists before writing.
+
+Use `markitdown` to extract text from PDF, DOCX, and PPTX files:
+
+```bash
+pip install "markitdown[pptx,pdf,docx]" -q --break-system-packages
+python -m markitdown '<FILE_PATH>'
+```
+
+### Step 2: Review the label mapping (spreadsheet input only)
 
 Open `skills/questionnaire-to-rfp-answers/label_map.json`. It maps spreadsheet competency labels and tab names to archive files and is meant to be reviewed and edited. If the incoming spreadsheet uses competency labels not present in the map, either add them to the map (preferred, if the competency is real) or let them route to `competencies/_review.md` for a human to place.
 
-### Step 3: Run the loader
+### Step 3: Run the loader (spreadsheet input only)
 
 ```bash
 python3 <REPO_ROOT>/skills/questionnaire-to-rfp-answers/extract_qa.py '<SPREADSHEET_PATH>' '<REPO_ROOT>' --mode seed
@@ -70,9 +88,11 @@ The loader applies the agreed **load rule**:
 - The master tab is not complete — per-competency tabs can hold questions found in no other tab (the Experience Design tab is the known case). After the master tab, the loader unions in any question that appears only in a competency tab, using that tab's name as its competency.
 - Dedup is on normalized question text.
 
-### Step 4: Apply dedup decisions (merge mode)
+### Step 4: Apply dedup decisions and write entries
 
-When merging a new questionnaire, classify each incoming question against existing entries and act on the **tier**, not on a quality judgment:
+For spreadsheet input, the loader handles this automatically. For document and paired-document input, do this manually for each extracted Q&A pair.
+
+First, classify each question against existing entries in the target competency file and act on the **tier**:
 
 1. **Unrelated** (no close match) → append as a new block.
 2. **Related but distinct** (overlapping topic, different scope or a qualifier like "automated", "in healthcare") → **keep both**. Phrasing variety improves future matching; do not collapse.
@@ -82,6 +102,23 @@ When merging a new questionnaire, classify each incoming question against existi
    - The answers **conflict** on a fact (different numbers or claims) → do **not** auto-resolve. Write both versions to `competencies/_review.md` for a human.
 
 `last_updated` is a review signal for stale facts (e.g. "As of January 2022, 8 apps"), never an automatic trigger to overwrite.
+
+**Classifying questions to competency files** (for document input, where no tab name is available): use judgment based on the question topic. Common mappings:
+
+| Topic area | Competency file |
+|---|---|
+| AI tooling, infrastructure, platforms, architecture, DevOps environment | `technology.md` |
+| Testing, QA, release engineering, defect management | `quality-assurance.md` |
+| Governance, project ceremonies, KPIs, reporting, escalation | `project-management.md` |
+| Pricing, rates, change control, commercial terms | `strategy.md` |
+| Analytics, attribution, measurement, dashboards | `analytics.md` |
+| Loyalty, ordering, eCommerce, platform integrations | `commerce.md` |
+| UX, design, accessibility, research | `experience-design.md` |
+| Growth, SEO, paid, CRM campaigns | `growth-marketing.md` |
+| Security, compliance, privacy, legal | `legal-security.md` |
+| Company background, credentials, certifications, team bios | `about-bounteous.md` |
+
+When a question spans multiple competencies, place it in the most specific one and note the overlap in the entry body.
 
 ### Step 5: Regenerate the index
 
@@ -95,7 +132,7 @@ The script is deterministic — it rescans every `competencies/*.md` file and re
 
 ### Step 6: Report and commit
 
-Report the loader's summary (questions read, tab-only unioned, totals per file, any unmapped labels) and the new index total. Then commit to the local repo:
+Report the summary: questions read, how they were extracted (spreadsheet / document / paired), totals per competency file, any unmapped or routed-to-review entries, and the new index total. Then commit to the local repo:
 
 ```bash
 cd <REPO_ROOT> && git add -A && git commit -m "Load RFP answers from <source>"
@@ -103,6 +140,8 @@ cd <REPO_ROOT> && git add -A && git commit -m "Load RFP answers from <source>"
 
 Never push — this repo is local-only.
 
-## Reference tabs
+## Reference tabs (spreadsheet input)
 
-Company Information and Team Role Descriptions are written to `reference/` files, not competency files. They are static facts the fill skill injects directly rather than similarity-matching. The loader handles them automatically.
+Company Information and Team Role Descriptions tabs in seed spreadsheets are written to `reference/` files, not competency files. They are static facts the fill skill injects directly rather than similarity-matching. The loader handles them automatically.
+
+For document input, if the source contains static company facts (address, headcount, certifications), write those to `reference/company-information.md` rather than a competency file.
