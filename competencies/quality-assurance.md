@@ -1,6 +1,6 @@
 # Quality Assurance
 
-_29 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
+_50 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
 
 ### Describe your testing capabilities, particularly for automation and across form factors.
 - category: Capabilities
@@ -107,6 +107,9 @@ There are multiple considerations that will allow us to measure our overall qual
 ### Define quality standards and quality assurance objective?
 - category: Standards
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -118,6 +121,9 @@ We demonstrate this capability on all of our work, no matter the size or scope o
 ### When risks are identified and how the mitigation plan is put together?
 - category: Risks
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -133,6 +139,9 @@ This capability we adhere to on all of our project work, including our work on K
 ### Describe the test strategy / approach and procedures that will be followed
 - category: Testing
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -169,6 +178,9 @@ This is a core capability we do on all of our project work
 ### How tool selection for automating mobile app done?
 - category: Tools
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -190,6 +202,9 @@ This is a core capability we do on all of our project work where automation is n
 ### How tool selection for automating API done?
 - category: Tools
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -208,6 +223,9 @@ This is a core capability we do on all of our project work where automation is n
 ### Based on what criteria Scripts are automated for APP and API
 - category: Scripts
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -222,6 +240,9 @@ This is a core capability we do on all of our project work where automation is n
 ### How is a regression suite and test cases for ongoing sprint maintained?
 - category: Sprint Maintenence
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -237,6 +258,9 @@ This is a core capability we do on all of our project work where automation is n
 ### What are the different types of testing that will be taken care of ?
 - category: Testing
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -255,6 +279,9 @@ This is a core capability we do on all of our project work
 ### When Test condition are documented, what QA best practices are followed?
 - category: Testing
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -269,6 +296,9 @@ This is a core capability we do on all of our project work
 ### What are the plan for test data management?
 - category: Test Data
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -285,6 +315,9 @@ This is a core capability we do on all of our project work
 ### How are test cases reviewed before the execution begins?
 - category: Testing
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -298,6 +331,9 @@ This is a core capability we do on all of our project work
 ### How many test execution cycles will be there?
 - category: Testing
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -310,6 +346,9 @@ This is a core capability we do on all of our project work
 ### How is defect management and reporting done?
 - category: Defect Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -325,6 +364,9 @@ This is a core capability we do on all of our project work
 ### How is test result reporting done?
 - category: Testing
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -338,6 +380,9 @@ This is a core capability we do on all of our project work
 ### What is the criteria for testing confirmation and on which testing it is complete?
 - category: Testing
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -352,6 +397,9 @@ This is a core capability we do on all of our project work
 ### Describe the process for Maintaining a regression suite
 - category: Regression Suite
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -363,6 +411,9 @@ This is a core capability we do on all of our project work
 ### Describe the process for refactoring automated regression scripts for API and APP
 - category: Regression
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -374,6 +425,9 @@ This is a core capability we do on all of our project work where automation is n
 ### How is test data maintained?
 - category: Testing
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -385,6 +439,9 @@ This is a core capability we do on all of our project work
 ### What is your performance testing toolchain?
 - category: Tools
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -396,6 +453,9 @@ This is a core capability we do on all of our project work
 ### Describe your performance testing strategies, approach and procedures?
 - category: Testing
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -411,6 +471,9 @@ This is a core capability we do on all of our project work
 ### How are test results reported and issues prioritized and remediation planned?
 - category: Testing
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -430,7 +493,10 @@ This is a core capability we do on all of our project work
 
 ### QA/Test Automation.
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -445,7 +511,7 @@ Test automation is the practice of running tests automatically, managing test da
 - category: Quality Assurance / DevOps
 - source: Five Guys eCommerce RFP 2026
 - last_updated: 2026-06-25
-- links:
+- links: 
 
 Test automation coverage: today's baseline on legacy engagements is zero automated test coverage — complete reliance on manual QA. Target state: 100% unit test coverage from NomNom V5 at the API layer, automated integration, regression, and end-to-end suites generated and maintained with AI-assisted tooling (Arc). Target: 80%+ automated regression coverage within the first two sprints of each platform.
 
@@ -456,3 +522,213 @@ Production monitoring and incident response: environments are monitored via Clou
 Environment and deployment: infrastructure is managed as code (CloudFormation) with automated deployment pipelines via AWS CI/CD. Environments follow a standard promotion path: development → staging/QA → production. Branching uses a GitFlow-style model with branch protection rules. Deployments use rolling updates on AWS Lambda for zero-downtime releases. Release ownership sits with the delivery team — PDM coordinates release planning, tech lead and QA own Go/No-Go.
 
 Reflection in estimates: DevOps maturity means development estimates do not include meaningful DevOps, Cloud, or CI/CD work — infrastructure is built to be dynamic. Extensive automated testing and a unified codebase across all three platforms reduces QA cycle times materially, catching issues earlier in the development cycle rather than at the last mile.
+
+### Describe your campaign and journey QA capabilities (email rendering, responsive/dark mode/email-client/device testing, link testing, dynamic-content and personalization/token validation, audience and suppression validation, offer/promotion validation, seed-list testing, data validation, unsubscribe/preference-center validation, pre-flight checks, deployment validation, journey/trigger/event validation, post-launch monitoring). Provide an example of your standard pre-deployment QA checklist and identify which portions are automated versus manual.
+- category: Campaign and journey QA
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Bounteous capabilities span the full QA surface this RFP lists including rendering, responsive/dark-mode/device/email-client testing, link testing, dynamic-content and personalization/token validation, audience and suppression validation, offer/promotion validation, seed-list and data validation, unsubscribe/preference-center validation, pre-flight checks, deployment validation, and journey/trigger/event validation with post-launch monitoring.
+
+Standard pre-deployment QA checklist: (automated) link/UTM resolution and taxonomy validation, personalization-token validation, audience/suppression-count reconciliation against expected volume, image load and alt-text presence, spam-score scan, and HTML/CSS email-client lint; (manual, human sign-off) subject-line and preview-text review, rendering spot-check across priority clients/devices/dark-mode, dynamic-content/segment spot-check, legal/claims and brand-voice review, and final send-approval. Automated checks run first and must pass before a campaign reaches manual review, so human QA time is spent on judgment calls rather than mechanical checks. The full line-item checklist can be made available as a supporting reference document.
+
+### Quality management: who owns QA, who owns final deployment readiness, number of QA stages, approval workflow, how defects are documented, how incidents are escalated, root-cause analysis process, corrective-action process, how recurring errors are prevented, quality SLAs or KPIs, campaign error rates.
+- category: Quality management and governance
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+QA ownership sits with a dedicated QA function within Bounteous' delivery pod, reporting through the engagement lead; final deployment readiness is a joint sign-off between QA and the campaign/journey owner.
+
+Proposed QA workflow: a two-stage gate (automated pre-flight checks, then a named QA reviewer sign-off) followed by campaign/journey-owner final approval before deployment. Defects are logged against the specific campaign/journey with root cause and resolution noted, and any defect that recurs twice is escalated to the Engagement Lead for a process fix rather than a one-off correction. This reflects Bounteous's standard QA governance practice, applied consistently across engagements of this scope.
+
+### QA scenario: an email is deployed to the correct audience, but the primary CTA contains an incorrect UTM campaign value. Describe your immediate response, how you would assess downstream impact, remediation, root-cause analysis process, and the process or technical control to prevent recurrence.
+- category: QA incident scenario
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Immediate response: pause or hold any further sends in the affected journey/campaign, confirm the audience already reached, and correct the UTM at the template/campaign level to stop compounding the error on any remaining sends.
+
+Downstream impact: pull affected send volume, check whether the bad UTM broke attribution for that campaign in analytics/reporting, and flag any dependent dashboards or decisions that may have used the mislabeled data.
+
+Remediation: correct the UTM going forward, and where feasible, backfill or annotate the affected reporting period.
+
+Root cause: was this a manual entry error, a template/automation misconfiguration, or a gap in the pre-flight check itself; the fix will differ by cause.
+
+Prevention: if manual, move that field to an automated/governed UTM generator; if automation misconfigured, add a validation rule against the taxonomy standard; if the pre-flight check missed it, close that gap in the checklist before the next deployment.
+
+### Describe any AI-assisted or automated capabilities used for link/UTM validation, rendering review, personalization checks, content validation, anomaly detection, pre-flight QA, and post-launch monitoring. Distinguish deterministic automation from AI-based review and explain human oversight. Describe whether brand, legal/claim, and voice/tone checks can be incorporated into QA workflows and how exceptions are surfaced.
+- category: AI and automated quality controls
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+AI-assisted checks focus on the deterministic surface: automated link/UTM validation against the governed taxonomy, rendering/preview comparisons across clients and devices, and personalization-token checks. Anomaly detection and pre-flight/post-launch monitoring layer AI pattern-detection on top of those deterministic rules to catch what a fixed rule set would miss. Every AI-flagged issue routes to a human reviewer before a campaign ships; AI surfaces candidates; it doesn't clear a campaign for launch on its own.
+
+Brand, legal/claim, and voice/tone checks can be built into the same QA workflow as a distinct gate (separate from technical QA), with exceptions surfaced to a named approver, identified during our assessment phase, with workflow recommendations coming as an output of strategy and road mapping.
+
+### Testing & QA Services: describe your testing and QA operating model.
+- category: Testing and QA operating model
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous proposes an AI-enabled, human-led QA model: QA engineers in every product pod, and Bounteous Arc agents working inside a seven-pillar framework built by Bounteous. It starts in transition, so the first release Bounteous owns is already tested the AI-native way.
+
+Bounteous keeps QA engineers in every product pod. They own the methodology, automation frameworks, quality dashboard and QA service levels, join backlog refinement and direct Arc agents, so scenarios are written with the story and tested. QA engineers set intent and sign the evidence, agents generate, run and report, and the client accepts the release. The methodology follows the test stages and types in the client's testing schedule and aligns to ISO/IEC 29119 and IEEE 829. Code signing, production deployment, masked production data and security risk acceptance stay with the client and appear as named dependencies in each test plan. Quality is reviewed weekly at the Engineering & Service Review, monthly at the MOR and quarterly at the QBR.
+
+Test types and approach:
+- Functional and system: Scenarios derive from each story's acceptance criteria. API checks first where an API exists, then user-interface flows across the supported platforms.
+- Integration: Contract tests and mocks for product interfaces and third-party platforms such as Microsoft Graph and Salesforce. Critical cross-product workflows are agreed at Gate 2 and tested every release.
+- Regression: Automated suites on every build. Until automation exists, manual regression is chosen by risk and changed components, with AI-assisted impact analysis.
+- Performance: Triggered by risk. Services built to load, soak, spike and breakpoint tests.
+- Security: Static, dependency and secret scanning on every change, dynamic scanning on web surfaces, and client-directed penetration tests with Bounteous support, retest and remediation.
+- Usability and UAT: Bounteous prepares UAT scope, data and environments, and Product Owners execute and accept. Usability testing is included where it applies.
+
+Proof Points: Bounteous applies agentic quality control with human oversight in production. A-EYE combines a hierarchical rules engine, anomaly detection, computer vision and contextual research to review analytics reports, with analysts approving decisions; it has reviewed 324 reports, surfaced 18,000+ issues at $0.28 per report, and found more than one issue in 87% of reports.
+
+### Test planning and execution controls.
+- category: Test planning, traceability and release readiness
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+Each release has a test plan in Azure Test Plans, or the product's own tool, stating scope, risk, environments and data, schedule, and entry and exit criteria. Traceability runs from PRD requirements to story, test case, defect and release. Bounteous keeps it current with coverage analysis, agents read the PRDs, parse the tickets and analyze the test code to build a live map of what is covered, missing or undocumented, refreshed on every commit. Acceptance criteria are testable and approved before sprint commitment, and scenario discovery crawls each console to flag gaps, such as a control with no test. A QA engineer reviews scenarios and scripts, which are versioned with the release. Coverage is reported as requirements covered by automated tests and as unit-test coverage against the 80% quality gate.
+
+Entry needs a passing CI build, a ready environment, available test data and approved acceptance criteria. Exit needs every planned test run, a regression pass rate, no open Severity 1 or 2 defect without a disposition the client has accepted, and green security gates. Defects carry severity, reproduction steps and evidence, are triaged daily and retested on fix; agents group likely duplicates and draft reproduction steps for the QA engineer to confirm. Production defects are classified as Human-Originated, AI-Assisted, or Hybrid. Agents assemble the release-readiness assessment (coverage, results, open defects, gates, rollback readiness, risks) from pipeline and tracker data, a QA engineer signs it, and the client decides go/no-go. Evidence is kept with the release package and in the client knowledge repository. Security findings go to DefectDojo; the client keeps risk acceptance.
+
+Proof Points: A-EYE's controls are explicit: validation rules cascade from global to client, document and slide level, findings carry supporting evidence, and analysts can override and approve. Across 324 reviewed reports, 73% included multiple critical issues that could have affected client deliverables if undetected.
+
+### Test Environment and Test Data Management Services.
+- category: Test environments and test data management
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous sources, configures, operates and manages the test environments within client-owned cloud accounts and frameworks. The client keeps the accounts, pipeline platform and runners, its own infrastructure-as-code, and production. Every automated run is self-contained. An agent creates the tenants, users and activity the run needs through the product's own APIs, Playwright and agents verify each layer, the run proves tenant isolation and captures performance, and it then deletes what it created. With no seed databases or fixtures, environments cannot drift and parallel runs do not collide in the shared estate, and most functional and regression runs need no production-derived data.
+
+- Planning, scheduling and availability: Demand is planned per product at release planning; requests become tickets against a catalogue and booking calendar, reviewed monthly at the MOR. Refresh follows the existing cadence: monthly for persistent QA and UAT, per release for UAT, per build for CI environments and scratch orgs. Availability is measured against the 99% scheduled-window measure for environments Bounteous operates.
+- Configuration: Defined as code in client repositories (Docker, Helm, Terraform, Packer, Ansible), starting with the environments behind most pipeline runs. Changes to client-operated infrastructure-as-code or pipelines go to the client as pull requests.
+- Issue resolution and reporting: DevSecOps engineers triage environment incidents under operating-level agreements covering what the client keeps: accounts, runners and vendor environments. A monthly report gives usage, availability, request volumes, resolution times and consumption by product. AI agents write and test environment code under unique least-privilege identities with no production or signing access.
+- Test data, synthetic data and privacy: The client prepares production-derived masked datasets; Bounteous receives no unmasked production data and owns policies, tooling, automation and reporting. Data is synthetic by default: agents generate it through the product's APIs from behavioral profiles, such as an administrator, an auditor or a roaming endpoint, using schemas the client approves, and validate it for representativeness, bias, privacy compliance and traceability. Data refreshes on rebuild, run data is deleted at teardown, and access is logged.
+- Performance testing: Risk-triggered: major releases and changes to architecture, scale, data volumes, infrastructure or third-party platforms start a cycle. Bounteous takes over the client's scripts and builds a harness for another product at its first trigger. Timings captured on every functional run give all products a baseline.
+- Security testing: Every change is scanned. Dynamic scanning extends to each web surface, and Bounteous validates the DefectDojo webhooks and parsers. Isolation proofs run on every deployment of a hosted or multi-tenant service. The client directs penetration testing; Bounteous fixes findings and retests.
+
+### Testing & QA performance management and continuous improvement.
+- category: QA performance management and metrics
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+A quality dashboard fed from the client trackers and pipelines is the single source for the QA measures and the monthly Product Delivery, Quality and Testing Report. Per product it shows QA staffing and cover for scarce skills, test progress and the live coverage map, regression pass rate, defects per story point against the 0.20 limit, leakage against 5%, automation coverage, environment and data availability, release readiness, and audit findings with remediation status. Because every run records timings against a baseline, it also shows performance trend and flags a regression with its likely commits. Productivity gains appear as test cycle time, tests authored per engineer and time to triage a failure; Bounteous reports the AI share of those gains each year and an AI defect trend analysis each quarter.
+
+Improvement runs as a loop: each escaped defect becomes a new generated test, scenario discovery reruns every release to find gaps, and the phases set the quarterly steps. Retrospectives feed the Transformation Register. Bounteous can demonstrate the framework live in the finalist working sessions.
+
+Proof Points: A-EYE measures its own effect: 324 reports and 2,500+ pages and slides reviewed, 18,000+ issues found, 87% of reports with more than one issue and 73% with multiple critical issues. Configurable rule libraries and client-specific event calendars let analysts feed new knowledge back, so coverage improves with use.
+
+### Explain how you validate and test critical user journeys before launch. Include usability testing methodologies, participant recruitment, task completion analysis, accessibility validation, mobile testing, and the criteria used to approve a site for launch.
+- category: Launch validation and testing
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+We validate in three layers: early testing of designs, quality gates on the built product, and a formal launch sign-off. Problems get caught while they are cheap to fix, and the client gets clear evidence before go-live.   Define the critical journeys. In discovery, we agree with the client on the journeys that drive business outcomes, such as search to a location page to a submitted quote request, and set success criteria for each. For multi-location clients, this includes admin tasks like editing local content.   Usability testing. We test early and often. Low-fidelity wireframes and / or high-fidelity prototypes are tested before development, so findings are fixed in design. Moderated sessions give depth on how people interpret navigation, labels, forms, and trust cues. Unmoderated remote sessions add scale across devices and markets. First-click and tree tests validate navigation and service architecture. Five-second tests check whether a page communicates its value immediately. Co…
+
+### What human-in-the-loop and quality assurance processes apply to AI-generated deliverables?
+- category: AI quality assurance
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Human-led, AI-accelerated: our people own the outcome, the judgement and the decision. Every AI-generated output is reviewed by a person for accuracy, fairness and appropriateness before use. - Code. Our policy requires every line of AI-generated code to be reviewed by a qualified developer, then pass functional, performance and integration testing, security analysis (static, and dynamic where applicable, including OWASP Top 10 review) and code quality checks. The reviewer documents the validation and gives explicit approval for production use. On PostNet, a named engineer owns every pull request, a second reviewer approves, and a dependency check blocks any package that fails to resolve, which catches invented package names. - Content and design. AI drafts go through brand, accuracy and accessibility review by the responsible designer or content lead, then PostNet's review-and-approve workflow, which HQ can turn on or off. AI-generated franchisee content follows the same templates and…
+
+### What is your measured hallucination/error rate on AI-generated work, and how do you track and report it? Please provide actual data, not target rates.
+- category: AI error rates
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Error rates for AI output vary by type of work, so on PostNet we measure them separately for code, content and the AI features on the site. The rate we track and report is the error that reaches PostNet after human review and automated testing. For PostNet we will  track velocity, cycle time, merged requests, code impact, change failure rate and adoption on a flow-metrics framework shared with PostNet, plus defect escape rate and review rework.  For PostNet's AI features, we set up an evaluation harness in Build: a test set of real PostNet questions (services, pricing, center capabilities, hours) with expected answers, scored before every release and sampled monthly in production. We report accuracy, unsupported-answer rate and escalation rate at each quarterly business review, from the first release.
+
+### How do you ensure accessibility, performance, and SEO best practices in your implementations?
+- category: Functional requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We ensure accessibility, performance, and SEO best practices through a combination of upfront strategy, testing, and ongoing measurement and optimization. Below are some of the tools and best practices leveraged during our engagements. As we begin working with BECU, we will collaborate to establish the specific requirements and KPIs for BECU.com.  Accessibility • Establish requirements aligned to WCAG 2.1/2.2 and include accessibility in acceptance criteria across the digital experience. • Test with automated tools (e.g., Axe, WAVE, Lighthouse), manual keyboard/screen-reader checks, and user testing with assistive-technology users. • Integrate accessibility checks into CI/CD to catch regressions early and track remediation over time. Performance • Define performance goals and KPIs during discovery and benchmark current state. • Optimize assets (responsive images, modern formats like WebP/AVIF, compression), reduce render-blocking resources, implement lazy loading, code-splitting, and e…
+
+### How is data refreshed in non-production environments and test data managed?
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+This implementation will leverage the existing subsystems and processes in the DT QA2 environment.  Data refreshes and test data management will follow the established QA2 procedures, ensuring consistency, reliability, and alignment with current practices across the non-production landscape.
+
+### Describe the testing practices, both vendor and customer led, to establish functional, performance, and peak-load system fitness
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Development Testing (conducted by vendor)    - Conducted on the Azure VDI development environment.    - Current practice also leverages QA subsystems to support developer-led unit and functional testing. Integration Testing (conducted by customer)   - Performed in the QA2 environment.   - All subsystems (Hybris, POS, SFMC, Integration layer, etc.) deploy their changes into QA2.   - Validates end-to-end functionality across vendor and customer systems. Performance & Peak-Load Testing (conducted by customer)   - Executed in the STG environment.   - Managed by the performance testing team as part of established practice.
+
+### Please describe your integration testing methodology and standards.
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+For this engagement, integration testing will be conducted by Discount Tire.  That said, our typical integration testing is conducted in an integrated environment where all dependent subsystems are deployed, aligned to the same release, and in sync. Accordingly, the integration testing approach will be: - Collaborate and coordinate with all relevant stakeholders/workstreams to plan integrated testing. - Identify and track cross-system dependencies to ensure all required changes for the release are aligned to a common delivery timeline. - Ensure changes are deployed together into a fully integrated environment (e.g., DT QA2 or equivalent integrated QA environment). - Execute multiple rounds of end-to-end testing cycles across involved subsystems to validate that the end-to-end business flows and integrations function as expected. - Log defects, triage with impacted teams, and retest until acceptance criteria are met. Note: Component-level testing may occur earlier in a local or subsyste…
+
+### Please describe any standard test plans you have developed for implementation
+- category: Implementation
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+For unit and functional testing, our standard plans typically involve the following steps: - Test Planning: Identify the specific areas of the application that require unit and functional testing. We select appropriate test management and functional testing tools to maintain test cases and report defects effectively. - Test Case Creation: Develop detailed test cases for each feature or functionality. This includes setting up a test case template and ensuring test data is created and reviewed for accuracy. - Test Execution: Execute test cases in the intended environments, capturing results meticulously. Any defects or issues are reported using a tracking tool, with necessary data evidence provided. - Defect Management: Engage in hand-in-hand communication and bug triage with the development team to address and fix reported defects promptly. - Test Closure: Once testing is complete and issues are resolved, prepare a test closure report summarizing the execution and its outcomes and share…
+
+### Length of time your company has performed these services.
+- category: General
+- source: Jackson National EB Testing RFP
+- last_updated: 2026-08-01
+- links: —
+
+Bounteous was founded, and remains led, by engineers with a deep software development heritage and a strong focus on disciplined process, training, and delivery methods. For over 20 years, we've helped clients embed Quality Assurance and Engineering into delivery with integrated Agile teams that include QA leadership and specialists applying industry-accepted best practices, metrics, and automation to ensure predictable, high-quality outcomes.
+
+### Do you have a built in testing network?
+- category: Prior experience
+- source: Jackson National EB Testing RFP
+- last_updated: 2026-08-01
+- links: —
+
+Yes, Bounteous has a several testing frameworks. The framework used is heavily dependent on the needs of the specific client and the technologies being used.
+
+### The internal QA/review process applied to the deliverable itself before it reaches Justrite stakeholders
+- category: Methodology
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. Deliverables go through a structured internal review before reaching Justrite: workstream leads validate findings against source evidence, a delivery lead reviews the assessment for consistency and completeness across pillars, and a final executive-level review confirms the recommendations and roadmap are clear, prioritized, and presentation-ready before the Executive Readout. Tools/Methodology: Standardized checklists at each milestone, with no deliverable released without full review. Traceability checks linking each finding and recommendation to its evidence and business outcome is utilized, along with a cross-deliverable consistency review. Version control and tracked changes capture feedback and resolution, and a sign-off gate confirms internal approval before external release. Assumptions/Exclusions: Internal QA covers accuracy, consistency, evidence traceability, and presentation quality of Bounteous deliverables. It assumes timely access to the data, systems, and stakeholder input needed to substantiate findings, client-provided information is not independently audited. Client-side validation cycles are accommodated separately and may occur after internal sign-off.
+
+### How do you validate that migrated assets are functioning correctly prior to production cutover?
+- category: Migration validation and testing
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+We validate in layers, and no instance cuts over until every layer passes. FCB sets testing requirements in the project plan with our input; we propose the following, planned in Conceive and traced to requirements through the RTM:
+
+- Test strategy and plan (Conceive): scope, environments, entry and exit criteria and defect management, with SIT scripts and the UAT plan and scripts, each traced to a requirement in the RTM. Draft test cases are generated from our test templates and the migration mapping; our QA lead reviews and approves them.
+- Structural checks (automated): every migrated asset is read back from the target instance and checked for leftover source tokens or syntax, valid editable regions, required unsubscribe and legal elements, approval status and correct folder placement.
+- System integration testing (SIT): Marketo with Salesforce, OneTrust, Okta, Knak and the Snowflake export, end to end in the FCB-provided sandbox, including CRM sync, consent and opt-out behavior.
+- Functional and regression testing: test records exercise forms, smart campaign triggers, program membership statuses and lifecycle flows; regression confirms that instances already live are unaffected by later go-lives.
+- Rendering: one representative template per structural family is tested across major email clients, devices and dark mode.
+- Data reconciliation: record counts, field-level samples, deduplication results and consent status (reconciled with OneTrust) are compared between source and target, with exceptions resolved before sign-off.
+- User acceptance testing: FCB business owners run the UAT scripts with our support and sign off.
+- Cutover and go or no-go: a cutover and rollback runbook for each go-live, written exit criteria, a send-freeze window, parallel-run checks between source and target during the cutover window, and a go or no-go decision backed by evidence. A test summary report closes each go-live.

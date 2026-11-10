@@ -1,6 +1,6 @@
 # Commerce
 
-_27 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
+_32 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
 
 ### How many similar projects did you complete in the past two years? Please list them.
 - category: Experience
@@ -339,7 +339,10 @@ For close to 20 years Bounteous has enabled Commerce platforms for established e
 
 ### Ecommerce (if yes what platforms).
 - category: Platforms
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -348,9 +351,52 @@ Yes. We have experience building against Olo, Shopify, Adobe Commerce Cloud, Sal
 
 ### Have you integrated with Omnichannel Ordering Platforms before (for food services or any other industry)? If yes, provide examples (link + simple description).
 - category: Omnichannel Ordering
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
 
 Our R&D department has built prototype integrations with Omnichannel ordering platforms, and we have built integrations with components that aim to provide a more omnichannel customer experience across a brand's digital properties. An example of this is deploying a standalone identity provider system to enable a single customer login across multiple ecommerce channels (i.e., online ordering, merchandise, and loyalty & stored value card management). We are also building new features to enhance the on-premise dining experience through the digital apps; i.e., to be able to order food to your table with an open check mechanism as well as use saved payment forms to pay for your bill when dining on-premise.
+
+### Describe your experience implementing ecommerce platforms, online payments, product/service catalogs, checkout functionality, customer account management, and order management capabilities. Please identify the ecommerce platforms and payment gateways supported.
+- category: Ecommerce experience
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Our commerce practice is anchored in Adobe Commerce, where we are an Adobe Platinum Solution Partner, specialized in Adobe Commerce alongside AEM, Analytics, and Target, with 200-plus credentials across the Adobe Experience Cloud and the 2024 Adobe Commerce Rockstar award. We developed the first fully integrated AEM and Adobe Commerce headless solution and built an integration of Adobe Commerce into Edge Delivery Services, both directly relevant to the headless architecture proposed for PostNet.  Beyond Adobe Commerce we deliver on Salesforce Commerce Cloud (where we are a Salesforce Summit Partner), Shopify Plus, BigCommerce, commercetools, and several others. Our delivered commerce work includes hundreds of commerce solutions across industries. A few examples include, Staples Canada (one of the largest global Shopify Plus implementations), AHF (a B2B portal on Adobe Commerce Cloud with ERP, PIM, and DAM integration), PetMeds (a multi-site Salesforce Commerce Cloud platform), and Wass…
+
+### Checkout must accept web existing payment methods (credit card, Apple Pay, etc.), excluding DTCC payments.
+- category: Requirements
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Yes. As part of the implementation, an existing web checkout page would be reused. Assumption here is the current web checkout page for B2B already supports these methods.
+
+### Ensure merchant IDs for van sites are present in ECC.
+- category: Requirements
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Yes. The support for mapping the van as stores already exists in DT, this implementation will be just using the existing support/infrastructure/implementation
+
+### Settlment closes the invoices in SAP against the B2B Fleet Customer SAP account (Fleet ID)automatically
+- category: Requirements
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Yes. This new requirement may need additional discussion, however, we have assumed this will not be a new net flow and we will use the existing settlement process for credit cards that exists today for B2C.
+
+### Please describe any integration solutions for SAP you may be willing and able to provide.
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous has experience providing integration support in the following ways: - Connecting Adobe Experience Manager (AEM) with SAP Hybris to deliver an experience layer on top of a Hybris commerce backend, including custom front-end development and integration work. - AEM platform implementations integrated with Hybris commerce, including large-scale multi-site migrations and global rollouts. - Component-based development to support multi-site/multi-language experiences, including building reusable components that can be leveraged across brands and countries. - Connecting SAP data into the AWS + Snowflake analytics platform as part of the MVP data foundation. Our current Managed Services engagement for eCommerce and Mobility includes a number of developers on SAP Hybris and have significant SAP expertise and capabilities that we would be happy to explore with Discount Tire.

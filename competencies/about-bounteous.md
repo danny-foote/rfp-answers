@@ -1,6 +1,6 @@
 # About Bounteous + Experience
 
-_109 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
+_193 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
 
 ### Describe your experience with brands similar to ShakeShack including specific work done and indicating if your firm is currently providing services to this company.
 - category: Experience
@@ -492,6 +492,7 @@ https://www.google.com/maps/d/u/0/edit?mid=1zV7OxbE9SxmV0vOZwJvAey8j8Ws&ll=27.07
 - source: Edward Jones
 - last_updated: 2026-05-29
 - links: Financial Status and Stability Report
+
 Legal Templates confluence page
 
 Refer to Financial Status and Stability Deck for slides on this topic to answer financial related questions
@@ -786,6 +787,7 @@ Takeaway: We integrated a simple workflow with Contently, nothing advanced with 
 - source: 
 - last_updated: 2026-05-29
 - links: External Mentions deck
+
 External Mentions confluence page
 
 See External Mentions deck
@@ -837,6 +839,10 @@ Gavin Davie (can connect you to a few devs out of the Fort who are experts in WP
 
 ### What makes you different? What digital marketing strategies did you implement for your own brand?
 - category: Marketing
+- source: 
+- last_updated: 
+- links: 
+
 About Bounteous
 - source: OneMain Financial
 - last_updated: 2026-05-29
@@ -1223,6 +1229,9 @@ We have already started to build a framework for working together and thinking a
 ### Describe your experience with Order Management Systems.
 - category: Experience
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1239,6 +1248,9 @@ Jan 2023
 ### Describe your experience with digital menu board systems
 - category: Experience
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1247,7 +1259,10 @@ Bounteous designs and manages all of the creative for digitual menu boards insid
 
 ### How has your company been impacted by the pandemic? What changes were made to continue to serve your clients, did these changes work, are they still in place? Will you adopt any of the changes long term?
 - category: Covid-19
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1260,7 +1275,10 @@ For example, because of the pandemic and subsequent strict remote working policy
 
 ### Did the pandemic impact the demand for your services (increase or decrease). Has that changed in the past six months? Is demand higher or lower compared to pre-pandemic?
 - category: Covid-19
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1273,7 +1291,10 @@ The pandemic also greatly impacted the dining and quick-service restaurant indus
 
 ### Outline the organizational structure of your company. Include parent companies, subsidiaries, and affiliates.  Indicate the number of employees for each. Include what type of ownership, e.g. corporation, employee owned, private.
 - category: Org Chart
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1282,7 +1303,10 @@ Bounteous is a privately-held company, structured as a professional services fir
 
 ### What time zones do you operate in (for clients, service delivery and support)?
 - category: Timezones
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1291,7 +1315,10 @@ We provide service delivery and support for clients across across the globe usin
 
 ### Has your company made investments into client/partner relationships before (if yes explain the structure and value). Examples: Development credits for a large transformation or technical refactoring program, investment in training and keeping bench resources ready/on standby (at no cost), include key resources/roles (at no cost to the client).
 - category: Client/Partner Invesment
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1300,7 +1327,10 @@ Yes, we have invested into client relationships in the past. We recently investe
 
 ### How do you retain your clients?
 - category: Client Retention
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1309,7 +1339,10 @@ First and foremost, we do not take our clients for granted. Our client relations
 
 ### Describe your on-going development plans for personnel where applicable.
 - category: Learning and Development
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1344,7 +1377,10 @@ Bounteous also requires certain competencies/discipline team members to complete
 
 ### What is your target client profile (what are the drivers? technology, industry, size, cultural, innovation, etc..)?
 - category: Target Client
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1353,7 +1389,10 @@ We look at a number of different dimensions to define our target client profile.
 
 ### How many clients do you currently serve and in what geographies?
 - category: Clients
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1362,7 +1401,10 @@ March 2023
 
 ### Who are your five biggest clients/locations?
 - category: Clients
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1371,7 +1413,10 @@ Shake Shack, Wawa, JPMC, Domino’s, Medimpact – North America Clients, servic
 
 ### What percentage of your revenue comes from your top (number one) client?
 - category: Clients
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1380,7 +1425,10 @@ March 2023
 
 ### How long is your average client relationship?
 - category: Clients
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1389,7 +1437,10 @@ Average tenure of our top 15 clients is 6 years
 
 ### What is your client retention rate?
 - category: Client Retention
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1398,7 +1449,10 @@ Revenue Retention 101% for 2022
 
 ### Why should we work with your company instead of one of your competitors?
 - category: Differentiators
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1412,7 +1466,10 @@ We believe KFC GTG should choose to partner with Bounteous for four key reasons:
 
 ### What experience do you have working with organizations like ours (does not have to be QSR related - include similar experiences based on governance, size, complexity, franchise structure, global nature)?
 - category: Experience
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1421,7 +1478,10 @@ With a long list of QSR clients, we have deep experience with franchise operatio
 
 ### Provide examples of Native Mobile Apps your company has developed (link + simple description).
 - category: Experience
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1452,7 +1512,10 @@ Texas Roadhouse:
 
 ### Provide examples of PWA your company has developed (link + simple description).
 - category: Experience
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1461,7 +1524,10 @@ As of today Bountoues does not have any PWAs in prodution. When we've developed 
 
 ### Provide examples of Responsive Websites your company has developed (link + simple description).
 - category: Experience
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1476,7 +1542,10 @@ Wingstop (www.wingstop.com)
 
 ### Have you worked with Contentful CMS? If yes, provide examples (link + simple description).
 - category: Experience
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1487,7 +1556,10 @@ Yes -- the following sites integrate with Contentful at various levels:
 
 ### Have you worked with language translation service providers (automated)? If yes, provide examples (link + simple description).
 - category: Experience
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1499,7 +1571,10 @@ We have utilized MotionPoint, a managed translation platform that provides servi
 
 ### Have you worked with Global Mobile Applications and Websites before (multi-country, language, currency, regulation etc.…)? If yes, provide examples (link + simple description).
 - category: Experience
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1515,7 +1590,10 @@ Yes. For Domino's Pizza we have rolled out a number of global sites and apps bas
 
 ### Have you worked with APIs and back-end commerce systems not supplied by your company (that drive the Front-end Websites and Mobile Applications). If yes, provide examples (link + simple description).
 - category: Experience
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1528,7 +1606,10 @@ Yes:
 
 ### Provide links or references to your top three articles written by industry analysts or independent authors that recommend or have positive opinions about your company and/or your company’s offerings.
 - category: Experience
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1539,7 +1620,10 @@ March 2023
 
 ### How important is company culture?
 - category: Culture
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1548,7 +1632,10 @@ Company culture is extremely important. Our culture is the bedrock that provides
 
 ### How do you ensure your culture works with our team and partners?
 - category: Culture
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1561,7 +1648,10 @@ It's also important to note that when we start a new relationship with a client,
 
 ### What steps do you take if a culture mis-match is identified?
 - category: Culture
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1575,3 +1665,841 @@ If a culture mis-match is identified we would first seek to understand the reaso
 - links: 
 
 Bounteous is the co-innovation agency. No other firm has committed as fully to collaboration as Bounteous. We collaborate with and help the world’s most ambitious brands to ‘win digitally’ and drive transformative results by continuously innovating their brand experience. This is our unique model of collaborative partnership, proven to help brands compete and win. We are not afraid to roll our sleeves up and get into the weeds, and our design and technology teams have mastered the art of collaboration. Project success is dependent upon a close, collaborative partnership between the client and its partner(s). We believe that the best and most innovative digital experiences come at the intersection of talent, methods, data and technology. Of these, talent can be the most elusive and talent is why many of our client stick with us year after year.​ ​
+
+### Please provide an overview of your organization, including primary areas of specialization, percentage of business focused on CRM/lifecycle marketing, typical client size, industries served, relevant experience in consumer, service-based and subscription businesses, number of employees supporting CRM/MarTech/analytics/deliverability/campaign operations/creative/direct mail, geographic footprint, onshore/nearshore/offshore delivery models, typical engagement models, and strongest differentiators as a CRM partner.
+- category: Company overview and CRM specialization
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+**Bounteous Overview:** Bounteous is an AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We have 5,000+ team members across North America, Europe, and Asia Pacific, serving 100+ Global 2000 clients, with 50+ analyst mentions and inclusions from Forrester, Gartner, Everest Group, and IDC, and 500+ industry and partner certifications. Bounteous has 20+ decade-long client relationships.
+
+**Area of Specialization:** Bounteous specializes in CRM/lifecycle Marketing Activation & Loyalty; AI, data and analytics; Experience innovation and design; Digital commerce; Digital product and platform engineering; Enterprise digital transformation; and Cloud enablement and modernization.
+
+Bounteous has a dedicated CRM/lifecycle practice which sits inside a named Adobe Experience Cloud practice and includes a dedicated Adobe Journey Optimizer (AJO) practice led by a dedicated AJO Lead. We're certified and/or specialized across the full Adobe Experience Cloud stack relevant to this engagement: Real-Time CDP, AJO, Customer Journey Analytics, Target, AEM, Workfront, Adobe Commerce, Analytics, Campaign, and Marketo and our team is backed by a library of 1,000+ pre-built, industry-adapted use cases we draw on to accelerate discovery and planning rather than start from a blank page.
+
+Bounteous does not report a company-wide percentage. The team proposed for Aptive works 100% on CRM, lifecycle, and Adobe Journey Optimizer, and it draws on 400+ practitioners in those disciplines across Bounteous globally. Over the course of the last 15 years we've completed 750+ MarTech platform migrations, migrated over 30,000 Campaigns and supported enterprise clients beyond AJO for AT&T, Norton, Rosetta Stone, Peet's Coffee, PetMeds, NBA, Seagate, Wawa, and Domino's to name a few.
+
+CRM/lifecycle Marketing Activation & Loyalty is one of Bounteous's largest and fastest-growing specializations, anchored by a dedicated global Adobe Experience Cloud practice built specifically around it (AJO, Real-Time CDP, Customer Journey Analytics, Campaign, and Marketo).
+
+**CRM/lifecycle marketing client base:** Our CRM/lifecycle work spans email, SMS, direct mail coordination, and journey orchestration for clients across travel & hospitality, healthcare & insurance, regulated retail, financial services, technology, and consumer/home services.
+
+**Relevant experience in consumer, service-based and subscription businesses:**
+
+UnitedHealthcare: UnitedHealthcare invested in the Adobe Experience Platform stack but needed help to maximize their utilization for journey orchestration at scale. They specifically faced significant issues with message bombardment. Bounteous was tasked with conceptualizing and implementing a strategy to prioritize and streamline member communications, ensuring relevance and reducing friction. Bounteous developed a 3-point roadmap to address UHC's needs: 1. Reduce friction by establishing member-centric baseline orchestration and governance. 2. Prioritize moments that matter by identifying additional platform capabilities needed for long-term orchestration. 3. Target best-in-class orchestration with AI and machine learning inputs. The solution significantly reduced message bombardment and improved the relevance of member communications. UnitedHealthcare now has a streamlined process for prioritizing and managing touchpoints, leading to better member experiences and more efficient marketing operations. The Results: UnitedHealthcare saw a 50% reduction in member message bombardment, 30% increase in member engagement with relevant communications, and improved marketer efficiency with pre-configured segment and journey templates.
+
+The Venetian Resort Las Vegas: The Venetian Resort Las Vegas, one of the world's premier luxury destinations, set out to provide an industry leading during-the-stay guest experience through 1:1 personalization. To overcome data silos and legacy systems and make this vision possible, they engaged Bounteous to implement Adobe Experience Platform, Real-Time CDP, Journey Optimizer, and Customer Journey Analytics, unifying data from hospitality, gaming, dining, and entertainment. The Result: Integrated with Google Cloud, Adobe Experience Platform, and key operational systems, The Venetian now delivers seamless, personalized engagement across email, SMS, mobile, and on-property channels. This fully connected MarTech ecosystem, powered by the Adobe stack, enables every stay to feel relevant, effortless, and rewarding.
+
+CVS Health: CVS has partnered with Bounteous to migrate the organization to a single, unified MarTech architecture for customer journey orchestration. With the Adobe Experience Platform CDP as the foundation, Bounteous is creating a unified view of their consumers across lines of business, enabling a holistic view of their consumers that will in turn accelerate personalization, multi-channel messaging, and connected experiences. In addition to implementing core Adobe technologies to facilitate transformation, Bounteous is also collaborating with CVS to co-design a Personalization Innovation Office to scale Adobe Target and accelerate transformation. This includes developing and executing key intake and activation processes for personalization that will drive increased customer engagement as measured by increased enrollments in CVS loyalty programs, and increased revenues across the business.
+
+Fanatics: Fanatics operates over 900 brands and partner sites, connecting sports fans to licensed merchandise, trading cards, betting, and live commerce. To deliver real-time, personalized experiences across this massive ecosystem, Fanatics engaged Bounteous to implement Adobe Experience Platform (AEP) and Adobe Journey Optimizer (AJO) in a first-of-its-kind deployment notable for its scale, complexity, and speed. The challenge was clear: Fanatics needed to unify customer data across hundreds of global brands, orchestrate journeys that respond to live sports moments in real time, and do it all without fragmenting the fan experience. The results: With a unified AEP data model and AJO as the orchestration engine, Fanatics can now support 900+ brand experiences. Marketers can self-serve segmentation and journeys, and the platform has proven resilient at Fanatics' global traffic scale.
+
+Zipcar: Bounteous is helping Zipcar solve their unique and challenging commerce problem – offering a subscription-based model that requires customer commitment, education around how the business model works, and lack of immediate gratification as the customer waits for account confirmation. We've implemented content management platforms, customer journey platforms, commerce and data-marts across multiple groups at Zipcar. We've also launched a conversion optimization program, focusing on key aspects of the funnel – from the pre-sales site to sign-up to reservations – and are using machine learning to understand key behaviors to provide personalized and orchestrated communications.
+
+Lenovo: Lenovo partnered with Bounteous to elevate its post-purchase customer experience through a strategic overhaul of its email communications program. The initiative focused on designing, building, and activating up to eight prioritized post-purchase email journeys aligned to Lenovo's broader CRM strategy. Executed leveraging Bounteous' proven delivery framework, the program combined strategic rigor, creative refinement, and technical execution to deliver scalable, automated journeys built within the Bluecore platform, and supported engagement across 16 global languages. The Results: The engagement delivered a fully activated set of post-purchase email journeys - up to eight distinct use cases across 16 language variations - providing Lenovo with a scalable framework for global customer engagement. Lenovo gained well defined and technically sound journeys supported by comprehensive documentation, refined creative assets, and automated workflows within Bluecore. The result was a stronger and more personalized post-purchase experience, improved operational efficiency for Lenovo's CRM team, and a future-ready foundation for continued optimization and expansion of lifecycle communications. Measurable results: 34% YOY increase in US clickthrough rate, and 125% YOY increase in Canada clickthrough rate.
+
+Best Western: Best Western, international hotel and resort chain, aimed to achieve $1 billion in online sales but were experiencing high exit rates and struggled leveraging Adobe Target for meaningful insights. They partnered with Bounteous to illuminate the customer journey and transform the experience on BestWestern.com. Site assessment revealed the lack of defined paths to create bookings, manage them, and sign up for Best Western Rewards. We updated their Adobe Target to establish a solid testing framework and Adobe Analytics to eliminate gaps in the data collection as well as to improve on their reporting. When performing A/B tests on live site visitors, we receive actionable results quickly and were able to fine tune Best Western's test plans with success. BestWestern.com became experience and audience focused, with reduced bounce and exit rates, allowing Best Western to realize a 3% lift in bookings. Bounteous: engaged with their team to help them leverage existing digital marketing technology; leveraged design thinking to understand user needs and develop experiments along their customer journey; provided a combination of qualitative and quantitative insights necessary to drive results in a short time frame. Measurable results: 3% lift in bookings yields significant annual revenue.
+
+Trulieve: Brand Experience Strategy. Trulieve, the largest vertically-integrated multi-state operator, needed a re-start. Its Florida-centric website no longer reflected the growing organization's size, number and identity of brands, or experience. Our expert team took a set of skeletal brand guidelines that had failed to launch and rapidly set a foundation for digital excellence. We delivered voice and tone guidelines, personas, journeys maps, and wireframes through a process of agile sprints. Our teams collaborated to transform the Trulieve marketing and corporate site into a cohesive and elevated brand experience.
+
+AI-powered Scalable Content Supply Chain across 7+ regulated markets: Bounteous is partnering with a leading multi-state cannabis retailer operating across 7+ states where high-volume daily content production must meet strict, market-specific compliance requirements across digital and in-store channels. The client's content supply chain was fully manual and fragmented — briefs lacked structure, assets were rebuilt from scratch, and compliance was managed inconsistently across markets. This resulted in slow time-to-market, high production costs, and limited reuse. The Results: Bounteous is designing and implementing an end-to-end Content Supply Chain powered by Adobe and Monday.com. The solution introduces structured intake workflows, AI-assisted asset creation, governed digital asset management, and template-driven production. Compliance is embedded directly into the workflow, enabling teams to produce market-ready content faster while maintaining regulatory consistency across states.
+
+**Geographic footprint:** Bounteous operates across the United States, Canada, Mexico, Europe, India, and Singapore. Industries served span Industrial & Manufacturing, Financial Services, Retail & Consumer Goods, Telecommunications, Restaurant & Convenience, Healthcare, Travel & Hospitality, Retail & Grocery, Media/Entertainment/Technology, and Logistics & Transportation.
+
+**Number of employees supporting (approximately):**
+- CRM/CRM Strategist: 25
+- MarTech: 400+
+- Analytics: 100
+- Deliverability: (Best practices guidance only) 10+ e.g. Campaign Platform Architects/Developers
+- Campaign operations: 150+
+- Creative services & direct mail: 50+ including Creative Directors, Visual Designers, Content Strategists and Copywriters
+
+**Onshore, nearshore, and offshore delivery models:** Bounteous offers an onshore/offshore operating model to provide scale and margin flexibility to our Clients. The mix is flexible, our standard model begins with hands-on platform work assigned to India resources and technical leads, strategists and product based in North America to provide maximum overlap with our Clients while leveraging a follow-the-sun delivery model.
+
+**Typical engagement models:** Typical engagement models run from strategy-only advisory (roadmap, governance, AJO best practices) through hybrid strategy-plus-execution pods embedded as an extension of the client's internal team. Our Integrated Hybrid Strategy-Plus-Execution model allows us to embed our team with client and third party teams, and provide two types of teams (project and retainer) that best suit the different phases of the engagement, allowing us to provide the right amount of strategic support from North American resources with platform and technical delivery specialists located in India.
+
+### For each area rated Expert, please provide supporting evidence such as number of dedicated practitioners, relevant certifications, number of active clients supported, example use case, and whether the capability is delivered internally or through a third party.
+- category: Adobe practice credentials and evidence
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+**Practitioners:** Bounteous fields a dedicated AJO practice (named AJO Lead plus hands-on practitioners), a dedicated CRM Strategy team, and supporting analytics/QA specialists, all delivered internally and directly contracted with Bounteous (team members may sit in different regions as part of a global delivery model, but none of this work is subcontracted to a separate vendor). Firm-wide, Bounteous is a Platinum Adobe partner holding 300+ individual Adobe certifications, the level required to maintain our Specialized and Certified accreditations across Real-Time CDP, AJO, Customer Journey Analytics, Target, AEM, Workfront, Commerce, Analytics, and Marketo, plus ten Adobe Regional Solution Partner Specializations. That certification figure reflects Adobe's own accreditation thresholds rather than total headcount: once a practice area holds enough certified consultants to maintain its accreditation tier, we don't require every additional team member on that platform to individually certify. Our actual pool of consultants with direct, hands-on Adobe Experience Cloud experience runs roughly three times that number, meaningfully more AJO/CRM bench depth than the certification count alone suggests. That bench spans multiple industries and Adobe products.
+
+**Certifications:** Bounteous holds Adobe's top accreditation tier, Specialized, specifically for Adobe Journey Optimizer, the platform at the center of this engagement, as well as for Campaign, Marketo Engage, and Analytics. Across the rest of the Adobe Experience Cloud stack, Bounteous is Certified on Real-Time CDP, Customer Journey Analytics, AEM Assets, AEM Guides, Adobe Commerce Optimizer, and AJO B2B Edition, and holds Foundational Accreditation on Target, AEM Forms, Workfront Workflow, and GenStudio for Performance Marketing (source: Bounteous's most recent Adobe partnership overview, September 2026).
+
+**Active clients supported:** Our portfolio includes Adobe Experience Cloud/AJO-adjacent engagements such as CIT Bank, Associated Bank, CVS Health, and UHC in financial services and healthcare, alongside Trulieve, Best Western, Cigna, Fanatics, Lenovo, and The Venetian Resort across other verticals.
+
+**Example use case:** CIT Bank (a division of First Citizens Bank): Bounteous used AJO and Target to launch an onboarding and cross-sell journey (FDIC-insurance education, savings tips, personalized cross-sell offers) that outperformed industry benchmarks on every measured stage: click-through, approval, delivery, and bounce rate. CVS Health: CVS Health used a rapid Real-Time CDP implementation connecting 4 sources to 2 activation channels (Target, Braze) with several AJO use cases implemented to prove value and set the foundation to scale.
+
+### Case Study: Tropical Smoothie Cafe - CRM, Loyalty & Marketing Technology Transformation (three-stage delivery model: Roadmapping/Planning/Strategy, Technical Execution & Development, Run/Maintain/Optimize)
+- category: Case study
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Industry/Client Type: Quick-service restaurant franchise (consumer, multi-location retail)
+
+Stage 1: Roadmapping, Planning & Strategy. Tropical Smoothie Cafe approached Bounteous to provide a 3-year strategic roadmap and business case for its leadership team and board of directors, to deliver on digital marketing, CRM, and loyalty objectives. In addition to the roadmap, TSC had just invested in a CDP and a new ESP (Braze) and relied on Bounteous to develop the architecture plan, implement it, and migrate members from Punchh to Braze. At the time, TSC was struggling with three things: maximizing the value of its tech stack investments, understanding and realizing the value of its loyalty program, and attributing its marketing tactics. Bounteous used its Growth Marketing Maturity Model to align TSC on marketing, tech, and personalization goals. The model scores maturity from Level 1 (Novice) to Level 5 (Mature) across nine dimensions: Acquisition, Audiences, Channels, Content Personalization, Automation, Technology, Data, Modeling & Measurement, and Ways of Work. Bounteous' strategy and tech teams defined and prioritized over 79 use cases to maximize the value of the TSC tech stack, covering capabilities across App, Web, CRM, Paid Media, 3DP, and Analytics. Use cases were prioritized based on TSC business impact and level of effort to enable, then categorized into a horizon roadmap and implemented across horizons. Bounteous' role: defined and prioritized the use cases; built the roadmap and business case. Tools/frameworks used: Bounteous' Growth Marketing Maturity Model.
+
+Stage 2: Technical Execution & Development. Bounteous led the lift-and-shift migration from Punchh to Braze, which involved campaign and Canvas journey setup, connected content, webhooks, content cards, a testing strategy, reporting to show incrementality, a data strategy to power segmentation, and an IP warm-up strategy. Bounteous analyzed all aspects of the TSC tech stack to determine the optimal way to integrate Braze and improve the flow of data across existing technology tools and provided the data and technology roadmap and systems architecture to power the growth and optimization of CRM. The architecture diagram shows the following systems and their stated functions: Firebase (Config & A/B Testing), Google Analytics (Web Reporting), Qualtrics (VOC/App Ratings), Quantum Metric (Behavior Analytics), Punchh (Rewards, Offers, IDP, Loyalty Transactions), Braze (Segmentation, External APIs, CRM, Campaigns, Marketing, Journeys, Transactional, User Profiles), TSC Digital Properties (Mobile App, Website, Group Ordering), Olo (Online Ordering, 3P Ordering), PAR Brink (In-store POS, Credit Card Tokens), mParticle (Identity Resolution, Feed Tools, Data Planning, CDP, Data Connectors, Cross-Channel), Snowflake (BI Analytics, Raw Data) with Tableau and Power BI, Mixpanel (Product Analytics), AppsFlyer (Attribution), and MediaStorm. Bounteous' role: led the Punchh-to-Braze migration; analyzed the tech stack and delivered the architecture and data roadmap.
+
+Stage 3: Run, Maintain & Optimize. Bounteous defined the methodology for reporting: identifying the key KPIs to track and laddering them to financial metrics, plus a CLTV methodology for reporting, developed by working with TSC's internal marketing analytics team to align on methodology. Key deliverables: KPI-to-financial-metrics ladder; CLTV reporting methodology. Client responsibilities: internal marketing analytics team aligned with Bounteous on the methodology.
+
+Case Study Summary: Industry and client type: Quick-service restaurant franchise. Channels involved: app, web, and loyalty/CRM systems. Quantifiable business results: 79+ use cases prioritized into a horizon roadmap; Punchh-to-Braze migration completed with an IP warm-up strategy; KPI/CLTV reporting methodology defined jointly with TSC's analytics team.
+
+Why this case study matters: The Tropical Smoothie Cafe engagement reflects the kind of partnership we believe is most valuable to organizations: one that carries a client from strategic alignment through technical execution and into ongoing optimization. (1) CDP/ESP migration and platform consolidation: we led a full migration from Punchh to Braze, including journey orchestration, segmentation, and deliverability strategy. (2) A maturity-based diagnostic to align stakeholders before building: we used our Growth Marketing Maturity Model to give leadership a shared, scored view of current capabilities across acquisition, personalization, and measurement before any roadmap work began. (3) Use-case prioritization at scale: we evaluated more than 79 potential initiatives against business impact and effort, then sequenced them into a phased roadmap. (4) Systems architecture across a fragmented technology stack: we mapped and integrated data across CDP, POS, ordering, attribution, and analytics platforms. (5) KPI and CLTV measurement tied to financial outcomes: we built a reporting methodology that ladders marketing KPIs directly to financial metrics, in partnership with the client's internal analytics team.
+
+### Case Study: CVS Health - Enterprise CDP, Analytics & AJO-Driven Personalization (three-stage delivery model)
+- category: Case study
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Industry/Client Type: Healthcare/retail pharmacy enterprise (CVS Health, spanning retail, pharmacy, and Aetna).
+
+Stage 1: Roadmapping, Planning & Strategy. CVS Health needed a unified approach to leverage data for cross-sell and personalization - particularly for campaigns like flu season and Medicare enrollment - while integrating with its existing MarTech stack and keeping data actionable across retail, pharmacy, and digital channels. Since 2021, Bounteous has built strategic roadmaps and business cases and defined customer journey strategies for CVS. Bounteous also informed CVS' strategic marketing roadmap by evangelizing and educating teams on AJO's effectiveness through multiple proofs of concept. Key deliverables: strategic roadmap and business case; customer journey strategy.
+
+Stage 2: Technical Execution & Development. Bounteous implemented a Real-Time CDP in just 6 months, connecting 4 data sources to 2 activation channels (Adobe Target and Braze), and established a Secure File Transfer Protocol so the CDP could store a broader range of data types and feed more customer information to marketing tools. To standardize data collection across all CVS and Aetna sites and apps, Bounteous designed an enterprise-level data schema, and supported the Aetna MarTech team with the migration of Adobe Analytics and Target from the Aetna org to the CVS org within Adobe Experience Cloud. Bounteous also supported upgrades to Adobe's latest data collection framework (AEP WebSDK) and reporting tool (CJA), enabling CVS to capture additional analytics and better measure campaigns and customer behavior. On the personalization side, Bounteous implemented several AJO use cases as proofs of concept, integrating AJO with Adobe and other MarTech tools to orchestrate cross-channel messaging - including web personalization and centralized offer decisioning. Key deliverables: Real-Time CDP; enterprise data schema; Adobe Analytics/Target org migration support; AEP WebSDK and CJA upgrades; AJO use-case POCs. Technology used: Adobe Experience Platform (AEP WebSDK), Adobe Target, AJO, CJA, Adobe Analytics, Braze, Real-Time CDP.
+
+Stage 3: Run, Maintain & Optimize. After 18 months, Bounteous transitioned processes, best practices, and execution to the CVS team so they could own Real-Time CDP going forward. The partnership has continued since 2021, with Bounteous also creating personalized CRO programs. Among the testing results shown: an "Auto Allocate" approach drove 29,621 incremental clicks compared to 10,117 for a "Fixed 20% Split." Measurable business/operational outcomes: over $14.5M in 2025 EBIT gains tracked through CJA metrics; 92% YoY increase in personalized campaign performance; AJO tests driving a 50+% increase in personalized web/digital engagement; a 55.3% lift in manage-and-refill engagement; continued value growth expected into FY26.
+
+Case Study Summary: Healthcare/retail pharmacy enterprise, spanning CVS Health and Aetna. Channels: Adobe Target and Braze. Length of engagement: ongoing since 2021. Quantifiable business results: $14.5M in 2025 EBIT gains (tracked via CJA); 92% YoY increase in personalized campaign performance; 50+% increase in personalized web/digital engagement from AJO tests; 55.3% lift in manage-and-refill engagement; an Auto Allocate test drove 29,621 incremental clicks vs. 10,117 for a fixed split.
+
+Why this case study matters: The CVS Health partnership shows how Bounteous helps a large enterprise unify data and scale personalization using Adobe Journey Optimizer. (1) AJO implementation and use-case scaling: we stood up AJO use cases as proofs of concept and used them to evangelize adoption and shape the broader marketing roadmap. (2) Real-Time CDP delivered on an accelerated timeline: 6 months, unifying 4 data sources into 2 activation channels. (3) Customer journey strategy design. (4) Enterprise data governance across a multi-entity organization: a standardized data schema and a platform migration across two organizational entities (CVS and Aetna). (5) Operational transition and measurable, sustained outcomes: we transitioned full platform ownership to the client's internal team after 18 months and continue to track measurable results, including EBIT gains and engagement lift.
+
+### Proponent is requested to provide a brief executive summary describing its general background in terms of relevant expertise and the number of years it has been delivering/managing/developing the solution outlined in this RFP (including consortium overview, roles and accountability).
+- category: Corporate capabilities - executive summary and consortium
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+Bounteous and Adobe are pleased to submit this joint Proposal in response to the Request for Proposals for a Component Content Management Provincial Solution. Together, we offer a proven, content management solution designed to support structured, governed content workflows across distributed clinical teams and the hands-on expertise to implement it successfully.
+
+Operating Relationship, Designations & Accountability: This Proposal is submitted as a Consortium, with Bounteous designated as the Prime Proponent. Bounteous assumes full accountability for the performance and outcomes of both Consortium members including schedule and quality and serves as the client's single point of contact and escalation path throughout the engagement. Bounteous, Adobe and the client will meet weekly during the implementation project regarding status, as well as monthly executive reviews.
+
+Consortium Roles, Responsibilities and Services:
+- Bounteous: Prime Proponent & Delivery Lead. Responsibilities: project management, solution architecture, content model design, configuration, workflow implementation, training, and client support. Services: Professional Services; customized training services; support during contracted period.
+- Adobe: Software Provider. Responsibilities: AEM Guides platform provisioning, licensing, product training resources, product roadmap and support model, SLAs. Support throughout entire contract period.
+
+Proponent Background and Relevant Experience. Prime Proponent: Bounteous. Bounteous is a digital consultancy that helps large organizations solve complex problems through smart, user-friendly technology solutions. Bounteous has over ten years of experience managing and delivering enterprise content and AEM implementations including structured content solutions. Bounteous has worked with public sector clients including the Government of Alberta and the BC Ministry of Citizens' Services, giving our team a strong understanding of the accountability, governance, and operational standards that matter to public sector organizations. We offer expert recommendations and strategically optimize Adobe investments, shaping the outcomes of our client technology projects in cost-effective ways. As Prime Proponent, Bounteous leads all aspects of delivery including project management, implementation and training to help staff feel confident using the new system.
+
+Bounteous Credentials:
+- Award-winning Adobe Platinum Solution Partner and recognized industry thought leader
+- 300+ credentials across the Adobe Experience Cloud
+- Eight Adobe product specializations
+- 7+ years implementing Guides solutions
+
+Consortium Member: Adobe. Adobe has an established track record supporting public sector digital experience initiatives across Canada using Adobe Experience Manager (AEM). In Alberta, Adobe technology is used by the Government of Alberta, including for digital forms and citizen facing services built on AEM, supporting secure, accessible service delivery. Major municipalities such as the City of Calgary and the City of Edmonton have also leveraged Adobe Experience Manager to manage and deliver scalable web content and digital services. At the federal level, Adobe Experience Manager underpins large scale digital platforms for the Government of Canada, including Canada.ca, one of the country's most heavily used public websites. Adobe is committed to supporting complex governance models, high traffic environments, and accessibility and security requirements across all levels of government.
+
+Proposed Solution: Adobe AEM Guides. The solutions being proposed – Adobe Experience Manager Assets and Guides – have been supported and developed by Adobe for many years. Adobe has been designing, developing, and operating AEM Assets for well over a decade, evolving it from an on-premise DAM into today's fully managed AEM Assets as a Cloud Service. AEM Guides (formerly XML Documentation for AEM) has been developed and supported for many years as Adobe's native CCMS on AEM, and is now delivered as a cloud native service alongside AEM Assets.
+
+Key benefits include:
+- One central home for all content, replacing fragmented storage across SharePoint, personal drives, and email
+- Built-in review and approval workflows, so the right clinicians and subject matter experts are notified automatically and can provide feedback with ease
+- Reusable content components, allowing a change to a shared element (like a standard medication panel) to flow through to all relevant documents automatically
+- Version history and change tracking, so teams always know what changed, when, and by whom
+- Flexible publishing, generating content in PDF, Word, or HTML
+
+### Proponent should explain why they consider themselves, their technology and their team to be the right choice. Outline key strengths that distinguish the Proponent in the marketplace (innovations, best value, delivering on time and within budget, approach to building a highly effective team, value-adds).
+- category: Corporate capabilities - differentiators and team approach
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+**The Right Partner, the Right Platform, the Right Team.** Bounteous and Adobe bring together a uniquely powerful combination: a world-class content management platform backed by one of the most experienced Adobe implementation partners in North America. We are not simply reselling software, we are offering a complete, end-to-end solution delivered by a team that knows this platform inside and out, has a track record of successful public sector delivery, and is committed to making this project a success within the client's budget and timeline.
+
+**1) Innovations.** Adobe offers the only solution that combines a native DITA-based Component Content Management System (AEM Guides) with an integrated Digital Asset Management platform (AEM Assets). This unified approach enables the client to manage structured clinical content and multimedia assets, such as diagrams, infographics, and training materials all within a single, governed environment. Adobe's Smart Tagging AI, powered by Adobe Sensei, automates metadata tagging and enhances content discoverability, significantly reducing manual effort and improving governance. AEM Guides has many differentiated innovations including: (a) Component-Level Translation Management, with granular, component-level translation workflows that allow multilingual clinical content to be managed more efficiently by reusing translated components across documents, reducing translation costs and turnaround time; (b) Conditional Content and Variant Management, using conditional tags and filters so content can vary by region, audience (e.g., clinicians vs. patients), or care setting while ensuring consistency; (c) Structured Review and Collaboration, a built-in web-based review interface that allows subject matter experts and reviewers to comment directly on content without needing to learn XML or install additional tools; (d) Real-Time Content Validation, with real-time schema validation (e.g., DITA or custom XML) that reduces errors, improves quality, and supports compliance with clinical governance requirements; (e) Intelligent Content Reuse and "Where-Used" Tracking, giving full visibility into where each component is used across the content library; (f) Headless Content Delivery (Optional), supporting headless delivery of structured content via APIs so content can be published into portals, mobile apps, or other digital channels without reauthoring.
+
+**2) Best Value.** The proposed solution directly addresses requirements for structured authoring, content reuse, metadata governance, multichannel publishing, and seamless integration with Epic, SharePoint, ServiceNow, and enterprise SSO (AD/MS Entra). AEM Guides' native support for DITA ensures compliance with the requirement for content extractability and vendor neutrality. The inclusion of AEM Assets eliminates the need for a separate DAM, delivering long-term operational efficiency and cost savings. In addition, the platform is ISO 27001 and SOC 2 certified and offers Canadian data residency options.
+
+**3) Delivering on Time and Within Budget.** Bounteous brings a structured, proven approach to project delivery that minimizes risk and keeps engagements on track:
+- Agile, Phased Delivery: Rather than attempting to deliver everything at once, Bounteous uses an agile, phased approach, breaking the implementation into manageable stages with clear milestones and regular check-ins. This gives visibility into progress at every step and allows for adjustments without disrupting the broader timeline.
+- Proven Track Record: Bounteous has a demonstrated history of delivering complex AEM implementations on time and within budget for large organizations, including public sector clients in Alberta and British Columbia.
+- Adobe Partner Expertise: Bounteous holds hundreds of Adobe certifications and has co-authored Adobe certification exams. This depth of platform knowledge means our team spends less time figuring things out and more time delivering results.
+
+**4) Bounteous Approach to Building a High Performing Team.** The client will be supported by a dedicated, senior-led team assembled specifically for this engagement:
+- Senior Director, Client Services: Executive sponsor and escalation point; ensures strategic alignment and client satisfaction throughout the engagement.
+- Senior Project Manager: Day-to-day project oversight, milestone tracking, risk management, and stakeholder communication.
+- Senior Product Manager: Translates clinical content requirements into solution design; owns the product roadmap for the implementation.
+- Director, Content Strategy: Defines overall content strategy, governance model, and standards. Establishes content models, reuse approach, and lifecycle processes aligned to clinical and operational needs for the templates and components in the Pilot scope.
+- AEM Back End Architect & Training Lead: Leads the technical team, owns implementation design and configuration approach of the solution to meet the specific environment and integration needs and oversees development team. The architect is also responsible for developing and facilitating training sessions.
+- AEM Back End Developer: Hands-on build, configuration, and integration work.
+- QA Analyst: Ensures all deliverables are thoroughly tested and meet quality and performance standards before go-live.
+
+This team reflects Bounteous' commitment to bringing senior, experienced resources. Our AEM architects and developers are recognized within the industry as AEM subject matter experts, and our project managers have deep experience navigating the governance and approval requirements of public sector engagements. A globally distributed delivery model enables an effective balance of strategic alignment, delivery efficiency, and cost control. Senior strategic resources are aligned to the client's time zone, ensuring real-time collaboration, stakeholder engagement, and clear communication for planning, governance, and decision-making. Delivery roles, including development, architecture, and quality assurance, are supported by a dedicated offshore team in India. This model provides access to deep technical expertise, accelerates delivery through extended working hours, and ensures continuity of progress across time zones.
+
+**5) Value-Added Inclusions.** The proposal includes several value-added components at no additional cost, including self-paced eLearning for authors and administrators to reduce onboarding time, accelerate adoption and lower training costs long term. We offer integration accelerators for SharePoint and ServiceNow, flexible deployment options to meet security and residency preferences, and a full enterprise Digital Asset Management Solution (DAM).
+
+### The Proponent should provide an organizational chart. The chart should focus on the relevant portion of your organization, while the response should explain the philosophy behind the structure and how it serves your customers.
+- category: Organization structure and delivery model
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+Bounteous is organized into five core Business Units: Consumer, High Tech (including Healthcare), Diversified, Telecommunications, and Financial Services. This structure ensures that our teams are aligned to industry-specific realities, bringing relevant regulatory knowledge, operational context, and domain expertise, particularly important in healthcare environments.
+
+Within each Business Unit, engagements are supported by shared global practices, including our Adobe Practice. This provides access to deep platform expertise in Adobe Experience Manager Guides, ensuring that every implementation benefits from established standards, accelerators, and specialized technical knowledge, regardless of geography.
+
+Our organizational philosophy is built on balancing industry alignment, platform expertise, and delivery scalability. Rather than operating in silos, we intentionally integrate these dimensions to ensure that strategy, technology, and execution remain tightly connected throughout the engagement lifecycle.
+
+At the engagement level, we operate through a structured delivery model consisting of Executive Leadership, Program Leadership, and cross-functional Delivery Pods. Executive Leadership provides strategic oversight and ensures alignment to business outcomes. Program Leadership drives day-to-day governance, risk management, and delivery accountability. Delivery Pods, comprised of architects, developers, QA, and content specialists, execute the work in an agile, iterative manner.
+
+This model is intentionally designed to combine local, senior leadership aligned to your time zone with a globally distributed delivery team. This ensures strong stakeholder engagement and governance while enabling scalable delivery capacity, access to specialized expertise, and extended delivery coverage across time zones. The result is a structure that supports clear accountability, efficient decision-making, and consistent delivery quality, while remaining flexible enough to adapt to evolving priorities throughout the program.
+
+### Provider Company Overview: company name, parent company, industry (NAICS), headquarters, date founded, ownership, years providing outsourced product engineering, number of employees, quality/security/service-management certifications, and financial statements.
+- category: Company profile
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+- Company name: Bounteous Inc. - privately held, no ticker
+- Parent company: New Mountain Capital
+- Industry (NAICS): 541511 Custom Computer Programming Services / 541512 Computer Systems Design Services
+- Headquarters Location: Frisco, TX
+- Date Founded: 2003
+- Company Ownership: Private - New Mountain Capital
+- Number of years providing outsourced product engineering or software engineering services: 20 years
+- Number of employees: Total / Product Engineering Services: 5,500 / 4,000
+- Certifications: ISO 27001:2022; SOC 2 Type II; ISO 9001; CMMI level; other. Individual: 1,000+ LLM, hyperscaler and platform certifications.
+- Financial information: Bounteous is a privately held company, and as such, does not typically provide detailed financial information. To meet this requirement, we have included a letter from our bank and a letter from our CFO, documenting our financial standing and well-being. We have audited financial statements, and if selected as your partner, we'd be happy to discuss and share additional financial information that may be required.
+
+### Provider Current Market Position and Strategy.
+- category: Market position and strategy
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous positions itself as an AI services firm: a partner that combines engineering, experience, platforms and agentic AI to deliver enterprise outcomes, rather than a capacity provider. With more than 5,000 professionals across India, the United Kingdom, Singapore, the United States and Canada, 70+ Global 2000 clients and 20+ decades-long client relationships, we compete with the global product engineering firms on scale while differentiating on AI-native delivery and depth of client intimacy.
+
+In outsourced product engineering, our Intelligent Product Engineering offering re-orchestrates the full software development lifecycle through an AI agent framework governed by expert engineers, compressing release cycles, eliminating repetitive work and raising quality.
+
+Our partner ecosystem underpins this position: Anthropic (Claude, Claude Code, AI agents, code modernization), AWS (Advanced Tier Services Partner with DevOps, Microsoft Workloads and Migration competencies), Microsoft (Cloud Partner), Google (Cloud Partner), Salesforce (Summit Partner), OpenAI, Databricks, Snowflake and ServiceNow. Bounteous has received 70+ analyst mentions and inclusions from Forrester, Gartner, Everest Group and IDC.
+
+Proof Points:
+- For Quest we provide engineering and L2/L3 support across Information Systems Management, Platform Management, One Identity and OneLogin products, under a partnership that began with a 2020 RFP.
+- We also run security managed services for NomNom (90 million threats blocked across 9.3 billion requests).
+
+### Describe your experience designing, developing, and supporting franchise, dealer, distributor, retail, or other multi-location digital platforms. Please provide specific examples and outcomes achieved.
+- category: Franchise and multi-location experience
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Franchise networks. We are currently partnering with Wasserstrom to reimagine its franchisee commerce experience, including a first-of-its-kind interactive store configurator and AI-powered search, recommendations, and chat. The architecture is deliberately built to start with a single franchisee brand and then expand rapidly across multiple franchisee networks, which is the same sequence Fortidia has described for PostNet and then AlphaGraphics and World Options. For 7 Brew Coffee, a fast-growing drive-through chain, we built a centralized franchise portal and employee intranet in four months, giving every location a single destination for news, documents, training, and support, and establishing brand consistency across a scaling network. Franchisee enablement, the ability to run a location with minimal technical effort, is the heart of both engagements. Dealer and distributor platforms. For Crown Equipment, a global material handling leader, we built a best-practice framework in AEM …
+
+### Please provide one detailed case study that most closely matches the following requirements: Multi-brand environment Franchise or multi-location operations Ecommerce capabilities Customer lead management Content administration by business users Complex integrations Please describe objectives, challenges, solution architecture, outcomes, and lessons learned.
+- category: Case study
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Wasserstrom Franchise Commerce Transformation Objectives. Wasserstrom engaged Bounteous to reimagine franchisee commerce from the ground up and to do it in a way the company could own and run itself. The engagement began with a platform assessment and the conceptualization of a first-of-its-kind interactive store configurator, and it established a unified, multi-storefront architecture designed to start with a single franchise brand and become the template for the next. From day one, enabling Wasserstrom’s four-person internal team to operate the platform independently was a primary goal, not an afterthought. Discovery produced detailed total cost of ownership models and a multi-year investment framework, so the business case holds as the platform scales across brands. Challenges. Before Bounteous, every franchise equipment resupply order ran through email or a phone call to an account manager. This was Wasserstrom’s first ecommerce and marketing platform of any kind, and the company i…
+
+### What differentiates your organization from competitors in digital experience platform implementations?
+- category: Differentiators
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous brings a differentiated combination of end-to-end digital expertise, AI-enabled delivery, and scalable execution to accelerate PostNet’s digital transformation and drive long-term business value. - Integrated, End-to-End Delivery – Bounteous brings forward a unified strategy, experience design, engineering, content, SEO, and analytics within a single, accountable team, ensuring seamless execution and alignment across all workstreams. - AI-Accelerated Delivery – Bounteous Arc (our AI agent framework) will accelerate requirements definition, development, and quality assurance while maintaining human oversight, technical governance, and production readiness. - Composable Architecture Expertise – We will leverage our deep experience with modern headless platforms, including Storyblok and React, to deliver a scalable, flexible architecture integrated with PostNet’s existing technology ecosystem. - Scalable Global Delivery – We combine US-based strategic leadership with global deli…
+
+### Please identify all proposed subcontractors and describe their role in the proposed solution.
+- category: Subcontractors
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+We do not anticipate the use of any subcontractors at this time.
+
+### Do you offer any value-added services (e.g., inventory management, product training, technical workshops)?
+- category: Value-added services
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous is a full-service partner, and the engagement PostNet is scoping is a starting point that provides an opportunity for us to earn a broader long-term partnership. We are built to grow with a client as their needs change, and that is how most of our relationships actually work: many of our clients have partnered with us over many years, and some over decades, expanding the scope of what we do together as new priorities emerge. We expect the same trajectory with Fortidia and PostNet, with this website platform as the foundation for broader work across PostNet and the AlphaGraphics and World Options brands. That expansion is possible because of the breadth behind the team on this engagement. Bounteous brings together strategy, experience design, digital engineering, cloud, data and AI, analytics, and marketing under one roof, with cross-functional teams of lead practitioners rather than a single-discipline shop. As value-added services evolve, PostNet can draw on that full range …
+
+### Based on the requirements outlined in this RFP, please explain why your organization is uniquely qualified to support Fortidia's multi-brand digital experience strategy, including PostNet and future brand expansion initiatives.
+- category: Why Bounteous
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous is uniquely qualified to support PostNet because we understand that a website for a franchise network is never built for one audience. Success here means serving several groups at once, each with different needs, and being accountable to all of them in the quality of what we deliver. That is the discipline this engagement demands, and it is the discipline we have built our practice around. We see this not as a project with an endpoint but as a long-term partnership, the kind many of our clients have sustained with us over many years and some over decades, where we keep pace with needs as they evolve rather than delivering once and stepping away. For PostNet specifically, we are accountable to three distinct stakeholder groups, and we design for all three from the start. The franchisees. The franchisee committee reviews this investment and ultimately pays for it, and most franchisees run their centers without deep technical resources. If a routine task requires a technical ski…
+
+### Company's Legal Name.
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous, Inc.
+
+### Parent Company's Name (if applicable).
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+The company is not a subsidiary of any parent company.
+
+### Company's Phone Number.
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+(877) 220-5862
+
+### Company's URL.
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+https://www.bounteous.com
+
+### Business Inception Date.
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+2003
+
+### Total number of employees.
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+~5000
+
+### Is your company a BECU member?
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+No
+
+### Is your company certified as diverse (i.e. minority owned, women owned, etc.)?
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+No
+
+### Provide a brief overview of your company.
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We’re an end-to-end digital transformation consultancy helping leading companies win by continually innovating brand experiences that drive results. We accelerate the seamless delivery of cutting-edge technology solutions, immersive experiences, and actionable insights to drive impactful business outcomes.
+
+### Company's Corporate Address.
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+6303 Cowboys Way, Suite 375. Frisco, Texas 75034
+
+### Are there multiple corporate and/or primary operating locations?
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes. The company operates across multiple offices and remote workers; its global delivery model uses cross-functional teams from multiple locations rather than assigning work to individual offices.
+
+### If Yes, include an attachment that provides the location's name, address, Legal Entity Name (if different), # Employees and Primary Services provided from each location.
+- category: Company information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We have offices in the following cities: Chicago: 4115 N. Ravenswood Avenue Suite 101 Chicago, IL 60613 United States Frisco: 6303 Cowboys Way, Suite 375 Frisco, Texas 75034 United States Bengaluru: 2nd Floor, Umiya Business Bay, Tower 1, Cessna Business Park, Marathahalli-Sarjapur, Outer Ring Road Bengaluru – 560103 India Chennai: 8th Floor, Global Infocity Park, #40, Dr MGR Main Rd, Perungudi Chennai, Tamil Nadu 600096 India Gurugram: Units 705-709B, 7th Floor, Tower 1 Magnum Towers, Golf Course Extension Road, Sector 58, Gurugram – 122011 India Hyderabad: Floor 4, Survey Numbers: 27/1, 27/2, 27/3 and 27/4, Fairfield by Marriott No: 2 , Nanakramguda, Gachibowli, Hyderabad – 500032 India We also have full-remote employees working in the United States, Canada, Europe, Mexico, Singapore, and India. We offer a cross-section of services across all of our locations.
+
+### Does your company have a Dun & Bradstreet Data Universal Numbering System (DUNS) Number?
+- category: Financial information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes
+
+### If Yes, please provide your company's DUNS Number.
+- category: Financial information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+135553241
+
+### Is your company Public or Private Company?
+- category: Financial information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Private
+
+### If Private: Will your company participate in RapidRatings' FHR Exchange to support scalability and security? Registration includes a non-disclosure agreement (NDA) and provides control over the level of financial data disclosure. Confirmation of compliance with this request is required. Note: If the required information is not shared via the FHR (Financial Health Rating) Exchange, RapidRatings will record the non-participation. BECU may consider this a risk factor during the RFP evaluation process.
+- category: Financial information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes.
+
+### Please provide the Company's Annual Earnings.
+- category: Financial information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We do not disclose annual earnings publicly because we are a privately held company. Please see attached for a letter from our bank and a letter from our CFO documenting the company’s financial standing.
+
+### What percentage of total revenues are invested in research & development?
+- category: Financial information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+~5%
+
+### What percentage of total revenues is generated from the proposed solution during the current fiscal year?
+- category: Financial information
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Less than 1 percent.
+
+### What percentage of the client base consists of financial institutions?
+- category: Client base
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+20%-25%
+
+### Provide examples of relevant client partnerships and experience with US-based financial institutions similar in size to BECU ($20-25 billion in assets under management) as well as relevant client partnerships and experience with domestic credit unions or community banks regardless of size.
+- category: Financial services experience
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Financial Services is the largest industry vertical within Bounteous and the most foundational part of our DNA going back 25+ years. We've been a leading digital partner of Chase, Fiserv, CIT, Morgan Stanley, Fidelity, Jackson National, CIB, Global Atlantic, and Univest, helping each drive digital transformation and enhancing the acquisition, cross-sell/up-sell, and loyalty experiences, front-end and back-end. Please refer to the supplemental response to see the caliber of relevant work we've delivered for your peers and adjacent Financial Services companies. Our unique ability to mold our approach, team, and delivery to BECU's needs while leveraging our deep industry expertise is the perfect combination for driving transformation within a credit union. We're the right short-term and long-term partner, and we're ready to invest in BECU's success.
+
+### Has your company been involved in any merger or acquisition activities within the past three years?
+- category: Mergers and acquisitions
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous merged with Accolite Digital in 2024.
+
+### If Yes, please provide a list of companies acquired or merged with in the past three years, along with the services those companies provided.
+- category: Mergers and acquisitions
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+The merged entity Bounteous, inc. is an end-to-end digital transformation services consultancy with 5,000 employees serving clients globally. Our expertise spans customer experience optimization, comprehensive cloud services, data engineering, AI enablement, and digital innovation. We combine strategic consulting with deep technical capabilities to deliver measurable business outcomes for enterprise clients.
+
+### What differentiates your approach from other CMS integrators?
+- category: Business requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+• We operate under Co-Innovation engagement model, which is explicitly designed to align incentives, accelerate value creation, and move beyond one-time CMS implementations. • We work as a true partner, starting with shared business objectives and outcomes, not just platform requirements or feature delivery. • Our model combines strategy, delivery, and optimization in a continuous loop, integrating strategic insight development, digital flow optimization, and ongoing enablement across talent, data, methods, and technology. • We use a value-aligned, transparent engagement and pricing structure, supported by clear governance and performance measurement to ensure predictability and accountability. • Innovation is continuous, driven by instrumented experiences across the ecosystem and ongoing insights that inform both strategic direction and tactical optimization. • We leverage agile delivery to enable faster learning cycles, efficient decision-making, and consistent progress without over-…
+
+### Provide case studies of at least 3 relevant implementations in the past 24 months.
+- category: Implementation methodology
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Please see our supplemental response for a full breakdown of our JPMC, Chico's, Merrick Bank, and CIT Bank implementation and digital transformation case studies.
+
+### What official partner tier do you hold with the platform (e.g., Adobe Gold, Sitecore Platinum)?  Please specify by platform, firm years of experience
+- category: Client support
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We are currently an Adobe Gold Solution Partner and have been their partner for over 15 years. We are currentlyworking closely with Sitecore, ContentStack, and Optimizely on multiple engagements and look to establish a partnership with them as well. Other platforms: Acquia: Elite Partner and Certified DXP Practice Salesforce: Summit Level Consulting Partner, member of Agentforce Partner Network AWS: Advanced Tier Services Partner
+
+### How many certified developers/architects do you have for this platform?  Please specify onshore, offshore and nearshore counts as well as if these are direct hire or contractors
+- category: Client support
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We do not plan on hiring any contractors for this engagement. Our Adobe certifications include: Total certified North American Developer employees: 44 Total certified North American Architect employees: 9 Total certified offshore Developer employees: 10 Total certified offshore Architect employees: 5
+
+### Describe your experience implementing this specific CMS platform. Provide at least 3 similar projects with references.
+- category: Platform requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Please see our supplemental response for a full breakdown of our JPMC, Chico's, Fiserv and CIT Bank implementation and digital transformation case studies.
+
+### What expertise do your team members have with this CMS? Include certifications, roles, and average years of experience.
+- category: Platform requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We have  experience with all leading CMS/DXP platforms (including the 4 outlined for this RFP). In terms of years of experience: - Technical leadership and architects average experience: 10–15 years. - Backend developers (CMS core, integrations, APIs) average experience: 6–12 years. - Frontend developers and headless specialists average experience: 4–8 years. - DevOps and cloud engineering average experience: 5–10 years. Majority of our certifications are focused on Adobe:  Total certified North American Developer employees: 44 Total certified North American Architect employees: 9 Total certified offshore Developer employees: 10 Total certified offshore Architect employees: 5
+
+### Number of Employees: How many employees does your organization have globally? (Adobe's answer)
+- category: Vendor information
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] In 2025, Adobe operated with a global workforce of approximately 34,500 people.
+
+### Number of Offices: How many offices does your organization operate globally, and in which regions? (Adobe's answer)
+- category: Vendor information
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Adobe operates globally across the Americas, EMEA, and APAC, with major hubs supporting product development, customer success, services, and enterprise support worldwide. The company has a presence in cities such as San Jose, CA, Boston, Washington D.C., New York, Seattle, Salt Lake City, San Francisco, Mexico City, Ottawa, Beijing, Hong Kong, Shanghai, Tokyo, Seoul, Singapore, Bengaluru, Mumbai, Sydney, Amsterdam, Paris, Dublin, Milano, Barcelona, and London. Adobe provides regional support through these global offices, ensuring a widespread operational footprint. This extensive network allows Adobe to cater to diverse markets and offer localized support and services, enhancing its ability to meet the needs of customers worldwide.
+
+### Primary Geographic Market Area: What are your primary geographic market areas for marketing automation platform delivery and support? (Adobe's answer)
+- category: Vendor information
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Global enterprise delivery and support across North America, Europe, the Middle East, Africa, and Asia Pacific, with regional support for localization, governance, and enterprise operations.
+
+### Primary Industry/Size Market: What primary industries and customer segments (company size) do you serve with your marketing automation platform? (Adobe's answer)
+- category: Vendor information
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Adobe serves mid-market through large enterprise organizations across technology, financial services, manufacturing, healthcare, life sciences, public sector, media, and other regulated B2B environments.
+
+### Number of years as a Marketing Solution Provider: How many years have you operated as a marketing automation or marketing solutions provider? (Adobe's answer)
+- category: Vendor information
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Adobe has decades of experience delivering enterprise digital marketing, customer journey, analytics, content, and marketing automation solutions, including longstanding B2B expertise through Marketo Engage and Adobe Experience Cloud.
+
+### Full financial data: Please provide relevant financial information that demonstrates your organization's financial stability and long-term viability as an enterprise MAP provider. (Adobe's answer)
+- category: Vendor information
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: https://www.adobe.com/investor-relations/financial-documents.html
+
+[Adobe's answer, not Bounteous's] For information on financial data of Adobe Inc, please see: https://www.adobe.com/investor-relations/financial-documents.html
+
+### Industry Recognition: What industry recognition or analyst acknowledgments has your marketing automation platform received in 2024 and/or 2025? (Adobe's answer)
+- category: Vendor information
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Adobe has received significant industry recognition for B2B marketing automation and AI-enabled marketing capabilities. Marketo Engage has been recognized by major analysts for B2B marketing automation leadership, while Adobe's broader B2B portfolio, including Adobe Journey Optimizer B2B Edition, is recognized for innovation in buying-group orchestration, AI-assisted engagement, extensibility, and enterprise scale.
+
+### Implementation/Support Partner - Number of Employees: How many employees does the proposed implementation or support partner have?
+- category: Vendor information (implementation partner)
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+Bounteous employs 5,000+ expert team members across the Americas, APAC, and EMEA. This globally distributed workforce spans strategists, technologists, data scientists, experience designers, marketing practitioners, and cloud engineers, enabling Bounteous to deliver integrated digital transformation services across time zones and geographies. Contentful Teams are embedded across North America, Europe, and Asia, with delivery centers in key markets including the United States, India, and the United Kingdom, ensuring clients benefit from both onshore strategic leadership and scalable global delivery capacity.
+
+### Implementation/Support Partner - Number of Offices: How many offices does the proposed partner operate, and in which regions?
+- category: Vendor information (implementation partner)
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+Bounteous has four (4) physical office locations in North America, with hybrid/remote team members across 40+ states and Canada. Bounteous has EU offices located in London, Budapest, and Paris. Bounteous has APAC/India locations in Singapore, Bengaluru, Chennai, Gurugram, and Hyderabad.
+
+### Implementation/Support Partner - Primary Industry/Size Market: What industries and customer segments does the partner primarily support?
+- category: Vendor information (implementation partner)
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+Bounteous has a vast and diverse client portfolio. Bounteous serves 10 primary industry verticals: Financial Services, Healthcare, Telecommunications, Retail, Restaurant & Convenience, Consumer Goods, Logistics, Travel & Hospitality, Industrial & Manufacturing, and Media, Tech & Entertainment. Bounteous serves over 300 Fortune 1,000 and high-growth clients, solving mission-critical problems across these industries. Their client base spans both large enterprise and mid-market companies.
+
+### Company case study 1 (Labcorp) - Reference Availability: Are you willing to facilitate an introduction to this reference upon request?
+- category: Company references
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+To be confirmed upon down selection.
+
+### Company case study 2 (Mayo Clinic Laboratories) - Reference Availability: Are you willing to facilitate an introduction to this reference upon request?
+- category: Company references
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+To be confirmed upon down selection.
+
+### Length of time your company has been in business.
+- category: General
+- source: Jackson National EB Testing RFP; Jackson National AEM Conversion RFP
+- last_updated: 2026-08-01
+- links: —
+
+Bounteous was established in 2003 and has been in business for 22+ years.
+
+### Ownership relationships with other Type of Services companies.
+- category: General
+- source: Jackson National EB Testing RFP; Jackson National AEM Conversion RFP
+- last_updated: 2026-08-01
+- links: —
+
+Bounteous is a privately held company majority-owned by New Mountain Capital, LLC (NMC), a private equity firm. Bounteous does not directly own other services companies that operate independently outside Bounteous/Accolite.
+
+### Indicate if your company qualifies as a diverse business enterprise (e.g. minority business enterprise, woman business enterprise, disabled veteran business enterprise, or any other qualifying certification type).
+- category: General
+- source: Jackson National EB Testing RFP; Jackson National AEM Conversion RFP
+- last_updated: 2026-08-01
+- links: —
+
+No, Bounteous is a not certified diverse business enterprise.
+
+### Anticipated changes in ownership or major policy during the period of the proposed work. If such change is anticipated, the scope and effect thereof shall be defined.
+- category: General
+- source: Jackson National EB Testing RFP; Jackson National AEM Conversion RFP
+- last_updated: 2026-08-01
+- links: —
+
+No.
+
+### Experience evaluating or implementing Product Information Management (PIM) solutions
+- category: Vendor qualifications
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. Bounteous has hands-on experience both evaluating and implementing PIM solutions across enterprise catalogs: Chico's FAS — We implemented Akeneo as the PIM within a best-of-breed composable stack. Staples Canada — We custom-integrated Akeneo for a 650K+ SKU catalog via a bespoke Akeneo–Shopify connector ("Voyageur"), recognized with Akeneo's 2020 B2C Project of the Year award. Our PIM partnerships span Akeneo, InRiver, Salsify, EnterWorks, and Informatica. Supporting evidence: We have included detailes for each case study as part of the accompanying proposal deck.
+
+### How many Marketo consolidation projects has your firm completed? (Single select: 1-5 / 6-10 / 11-20 / 20+)
+- category: Experience and credentials
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+6-10.
+
+### Have you completed a consolidation involving multiple business units, brands, or lines of business within the financial services industry? (Single select: Yes / No)
+- category: Experience and credentials
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+No.
+
+### If yes, provide one representative example, focusing specifically on how you approached consistency of delivery and operations. If no, please put N/A.
+- category: Experience and credentials
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+N/A.
+
+Adjacent experience in financial services and other regulated industries:
+
+In payments, we helped Western Union consolidate fragmented marketing platforms and providers into one data-orchestration engine and single customer view, enabling coordinated email, SMS and mobile push campaigns. Campaign preparation time fell from about six hours to 30 minutes, and SMS conversion doubled.
+
+In regulated life sciences and diagnostics, we are moving two business units of a global company off legacy marketing automation onto two Adobe Marketo Engage instances, one per business unit, under one governance model (naming, folder and workspace structure, program templates, consent handling and QA gates), while preserving each business unit's own campaigns, data model and lead scoring. For a logistics client, we run one Marketo instance with bi-directional CRM sync across four strategic business units.
+
+In financial services, we built a custom integration for Hartford Funds, a provider of mutual funds and 529 college savings plans, that uses the Marketo APIs to apply campaign tracking automatically to every email. It replaced a manual, error-prone process and made reporting accurate across Google Analytics and the data warehouse.
+
+For a national audit, tax and advisory firm, we implemented Marketo Engage end to end, including its full asset set, alongside a new AEM website and Adobe Analytics, with custom AEM forms integrated with Marketo for progressive profiling.
+
+In regulated health insurance, our Marketo architects embedded with HCSC, an insurer with more than 26 million members, to make its Marketo platform scalable: architecture recommendations, data modeling, campaign assessment, migration planning and enablement for its developers and marketers.
+
+### Describe the most complex Marketo consolidation you have delivered and the measurable outcomes achieved.
+- category: Experience and credentials
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Client and industry: Alteryx, a global analytics software company.
+
+Source and target: Two enterprise Marketo Engage instances (Alteryx and the acquired Trifacta) consolidated into one standalone Marketo instance after the acquisition.
+
+Integration complexity: The consolidation brought both brands' programs and data into a single target architecture and included a data strategy for about 10 million engagement data points.
+
+Scale: About 160 campaign programs, more than 60 email templates and 2.8 million customer records migrated into the consolidated instance.
+
+Timeline: About four months from start to consolidated instance.
+
+Outcomes: One Marketo ecosystem across both brands; redundant platform renewal avoided (about USD 500,000 per year); a single, governed instance for both teams going forward.
+
+We are applying the same discipline at larger scale for a global, HIPAA-regulated diagnostics company, moving two business units off legacy marketing automation onto two Adobe Marketo Engage instances with Salesforce, Adobe Real-Time CDP and Customer Journey Analytics; one business unit alone held 531 emails, 112 forms, 138 landing pages and 651 campaigns.
+
+### Please note any recent mergers, acquisitions, or changes of ownership
+- category: Company Information
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+In May 2026, Bounteous acquired Cartesian, a specialist analytics and data science firm with over 35 years of experience turning complex operational data into decisions that drive business performance. For KnitWell, this acquisition is directly relevant. Consolidating eight brands onto a unified technology and data foundation — while scaling AI across them — requires a partner who can address the data layer, not just the delivery layer. Bounteous now brings that capability end-to-end: from engineering and product delivery through the analytics and data science infrastructure that determines whether AI investments produce results.
+
+### Please list your top 3 customers and your % share of business with them
+- category: Company Information
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Morgan Stanley: 11%. Verizon: 4%. British Telecom: 4%.
+
+### Please share 3 references of your current fashion/apparel industry customers. Please list at least one customer you provide IT External labor services to
+- category: References
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+PetMeds (Umesh Sripad, CTO), J. Hilburn (Nate Lucas, CTO), and Hanna Andersson (Mike Frazzini, CTO). Services provided to each: IT External Labor Services. Contact details: "We'd be glad to facilitate a reference call."
+
+### Please describe Supplier's financial condition and provide at least 3 statistics that demonstrate financial stability.
+- category: Company Information
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous is a privately held company with stable institutional ownership and a diversified client base. Bounteous does not share audited financial statements externally. Where a prospective client has a specific financial-diligence requirement, Bounteous can offer a call with a representative from its finance team under appropriate confidentiality protections.
+
+### # of Employees
+- category: Company Information
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+5,093
+
+### 2025 Total Revenue (numeric):
+- category: Company Information
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+$364,000,000.00
+
+### Number of years in Business:
+- category: Company Information
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+23
+
+### DUNS #:
+- category: Company Information
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+135553241
+
+### Please describe your business structure, identify and distinguish "doing business as" (DBA's) and legal entities. Provider must provide the name of the legal entity that would be contracting with Pilot Company if selected as a Preferred Services Provider because of this RFP
+- category: Business Structure
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous, Inc., is a domestic for-profit corporation organized under the laws of the State of Delaware. Bounteous has a small portfolio of domestic and international DBAs that are being retired in July 2026. Bounteous, Inc. is the sole domestic contracting entity.
+
+### Description of business structure
+- category: Business Structure
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous, Inc. is the ultimate parent company. No individual holds 25% or more of the capital or voting rights directly. Bounteous is backed by institutional investors including New Mountain Capital.
+
+### Identified DBA's and legal entities
+- category: Business Structure
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+N/A
+
+### Name of legal entity that would be contracting with Pilot Company
+- category: Business Structure
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous, Inc. (a Delaware corporation).
+
+### Describe your capabilities at the main on-shore location (Frisco, TX) and how it serves the rate card (Capabilities by Locations 3.1.1 / 3.2.1)
+- category: Capabilities by Location
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Frisco, TX is Bounteous' headquarters and the main location for our on-shore rate card. Our U.S. workforce operates on a distributed, remote-first model, giving Pilot access to talent nationwide rather than a single branch catchment. This model keeps overhead competitive, while maintaining enterprise-grade onboarding, security, time-tracking, and performance governance across all remote resources.
+
+### Provide your service-worker locations by mode of service (closest branch, country, years of operations, number of workers currently staffed)
+- category: Capabilities by Location
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+On-Shore (Remote), top location: Frisco, TX and Boston, MA (USA); 23 years of operations; 630 workers staffed; main location for on-shore rate card rates: Y. On-Shore (Remote), 2nd location: Toronto and Montreal (Canada); 23 years; 178 workers; main rate card location: N. Off-Shore, top location: Chennai, Gurugram, Hyderabad, and Bengaluru (India); 23 years; 4,105 workers; main rate card location: Y. Off-Shore, 2nd location: London, Budapest, Paris, and Singapore (Great Britain, Hungary, France, Singapore); 23 years; 132 workers; main rate card location: N. Off-Shore, 3rd location: Mexico City (Mexico); 23 years; 20 workers; main rate card location: N.
+
+### Do you have a diversity, equity, and inclusion program?
+- category: Diversity
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous is committed to a diverse and inclusive workforce. Additional public-facing information is available at Bounteous.com. Bounteous does not maintain a formal supplier diversity program. Client-specific supplier diversity requirements are coordinated at the engagement level.
+
+### If you have a diversity, equity, and inclusion program, can you please describe your program?
+- category: Diversity
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+See above.
+
+### What is the average tenure of Services workers local to Knoxville, TN? (If applicable) Please provide any detail related to this average tenure.
+- category: Tenure
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Services workers in the USA maintain an average tenure of 6 years.
+
+### What is the average tenure of Services workers that are offsite in the USA? (If applicable) Please provide any detail related to this average tenure.
+- category: Tenure
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Services workers in the USA maintain an average tenure of 6 years.
+
+### What is the average tenure of Services workers at an offshore location referenced on the Rate Card? (If applicable) Please provide any detail related to this average tenure.
+- category: Tenure
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Services workers in offshore locations maintain an average tenure of 3 years.

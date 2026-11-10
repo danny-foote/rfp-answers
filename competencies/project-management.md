@@ -1,6 +1,6 @@
 # Project Management
 
-_114 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
+_189 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
 
 ### What is your ratio of clients to PMs?
 - category: Team Questions
@@ -705,6 +705,9 @@ Coordinates efforts between various teams to get the project delivered on time a
 ### Please describe the overall approach to providing account management services and how you will manage the Shake Shack relationship
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -716,6 +719,9 @@ The current Account Management model we are providing CLIENT is similar to what 
 ### Describe your approach of hosting Client Leadership teams in your Global Delivery Centers as part of the periodic Business Reviews and the logistics around it ?
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -727,6 +733,9 @@ We are currently doing this for other global delivery engagements. For eg: An ap
 ### Describe how you build collaborative team structure with client organizations, and build a 'one team' engagement model?
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -740,6 +749,9 @@ Many of our clients have dedicated teams as part of our Co-Innovation partnershi
 ### Please described your proposed approach to business and relationship reviews
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -758,6 +770,9 @@ Dining Client: We have monthly leadership meetings to address any critical relat
 ### How will you determine the resources required to support the scope of services to be covered by this agreement?
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -771,6 +786,9 @@ Bounteous will establish a connected and committed team who will partner through
 ### Describe how you will obtain a deep understanding of ShakeShack culture and business objectives.
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -790,6 +808,9 @@ CURRENT CLIENT EXAMPLE: A Multi-Brand Client: While our team gathers solid busin
 ### Please provide details of your proposed transition strategy & timeline (including ramp up and ramp down)
 - category: Transition Planning
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -807,6 +828,9 @@ CURRENT CLIENT EXAMPLES
 ### Please describe the resources Shake Shack will be expected to provide in support on the transition
 - category: Transition Planning
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -829,6 +853,9 @@ CURRENT CLIENT EXAMPLE: The client provided:
 ### Explain how your transition will be fast tracked based on your existing knowledge of Shake Shack Systems?
 - category: Transition Planning
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -840,6 +867,9 @@ When one of our larger dining clients decided to launch ordering sites in Canada
 ### Describe how you help clients maintain and update their roadmaps
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -853,6 +883,9 @@ CURRENT CLIENT EXAMPLE: A Coffee Client: Every year, we revisit their roadmap as
 ### Describe how you'd propose the work intake process is managed
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -868,6 +901,9 @@ CURRENT CLIENT EXAMPLE: A Digital and CRM client: We meet on a bi-weekly basis t
 ### Describe how you'd approach ramping resources up and down to support spikes in new feature investments
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -879,6 +915,9 @@ CURRENT CLIENT EXAMPLE: A large dining client has two contracts with us. One is 
 ### Please describe your proposed approach to managing and reporting time and expense allocations
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -892,6 +931,9 @@ For one of our multi-brand restaurants, we track time in Open Air to various job
 ### What performance management approach e.g. SLA / SLOs and structure would you propose for the scope outined in this RFP and the operating model(s) you're proposing
 - category: Performance Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -933,6 +975,9 @@ Step 8:
 ### Will you incoprorate a system of rewards and credits for achieving / not achieving agreed service levels?
 - category: Performance Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -946,6 +991,9 @@ On a quarterly basis, a core group of client stakholders assess Bounteous' perfo
 ### Will you manage project documentation in accordance with SS standards (currently Github, JIRA and Confluence)
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -957,6 +1005,9 @@ We are quite flexible in how clients perfer to manage documentation. However, we
 ### What is your propsed team size and structure to meet Shake Shack's requirements?
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -982,6 +1033,9 @@ CURRENT CLIENT EXAMPLE: For one of our clients, we partner with them on Digital,
 ### Where do you typically see synergies in application management and operations type services for digital applications and analytics / data warehousing?
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -995,6 +1049,9 @@ Our analytics practitioners currently work within the digital platforms teams on
 ### Decribe your approach to supporting AMS and operations services for digital application, data warehousing, enterprise integration and enterprise reporting solutions.
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1013,6 +1070,9 @@ One of our current clients requires significant support for a complex and critic
 ### Please describe regular reporting you'd propose to provide to Shake Shack (account, project, ams, etc.)
 - category: Reporting
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1036,6 +1096,9 @@ CURRENT CLIENT EXAMPLE : A Multibrand QSR: As an agile client, with a T&M team, 
 ### Proposed approach to track and report performance against agreed standards and targets
 - category: Reporting
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1064,6 +1127,9 @@ We review all of these weekly and present a high level of our findings and deep 
 ### Please list any 3rd party providers that would potentially be involved in delivering Shake Shack work
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1075,6 +1141,9 @@ CURRENT CLIENT EXAMPLE: For one of our medium sized dining clients, we used thir
 ### Describe how your application development standards contemplate regulatory and privacy requirements e.g. CCPA
 - category: Account Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1086,6 +1155,9 @@ We have used this process for clients such as Chase, Ally, Wawa, FiServ and any 
 ### 24 x 7 x 365 uninterrupted application and system availability.
 - category: Digital Operations Management Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1097,6 +1169,9 @@ For monitoring our customers onboarded in AWS, the tools we use are often New Re
 ### Supplier is expected to be able to rapidly scale resources and team structure as project requirements dictate. Describe resource timeline requirements and processes. The following skill sets are assumed: Project Management, Business Analysis, Web Development (React), iOS, Android, Java, Quality Assurance DevOps. Please describe the roles and team organization expected, how team sizes are determined, and lead time for changes to resources assigned to the project.
 - category: Team Questions
 - source: Domino's API Global Aggregator Integration RFP
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1108,6 +1183,9 @@ We partner with our clients to develop forward-looking resource plans that balan
 ### Discuss how quickly your company can scale including flexibility to adapt to team changes during a project while ensuring minimal impact to project timeline, etc.
 - category: Scalability
 - source: Domino's API Global Aggregator Integration RFP
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1117,6 +1195,9 @@ From an ongoing perspective, we can often support Just In Time staffing by spinn
 ### Describe your end to end process around project, onboarding teams, resource assignments, how members are assigned to teams, what levels of resoures would be maintained.
 - category: Resource Organization
 - source: Domino's API Global Aggregator Integration RFP
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1132,6 +1213,9 @@ For this engagment, the majority of team members would be fully dedicated and wi
 ### Resource Selection - Describe proces for selection and removal of resources assigned to the project. What control and ability does Domino's have to select resources assigned?
 - category: Resource Organization
 - source: Domino's API Global Aggregator Integration RFP
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1145,6 +1229,9 @@ In the event that a team member needs to be removed from the project (initiated 
 ### Provide details of how your teams will be organized and how Domino's Technology can be integrated into your teams and your processes to maximize collaboration and ensure ongoing alignment.
 - category: Collaboration
 - source: Domino's API Global Aggregator Integration RFP
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1158,6 +1245,9 @@ We also regularly conduct weekly status and executive steering committee meeting
 ### Provide information on your company’s processes including how you manage projects and control quality
 - category: Agile
 - source: Domino's API Global Aggregator Integration RFP
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1171,6 +1261,9 @@ The end goal for all this is to make certain that we are operating with the high
 ### Additional information you would like to provide sharing how your company can meet the requirements, commit to timely project completion, and within budget.
 - category: Project Management
 - source: Domino's API Global Aggregator Integration RFP
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1184,6 +1277,9 @@ From a budget management perspective, we provide weekly budget reporting and hav
 ### What process will you follow to transition support of the newly developed systems to Domino's Technology
 - category: Transition Planning
 - source: Domino's API Global Aggregator Integration RFP
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1192,7 +1288,10 @@ The first step in a successful transition it to thoroughly document the design a
 
 ### Product management.
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1201,7 +1300,10 @@ Yes. Bounteous has a large team of product managers who operate in a range of ca
 
 ### Agile project delivery.
 - category: Agile
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1220,7 +1322,10 @@ prioritized by the business​:
 
 ### Project and program management.
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1229,7 +1334,10 @@ Yes, Bounteous has deep experience in both Project and Program Management. We em
 
 ### What development/delivery frameworks do you use (provide a summary).
 - category: Agile
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1240,7 +1348,10 @@ That said, we have used many other delivery frameworks, depending on the specifi
 
 ### Describe any project delivery certifications achieved (PMI, Agile, process design/improvement related)
 - category: Certifications
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1251,7 +1362,10 @@ We currently have 3 PMs certified as SAFe (Scaled Agile Framework) Agilists. We 
 
 ### How do you measure client success (internally and with the client)?
 - category: Client Success
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1260,7 +1374,10 @@ Just as our clients trust NPS metrics for their customer satisfaction, we run a 
 
 ### What is required from a client to ensure success?
 - category: Client Success
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1269,7 +1386,10 @@ We work best when we have a primary point-of-contact who owns the agency relatio
 
 ### What KPIs do you track and report (internally and with the client)?
 - category: KPI's
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1278,7 +1398,10 @@ For the sites we manage, we monitor business KPIs (such as number of visits, con
 
 ### Do you conduct quarterly business reviews with your clients (to review business outcomes)?
 - category: Quarterly reviews
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1287,7 +1410,10 @@ Yes. QBRs are a traditional part of our scope. While we use that time to look ba
 
 ### How do you provide updates, track progress and ensure client success?
 - category: Client Success
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1296,7 +1422,10 @@ Our Program Delivery team is responsible for weekly status meetings to review pr
 
 ### How do you manage client escalations?
 - category: Client Escalations
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1305,7 +1434,10 @@ The Account team assigned to this business will include an Account Director to m
 
 ### How do you manage client requests, complaints, concerns and feedback?
 - category: Communications
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1314,7 +1446,10 @@ In addition to the tri-annual client satisfaction survey, the Account Director w
 
 ### What are the top three engagement, governance, relationship items you believe are critical to have in place?
 - category: Governance
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1329,7 +1464,10 @@ Leadership and Executive Sponsorship - Our leadership teams are highly involved 
 
 ### Our roadmap is planned out in advance. However, we may need rapid access to increased capacity. Or in some cases decrease capacity due to unforeseen changes in our priorities. How do you manage flexible capacity "on demand" in both directions (increase/decrease).
 - category: Change Scope
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1340,7 +1478,10 @@ From an ongoing perspective, we can often support Just In Time staffing by spinn
 
 ### While our intention is to fully outsource the front-end development to a new company, we need to be sure capacity and coverage is well managed. How do you propose communicating and coordinating holidays, time-off and general coverage.
 - category: Communications
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1349,7 +1490,10 @@ Our Project Managers maintain a vacation calendar for all team members which map
 
 ### In some cases weekend and holiday coverage may be required to meet deadlines or quality commitments, What is your policy for coverage in these cases.
 - category: Communications
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1358,7 +1502,10 @@ While we do not require our team members to regularly work on weekends and holid
 
 ### Provide examples of where you have provided resources to your client`s internal team (specifically when they hold an operational role/title inc client email accounts - managing deliverables from your own company and working across other client partners).
 - category: Integrated teams
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1367,7 +1514,10 @@ We have several engagements where we provide resources to our client's internal 
 
 ### Provide examples where you have taken over front-end development from another company. What were your key learnings to make the transition as smooth as possible (and not slow down or disrupt the committed roadmaps).
 - category: Change Management
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1378,7 +1528,10 @@ A key learning from our experiences doing this is to start small and take on mor
 
 ### In your experience, what do you normally find when taking over existing source/production code (Websites and Mobile Apps). How do you manage if the Websites and Apps are already in production and have committed development roadmaps to deliver (without interruption or delay).
 - category: Change Management
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1389,7 +1542,10 @@ Often these digital properties are brought to market hastily and these basic mec
 
 ### Have you ever taken over Web and Mobile App code and discovered it has a very high number of production bugs and performance issues. What was your approach to gain control while still meeting roadmap delivery expectations (if you have not experienced this scenario - how would you approach it if faced with this challenge).
 - category: Change Management
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1402,7 +1558,10 @@ If we need to address critical issues within the code base while continuing to m
 
 ### How often are your projects completed on time (if not what are the main reasons for missed timelines).
 - category: Timing
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1413,7 +1572,10 @@ Then, during sprint planning, the team commits only to the number of story point
 
 ### How often are your projects completed on budget (if not what are the main reasons for budget overrun).
 - category: Budget
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1424,7 +1586,10 @@ In other engagement models such as a fixed fee project, we strive to fully under
 
 ### How often are your projects completed with quality expectations met or exceed (If not what are the main drivers).
 - category: Client Success
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1439,7 +1604,10 @@ Our comprehensive process ensures all the required checkpoints are in place and 
 
 ### If the reason for missed timelines, budget overrun or quality issues are related to you team (what do you do to correct with your team and what do you offer your client - independent of the defined contract remedies).
 - category: Issue Management
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1450,7 +1618,10 @@ If there are issues with specific team members, we would take steps to discuss i
 
 ### Describe how you capture and document client requirements (methodology and supporting tools).
 - category: Client Success
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1465,7 +1636,10 @@ Early, high-level feature discovery and documentation is typically performed in 
 
 ### Describe how you convert client requirements into the relevant specifications (functional, technical, supporting solution designs and architecture) - do you use an iterative approach or wait to have the full set signed-off upfront.
 - category: Client Success
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1476,7 +1650,10 @@ For example, initial business requirements may be documented in Confluence or a 
 
 ### Describe your change management process (what warrants a change/what can be absorbed).
 - category: Change Management
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1487,7 +1664,10 @@ If a change to the project requires additional resources, time, and budget, we w
 
 ### Describe how you plan and secure prioritization for client requirements (methodology and tools).
 - category: Client Success
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1500,7 +1680,10 @@ At the conclusion of the Sprint Planning session, the client should provide appr
 
 ### How do you ensure performance before deployment to production (Websites and Mobile Applications)?
 - category: Testing
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1509,7 +1692,10 @@ First, we establish performance benchmarks by defining the required response tim
 
 ### What logging, tools and processes do you recommend to maintain support, triage, troubleshooting, resolution.
 - category: Communications
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1525,10 +1711,794 @@ While the above-mentioned monitoring and reporting solutions that Bounteous Mana
 - category: Project Management / Governance
 - source: Five Guys eCommerce RFP 2026
 - last_updated: 2026-06-25
-- links:
+- links: 
 
 Decision-making forums: we establish a tiered governance structure. Weekly — a delivery stand-up between Bounteous delivery leads and the client product owner to review sprint progress, unblock issues, and manage the backlog. Biweekly — a sprint review and demo with the broader stakeholder group to approve completed work and confirm upcoming priorities. Monthly — a top-to-top leadership check-in between Bounteous executive sponsorship and client leadership (CCO/digital leadership) to review program health, strategic alignment, and escalations.
 
 Approval steps and escalation: day-to-day decisions (story acceptance, design approval, scope clarifications) are handled within the sprint team. Scope changes that affect timeline or budget follow a defined change-control process — the delivery lead documents the impact, the client product owner approves or defers, and material changes are escalated to the monthly leadership forum. Escalations beyond the delivery team go to the Bounteous Account Director and then to VP-level leadership.
 
 KPIs and transparency: we track and report on three categories. Delivery KPIs — sprint velocity, story completion rate, backlog health, and release-on-time percentage. Quality KPIs — defect escape rate, automated test coverage, mean time to resolution by severity. Program KPIs — milestone completion against the 12-month plan, budget burn vs. forecast, and team utilization. These are reported in a weekly status summary and reviewed in detail at the biweekly sprint review. The monthly leadership check-in includes a program scorecard that rolls up delivery, quality, and program health into a single view. All project artifacts are visible to the client in shared tooling (Jira/Confluence) at all times.
+
+### Please describe your typical workflow from Brief, Requirements, Build, QA, Approval, Deployment, Measurement, to Optimization. For each step, indicate whether your team would typically Own / Co-own / Support / Expect the Client to Own.
+- category: CRM operating model and workflow ownership
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Workflow ownership:
+- Bounteous owns: Build, QA, Deployment, Measurement, and Optimization
+- Bounteous co-owns: Requirements and Approval with the client's internal stakeholder(s)
+- Client owns: The Brief (business priorities, offers, legal/claims review) and final Approval sign-off.
+
+This mirrors the 'extension of team' model described in the RFP while keeping business-critical approvals with the client. Bounteous workflows follow the typical workflow outlined: Brief → Requirements → Build → QA → Approval → Deployment → Measurement → Optimization.
+
+### Describe the scope and phasing, surge capacity and urgent requests, delivery management, turnaround times, coverage during absences, escalation model, governance cadence, and day-to-day communication model for a CRM Run and Operate engagement.
+- category: CRM Run and Operate phasing and delivery management
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Scope & Phasing: Bounteous Framework for CRM Run and Operate engagements closely mirrors the proposed phases from the client. Bounteous proposes a 5-week Discovery phase to complete phases 1-3 (onboarding/assessment, CRM strategy sessions, road-mapping/planning architecture), followed by a 5-week Optimization Phase to complete phases 4-5, followed by Run & Operate team to take over for week 11 to deliver against Phase 6.
+
+We bring a lean, senior, strategic team located in North America to the Discovery phase, responsible for collaborating closely with the client to understand current state, lead strategic working sessions, identify initiatives and develop the roadmap. As we move into Optimization, we onboard the run and operate team responsible for implementing improvements, making configuration changes, building campaigns and optimizing creative. During this phase we lean into our hybrid delivery model bringing in implementation team members located in India.
+
+High-Level Phases:
+- Discovery: Matches client Proposed Phases 1-3. Team: North American Led.
+- Optimize: Matches client Proposed Phases 4-5. Team: Hybrid, same as Run and Operate. During this phase the team onboards and gets the opportunity to implement the recommendations from Discovery, get familiar in the working environments and prepare for Run and Operate.
+- Run & Operate: Matches client Proposed Phase 6. Team: Hybrid, continues from Optimize phase, team model and allocations can be adjusted at this time based on recommendations from Discovery and optimal team model.
+
+Proposed Collaboration Model: As part of our partnership together, we will implement a three-tiered, integrated team model that includes Executive Leadership, Program Management, and Delivery teams. Each tier will be composed of both client and Bounteous resources, creating a cohesive, collaborative team that blends expertise and perspectives. As we build out a roadmap and identify key work areas this team structure will adapt and flex accordingly, ensuring continuous alignment with your budget and velocity needs throughout our partnership. Executive Leadership roles are provided at no additional cost.
+
+Surge Capacity & Urgent Requests: If a surge in capacity is required we can add resources to the delivery team, or increase the hours of resources already engaged depending on the resource and their existing allocation. Monthly and quarterly touchpoints are structured to provide the opportunity to identify surges proactively allowing time to confirm resources and onboard the right expertise.
+
+Delivery Management: Typical turnaround times vary based on the request of the ask, as we collaborate further and understand the typical types of urgent requests we can provide more detail on exact turnaround time expectations. The project manager is responsible for planning ahead and managing team coverage during absences. We have an escalation model built into our 3-layer collaboration model and during the engagement kickoff we will jointly define the governance cadence and day-to-day communication model for the engagement. Our standard Delivery Management Framework and Governance models are provided here, which can all be customized based on the needs of the client and final team model.
+
+### The Proponent is requested to identify the top three risks it believes exist in terms of providing the solution together with its plan to mitigate such risks.
+- category: Risk mitigation (CCMS implementation)
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+**1. Solution Inflexibility:** Risk that the chosen platform may not adapt to evolving or complex business and clinical requirements over time. Mitigation: Selection of enterprise grade technology (AEM) which is built on a highly extensible, modular architecture that significantly reduces this risk of solution inflexibility. The platform is API-first and designed to integrate with a wide range of enterprise systems, including Epic, SharePoint, ServiceNow, and identity providers such as Microsoft Entra ID. AEM supports both out-of-the-box capabilities and custom extensions, allowing the client to tailor workflows, metadata models, and publishing outputs to meet unique clinical and operational needs.
+
+**2. Undefined Content Strategy and Information Architecture:** The client has identified that there is currently no fully defined information architecture, content model, or reuse strategy. Without this foundation, there is a risk of inconsistent content structure, limited reuse, and reduced long-term value from the platform. Mitigation: Bounteous addresses this risk by establishing a fit-for-purpose content strategy early in the engagement. This includes defining a structured content model, metadata framework, and reuse approach aligned to clinical use cases. As part of the pilot phase, we focus on a representative subset of content to validate the model. This ensures that the foundation is practical, scalable, and aligned to client workflows without over-engineering within budget constraints.
+
+**3. Clinical Governance and Stakeholder Alignment:** Clinical content requires input and approval from multiple stakeholders (e.g., SMEs, governance bodies, program leads). Without clear ownership and workflows, there is a risk of delays in content creation, review, and approval. Mitigation: We implement a clearly defined governance model aligned to the client's organizational structure, including roles, responsibilities, and approval workflows. Adobe Guides' workflow capabilities are configured to support structured review and approval processes. Additionally, our delivery model includes senior, locally aligned resources to facilitate stakeholder engagement, decision-making, and alignment across clinical groups, reducing bottlenecks and ensuring accountability.
+
+### Project Management Methodology: Provide evidence of a documented project management process (ex: PMP, Agile, Hybrid etc). Address how it manages scope/time/cost, quality of results, human resources and organizational change management, risk and integration. Include a high-level plan showing how you will manage the project, ensure resources, meet milestones, and adhere to timelines.
+- category: Project management methodology
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+**Bounteous Project Management Process.** Bounteous employs a structured Agile delivery approach with defined governance, combining iterative delivery with disciplined project controls. This ensures effective management of scope, schedule, budget, quality, and risk throughout the engagement.
+
+**Management of Key Project Areas**
+- Scope, Time, and Cost: Scope is defined and managed through a prioritized backlog aligned to the agreed pilot objectives. Work is delivered in time-boxed sprints, with progress tracked against defined milestones. Budget and timelines are actively monitored through regular reporting, forecasting, and change control processes led by the Project Manager.
+- Quality of Results: Quality is ensured through clearly defined requirements, acceptance criteria, and iterative validation. The Product Manager is responsible for ensuring alignment to business needs, while the Solution Architect ensures technical integrity. Regular sprint reviews, testing, and stakeholder feedback loops ensure that deliverables meet client expectations.
+- Human Resources and Organizational Change Management: A dedicated, cross-functional team is assigned to the project, with clearly defined roles and responsibilities. Senior, in-time-zone resources support stakeholder engagement and decision-making. Change management is supported through structured training, documentation, and ongoing collaboration with client teams to support adoption of new workflows and tools.
+- Risk and Integration Management: Risks are identified early and tracked throughout the project lifecycle by the Project Manager, with mitigation strategies reviewed regularly. Given the limited integration scope, focus is placed on ensuring alignment between content models, workflows, and platform configuration. Dependencies and assumptions are actively managed to minimize delivery risk.
+
+**Key Roles and Responsibilities for Program Management**
+- Product Manager (Product Management): Defines and prioritizes features based on business value and user needs; translates business objectives into actionable requirements; ensures alignment between solution design and client goals.
+- Project Manager (Program Delivery): Manages scope, schedule, and budget; coordinates cross-functional teams and delivery activities; tracks progress, identifies risks, and removes delivery impediments.
+- Solution Architect (Platform Architect): Defines technical approach, architecture, and non-functional requirements; ensures scalability, performance, and maintainability; validates feasibility and oversees technical implementation.
+
+**High-Level Project Management Plan.** Bounteous will manage the pilot using a structured, milestone-driven delivery approach. This approach combines iterative Agile delivery with defined governance to ensure effective management of resources, timelines, and deliverables.
+
+Project Management and Delivery Control. Project Governance and Oversight: A dedicated Project Manager will oversee all delivery activities, supported by the Product Manager and Solution Architect. Regular governance practices include: weekly status reporting (scope, schedule, budget, risks); sprint planning, reviews, and demos; defined escalation paths for risks or issues. This ensures transparency and continuous alignment with client stakeholders.
+
+Resource Management: Bounteous assigns a cross-functional team aligned to each phase of the project, including content strategy, architecture, development, QA, and training. Senior, North America-based resources provide stakeholder engagement and decision-making support. Offshore team members provide scalable delivery capacity across development and testing. Resources are allocated in advance based on the project plan to ensure continuity and avoid delays between phases.
+
+Milestone Management: The project is structured around key milestones aligned to major phases: 1. Discovery and Conceive Readout and Implementation Scope approval; 2. Sprint Completions; 3. Completion of configuration and readiness for UAT; 4. UAT completion and production readiness, formal training begins; 5. Production launch; 6. Post-launch support and handoff, training concludes. Each milestone includes defined deliverables and stakeholder validation to confirm readiness before progressing.
+
+Timeline Adherence: Delivery is managed through time-boxed iterations and continuous tracking against the project plan. Work is delivered in structured phases (Discovery and Build). Build activities are executed in 2-week sprints. Progress is tracked through backlog management and sprint reporting. Any risks to timeline or scope are identified early and addressed through re-prioritization, resource adjustments, or escalation.
+
+Client Engagement and Decision-Making: Regular working sessions, sprint reviews, and checkpoints are built into the plan to ensure continuous feedback from stakeholders, timely decisions to avoid delivery delays, and alignment between business needs and solution delivery.
+
+Alignment to Project Plan: This management approach directly supports the delivery plan by establishing clear structure and accountability during the Discovery and Conceive phase, enabling iterative delivery and validation during Build, and supporting adoption and stabilization during Post-Launch. Bounteous will manage delivery within the agreed Time and Materials model with a not-to-exceed cap, ensuring alignment between progress, priorities, and budget.
+
+### Proposed Project Team: provide details for each proposed resource type (Project Manager, Team Lead/Technical Architect, Business Analyst, Training Lead) including responsibilities, typical experience level, and certifications. Confirm agreement on substitution of personnel.
+- category: Proposed project team roles
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+**Client Services.** Responsibilities: executive oversight and client relationship management; ensures alignment to client goals and expectations; provides escalation support and strategic guidance. Typical Experience: 10+ years in digital delivery and client services; experience managing large-scale enterprise engagements.
+
+**Sr Project Manager.** Responsibilities: manages scope, schedule, budget, and delivery plan; coordinates cross-functional team activities; tracks risks, issues, and dependencies; leads status reporting and governance. Typical Experience: 12+ years in project management; experience delivering digital platform implementations. Certifications: PMP, Agile/Scrum certifications (e.g., CSM, PMI-ACP).
+
+**Product Manager.** Responsibilities: defines and prioritizes backlog aligned to objectives; translates business needs into actionable requirements; ensures solution delivers measurable value; supports stakeholder alignment and decision-making. Typical Experience: 7-10+ years in product management or business analysis; experience working with enterprise platforms and content systems.
+
+**Platform Architect + Training Lead.** Responsibilities: defines solution architecture, content model, and system configuration; ensures scalability, performance, and maintainability; leads technical design and validates implementation; designs and delivers customized training and enablement. Typical Experience: 10+ years experience; deep experience with Adobe Experience Manager and structured content systems. Certifications: Adobe Experience Manager Developer, Architect, and/or Business Practitioner certifications (where applicable). Guides does not have a specific certification.
+
+**Sr Platform Developer.** Responsibilities: configures Adobe Guides components, templates, and workflows; supports implementation of content models and metadata; assists with migration scripting and technical validation; collaborates with architect on solution implementation. Typical Experience: 5-8+ years in development and platform configuration; experience with AEM, Guides and related technologies. Certifications: Adobe developer certifications (where applicable).
+
+**Quality Assurance.** Responsibilities: develops and executes test plans and test cases; validates functionality against requirements; supports UAT and defect tracking; ensures overall solution quality. Typical Experience: 5-8+ years in QA and testing; experience with AEM platforms and structured testing processes.
+
+Substitution Policy: Bounteous confirms our agreement that any substitution of proposed personnel (Key Resources or otherwise) will be of equivalent skill and experience, and subject to prior written approval by the client.
+
+### Describe your company's training program and capabilities (training methodology and materials, course catalog, formats, delivery locations, customization, instructor qualifications).
+- category: Training and knowledge transfer
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+**Bounteous Implementation Team Response.** Bounteous resources will own developing and delivering a supplemental training program that specifically covers the in-scope implementation, aligned with the estimate in the Financial Response Workbook. Adobe offers free on-demand training materials to cover typical AEM Guides authoring and publishing flows.
+
+**Training Program and Capabilities.** Bounteous provides a structured, role-based training and knowledge transfer program designed to support adoption of the implementation and enable long-term self-sufficiency.
+
+**Training Methodology and Approach.** Bounteous follows a train-the-trainer methodology, enabling the client to build internal capability and scale training independently over time. Training is delivered through instructor-led virtual sessions, supported by: recorded sessions for reuse within the client's Learning Management System; supporting documentation and reference materials; hands-on, scenario-based exercises using client-specific content. To maximize effectiveness, users are encouraged to complete relevant Adobe on-demand introductory materials prior to Bounteous-led sessions. Bounteous training then focuses on applying these concepts within the specific custom configurations, functionality, and workflows.
+
+**Training Materials.** Bounteous provides a comprehensive set of customized training materials, including: role-based training guides aligned to client workflows; configuration-specific documentation; recorded training sessions for ongoing reference; practical examples using client content and templates. All materials can be branded for the client and aligned to healthcare-specific use cases and terminology.
+
+Bounteous delivers the following customized training sessions (virtual and recorded): 1. CCMS Fundamentals; 2. Content Authors; 3. Reviewers and Approvers; 4. System Administrators; 5. Office Hours and Open Support Sessions (during UAT, launch, and post-launch).
+
+Training is delivered in the following formats: instructor-led virtual sessions (which are recorded); recorded, self-paced learning (the client can upload to their own LMS); train-the-trainer enablement.
+
+**Training Delivery Locations and Timing.** Training is delivered virtually to support accessibility across geographically distributed teams. Training is provided: pre-implementation (introductory guidance through Adobe's on-demand materials); during implementation (role-based training aligned to configuration and UAT from Bounteous); post-implementation (office hours and knowledge reinforcement sessions during the final 4 weeks of the project).
+
+**Customization and Alignment.** All Bounteous training is tailored to the specific implementation, including content types, templates, publications, reports, and workflows; metadata and governance model; naming conventions and authoring guidelines. Training sessions incorporate real client content and scenarios to ensure relevance and practical application.
+
+**Instructor Qualifications.** Training is delivered by senior members of the implementation team, including the Solution Architect and Product Owner. These resources are directly responsible for the design and configuration of the solution; experienced in Adobe Guides and structured content implementations; and based in North America and aligned to the client time zone.
+
+**Expected Outcomes of Training.** User Readiness and Confidence; Adoption of Structured Authoring Practices; Operational Independence (teams equipped to manage ongoing content updates, governance processes, and system configuration with minimal reliance on external support); Governance and Compliance Alignment; Sustainable Knowledge Transfer (recorded sessions, documentation, and train-the-trainer enablement).
+
+**Adobe Solution Provider Response.** Adobe also provides many training options including free on-demand style training via the Experience League, Adobe's official learning and community platform, offering product documentation, tutorials, guided learning paths, and discussion forums for AEM Assets and AEM Guides. The team hosts in-person conferences annually including DITA World (an Adobe hosted conference focused on DITA and structured content) and Adobe Summit (Adobe's annual digital experience conference, with dedicated sessions, labs, and customer case studies on AEM Assets and AEM Guides).
+
+### Governance Process: describe how you will meet governance requirements (quarterly business reviews, monthly operating reviews, engineering and service reviews, governance artifacts, escalation path).
+- category: Governance cadence and forums
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+**Quarterly Business Review (QBR).** Chaired jointly by the client and Bounteous Executive Sponsors, Head of Technology BU, Client Partner, and the Service Delivery Manager. Bounteous prepares a QBR pack covering relationship health and strategic alignment, aggregate delivery, quality, security and performance trends across all the products for the quarter. Detailed agenda: workforce continuity and Key Provider Personnel changes; commercial and contractual matters including the Annual Spend Cap and productivity curve performance; the Quarterly Transformation Report (AI adoption, defect rates of AI-assisted changes, evaluation-harness results, roadmap status); key enablement decisions for the executives.
+
+**Monthly Operating Review (MOR).** Chaired by the client governance lead, product owners and the Bounteous Service Delivery Manager and technical leads. The MOR reviews the RAID log, and delivery performance (committed releases, accepted story points against the Agreed Baseline, defect backlog and aging, Level 3 demand, security vulnerabilities by severity and age), quality and security trends, forecasts and commitments for the coming month, engineering capacity and critical skills including key-person dependencies, financial and commercial matters (spend against the Annual Spend Cap at the 75% and 90% thresholds), and corrective actions and improvement initiatives.
+
+**Engineering & Service Review.** Held weekly per product group, led by the Bounteous Service Delivery Manager with the relevant Product Engineering Leads, Architecture Lead and client representatives (Product Owners, Internal Engineering Owners, L2 support and DevOps as needed). The review covers delivery status against committed releases and sprint goals; defects, remediation and escalations with aging and next actions; testing and release readiness including security gates and release evidence; engineering escalations, resource and skill constraints, dependencies, decisions and actions. It is the working forum where risks are surfaced early and where Product / Technical Working Sessions are scheduled for detailed design, architecture, security, QA or release matters, without superseding the client's formal approval and acceptance rights.
+
+Supporting these forums, Bounteous maintains the governance artifacts (RAID log, decision log, action log, scorecard, change-control register, Transformation Register) in client-accessible repositories, follows the escalation path (Product Engineering Lead → Service Delivery Manager → Executive Sponsor within defined timeframes), and participates in Transition Management Office meetings weekly and the Transition Management Committee fortnightly during transition.
+
+Proof Points: At One Identity and OneLogin, engineering reports for sprint and weekly on overall progress against story points completion, unit test coverage > 85% for new code, unit test pass 90%, security compliance requirement > 90% for new code, defect escape into prod < 3%, automated test for new code > 80%, efficiency increase YoY by 10%. At Advantive, engineering reports on weekly progress on sprint deliverables and sprint report against the goals with number of story points completion, quality checks with defect trends (< 3 P1/2 bugs/feature), test coverage (> 80%) for the new and generated code from ADO; quarterly business review with engineering leadership on overall quarterly achievements against goals including AI efficiency improvements (quarterly multiplier). At Discount Tire, performance is reported through weekly and monthly KPIs including SLA trend reports drawn from JIRA and ServiceNow; program dashboards provide overall progress on a daily basis.
+
+### Maintenance reporting and continuous improvement.
+- category: Maintenance reporting and KPIs
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+Monthly, per product and in aggregate reporting for defect inflow, closure and backlog by severity with aging against Backlog Age Compliance thresholds, top recurring Problems with root causes and preventive actions, open vulnerabilities by severity and age with SLA performance, Level 3 demand by severity and time zone with response, investigation and mitigation performance, release status and quality (hotfix rate, change failure rate, escaped defects), warranty volume and prevention actions; automation and AI benefit, shift-left opportunities (defects preventable by test automation, static analysis or design review), and operational risks and corrective actions with owners and dates. Nexus adds three views: the patterns driving demand and their trend, pattern coverage at intake, and season readiness ahead of each release window. Improvement initiatives, retired by a permanent fix, are logged in the Transformation Register and reviewed at the MOR and QBR.
+
+Proof Points: Quest's support KPI scorecard reports case-review quality, overall satisfaction, customer effort and case-handling capacity: case-review quality rose from 92% in 2024 to 97% in 2025 and 98% in Q1 2026, and customer effort score averaged 90% in 2025 (portfolio-level). Our healthcare support center (80+ people, 8,000+ tickets a month) tracks first-contact resolution, MTTR, escalation rate and handling time, with average service-desk handling under 15 minutes.
+
+### Transition Plan Overview: describe your approach to transition (waves and gates, knowledge transfer and shadowing, readiness validation, cutover, access and security, code health and technical debt assessment, non-production environments and infrastructure as code).
+- category: Transition and knowledge transfer approach
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+Every product follows the same path. Gate 1 (Onboarding Complete): screening, training and access are done and the product is built from source in a client development environment. Knowledge transfer and shadowing combine sessions with client knowledge holders (recorded with consent into the Engineering Record), independent AI-assisted analysis of code, backlog, defects and pull requests, and shadowing of one full sprint and one release. Reverse shadowing has Bounteous lead a full sprint with the client in review, resolve a client-selected defect sample and handle Level 3 escalations jointly, completing Gate 2. Readiness validation proves runbooks and on-call, the release procedure, access, reporting, the Transition Discovery Report, Agreed Baseline and cutover checklist, and passes the scenario tests (P1 out of hours, missing logs, severity change, two concurrent P1s, data restriction, patch rollback, provider outage). Cutover is the client's written Gate 3 confirmation, which sets the Service Commencement Date; the first Bounteous-owned release follows within 45 days.
+
+Access is requested in stages that match the gates: read access for knowledge acquisition, write access for shadowing and pull requests, and release permissions at Gate 3. Before any access, each person completes screening and training, and client security approves the access plan and AI tool inventory. Personnel use Bounteous-managed devices built from a client-certified image, or client-approved VDI, with MFA, EDR, disk encryption and DLP, no local clones and privileged actions logged. Source systems stay client-owned; Bounteous engineers get pipeline-edit rights under separation of duties. The client and its incumbents stay responsible for each product until its Service Commencement Date, and Bounteous asks for no release, vulnerability-remediation or Level 3 freeze. From the first shadowed sprint Bounteous engineers co-own escalations and vulnerabilities, in-flight releases are co-delivered, and a named Bounteous responder joins every client bridge from Gate 2. At cutover, inherited open escalations and S1/S2 defects become a named list with owners and next actions, L3 runbooks and on-call are live, and Service Level clocks for inherited items start on the Service Commencement Date.
+
+**Code health, technical-debt assessment and quality pipeline.** Our mandate includes backfilling the products with automated unit tests, and how quickly coverage grows depends on the quality of the code we inherit. From Gate 1, Bounteous Arc agents assess each repository for technical debt, test coverage, unsupported frameworks and vulnerabilities, and the findings become a code health baseline in the Transition Discovery Report. The most critical issues are triaged into a remediation backlog agreed with the client and fixed incrementally within normal sprints, with unit tests added to every module we change. Quality and security checks start on each developer's machine and extend into a CI/CD pipeline for each product, and progress against the baseline is reported quarterly.
+
+**Non-production environments and infrastructure as code.** Bounteous is responsible for the non-production environments for every product, and each one is automated, either through infrastructure as code (Terraform, Packer, Docker and Helm) or, for products that are built manually today or are not cloud-based, through automated builds using Ansible. During knowledge transfer, Bounteous Arc agents and our DevSecOps engineers inventory each product's environments, record how each one is built today and log manual steps and gaps in the Transition Discovery Report. At Gate 3 we take over the environments as they stand, so testing and releases are not disrupted. After the Service Commencement Date, automation is built out incrementally, starting with the manually built products and the environments behind the most pipeline runs. Each environment is rebuilt and validated from code before its manual build is retired. Where possible, Arc agents also build an automated test suite for the infrastructure code that runs on each developer's workstation through pre-commit hooks, catching syntax, linting and validation errors in Terraform, Ansible and related code before it is committed, with the same checks repeated in the pipeline. Where technically possible, the agents also assess each Terraform and Ansible deployment and create automated post-deployment verification steps, such as health checks, service and connectivity tests and configuration-drift checks.
+
+Proof Points: Bounteous has transitioned live products and operations without service disruption. WhereScape began with knowledge transfer from the outgoing team before ownership, an Indian telecom operator moved to Bounteous operations within six weeks of signing, and Salesloft's India teams were hired and transitioned in three months with almost no disruption.
+
+### Provide your proposed implementation methodology, project governance structure, and communication framework.
+- category: Methodology and governance
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Engagement Approach Bounteous will deliver the engagement through two phases, establishing a scalable digital foundation in Phase 1 and enabling continuous innovation and optimization in Phase 2. Phase 1 – Foundational Implementation, Launch & Stabilization – Design, build, and launch a unified digital experience across postnet.com, 230+ center pages, and postnetfranchise.com. Establish a headless content platform, reusable design system, and integrations with SOCi, HUB, Sales Speak, and GA4. Following launch, provide structured hypercare to stabilize the platform, resolve priority issues, and transition operational knowledge. The solution will enable PostNet to independently scale locations, services, and content while supporting future capabilities without significant redevelopment. Phase 2 – Ongoing Support & Optimization – Transition to a continuous development and support model focused on platform maintenance, performance optimization, and roadmap enhancements, including conversat…
+
+### Describe your change management process and identify the events that would trigger a change order.
+- category: Change management
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous will apply a proactive, transparent change management process to maintain scope, budget, and schedule discipline throughout the engagement. We will track planned versus actual effort weekly, with regular backlog reviews to identify scope deviations early. Any proposed changes outside the agreed scope will follow a structured impact assessment covering business requirements, technical implications, cost, timeline, and delivery dependencies. Bounteous and PostNet will jointly evaluate proposed changes and determine the appropriate path forward, either reprioritizing existing scope or approving incremental investment and timeline adjustments. All material changes will require a mutually approved change order before execution. Change Order Triggers A formal change order may be required under the following circumstances: - Scope Expansion – New or expanded requirements beyond the agreed scope, including excluded capabilities such as storefront/eCommerce redesign. - Changes to Assu…
+
+### Describe your post-launch support model, including SLAs, issue response times, and escalation processes.
+- category: Post-launch support and SLAs
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous offers two complementary post-launch support models to ensure platform stability, continuous optimization, and scalable growth.  - Enhancement Team – A dedicated, agile team focused on feature enhancements, performance optimization, and roadmap execution aligned to PostNet’s business priorities and KPIs. - Managed Services – Ongoing platform maintenance, monitoring, incident resolution, and technical support governed by defined SLAs and escalation procedures. SLAs & Response Times Our standard SLA framework includes three severity tiers, which can be tailored to PostNet’s operational requirements and support expectations.  - Critical – Platform outages or failures impacting lead capture, with a 1–4 hour response target. - High – Significant functionality issues affecting core experiences, with a response target within 24 hours. - Standard – Routine defects and non-critical issues, with a 2–5 business day response target. Escalation & Governance PostNet’s internal support desk…
+
+### Describe how application support, user support, and franchise support services are delivered.
+- category: Support services
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous will provide comprehensive post-launch support across application operations, platform users, and franchisees, with clear accountability, defined escalation paths, and an emphasis on self-service enablement. - Application Support – Provide ongoing maintenance, monitoring, troubleshooting, and optimization across postnet.com, 230+ center pages, postnetfranchise.com, and supporting integrations (HUB, SOCi, GA4/GTM, call tracking, OneTrust, SSO, and storefront). Support includes hosting, infrastructure, technical SEO, analytics, and platform performance, governed by defined SLAs.  - User Support – Support PostNet HQ and authorized center administrators with CMS access, permissions, content publishing, and platform-related issues. Structured ticketing and escalation processes will be complemented by role-based CMS controls and self-service resources to minimize support dependencies.  - Franchise Support – Deliver targeted 1:1 assistance, group training, office hours, and self-ser…
+
+### Please identify the proposed account team that would support PostNet throughout the engagement and ongoing operations. Include role, location, years of experience, franchise industry experience, and estimated allocation percentage for each team member.
+- category: Account team
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+PostNet will be supported by a dedicated, cross-functional team spanning product strategy, design, engineering, QA, and analytics, SEO, with a blended US/India delivery model that balances executive-level engagement with efficient day-to-day execution. All team members bring 5 to 15 years of relevant industry experience, with the majority having prior experience delivering multi-location, franchise, or dealer-network digital platforms comparable in scale and complexity to PostNet.  The Senior Project Manager will serve as PostNet’s primary point of contact throughout the engagement, with the broader team scaling allocation up or down by phase based on the workstream in focus. - Project Management: Senior Project Manager (US, 0.50 FTE); Scrum Master (India, 1.00 FTE) -Product Management: Group Product Manager (US, 0.25 FTE); Senior Product Manager (India, 1.00 FTE) -Content Strategy: Lead Content Strategist (US, 0.50 FTE) -Design: Associate Creative Director (US, 0.50 FTE); Senior UX  D…
+
+### Describe your quarterly business review process.
+- category: Quarterly business reviews
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous will conduct Quarterly Business Reviews (QBRs) with PostNet to evaluate program performance, align strategic priorities, and drive continuous improvement. Each QBR will focus on:  - Performance Review – Assess program performance, support trends, and progress against business KPIs and critical milestones  - Optimization & Roadmap – Identify opportunities across SEO/AEO, features, compliance, content, and user experience to inform future enhancements. - Strategic Alignment – Review evolving business priorities, investment needs, scope adjustments, and franchisee onboarding requirements. - Quarterly Planning – Establish a mutually agreed, prioritized roadmap with clear actions, ownership, and milestones for the upcoming quarter (especially in Phase 2+) QBRs will bring together PostNet and Bounteous leadership, program management, and relevant functional leads to ensure accountability, measurable value, and continued alignment with PostNet’s business objectives.
+
+### What is your process for handling customer complaints or issues?
+- category: Issue escalation
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Delivery, scope, and relationship concerns will follow a defined escalation process, progressing from the delivery team to joint program/account leadership and, when necessary, executive sponsors. Any changes to the agreed scope or technical approach will be managed through the formal change management process outlined in Section 5.13.2. Bounteous will maintain transparent communication and clear accountability, promptly escalating issues impacting budget or timelines and tracking each through resolution with documented root causes and corrective actions. Progress and recurring issues will be reviewed through regular status meetings and Quarterly Business Reviews.
+
+### Please identify the proposed project team and provide relevant experience for each key role, including Project Manager, Solution Architect, UX Lead, Technical Lead, CMS Lead, Ecommerce Lead, and Analytics Lead.
+- category: Project team
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+PostNet will be supported by a dedicated, cross-functional team spanning product strategy, design, engineering, QA, and analytics, SEO, with a blended US/India delivery model that balances executive-level engagement with efficient day-to-day execution. All team members bring 5 to 15 years of relevant industry experience, with the majority having prior experience delivering multi-location, franchise, or dealer-network digital platforms comparable in scale and complexity to PostNet.  The Senior Project Manager will serve as PostNet’s primary point of contact throughout the engagement, with the broader team scaling allocation up or down by phase based on the workstream in focus. - Project Management: Senior Project Manager (US, 0.50 FTE); Scrum Master (India, 1.00 FTE) -Product Management: Group Product Manager (US, 0.25 FTE); Senior Product Manager (India, 1.00 FTE) -Content Strategy: Lead Content Strategist (US, 0.50 FTE) -Design: Associate Creative Director (US, 0.50 FTE); Senior UX  D…
+
+### Do all change requests include the following details? • Start and end time • Names of affected systems • Description of the change • Whether an outage is required • A backout plan
+- category: Change and incident management
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+A complete change request should always include: • Start and end time (including time zone and scheduled window). • Names of affected systems and owners/components impacted. • A clear description of the change (scope, objectives and high-level steps). • Whether an outage is required (yes/no) and the expected impact/duration. • A backout/rollback plan with criteria for when to rollback and who is responsible. If any of these items are missing, we would update the change ticket and confirm details with the change owner and affected stakeholders before proceeding.
+
+### Can your company provide a detailed change management process for upcoming changes/releases and the associated communication process?
+- category: Change and incident management
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous’ change and release management approach is a structured, risk aware process that combines ITIL best practices with Agile/Scrum delivery to ensure controlled introductions of changes into Production and clear stakeholder communications. Below is our high level process and communications summary. As we learn more about BECU, we are happy to further tailor this process to ensure alignment with your specific internal guidelines, as needed: Change types and intake • Classify changes as standard, normal, or emergency. • All non standard changes begin with a Request for Change (RFC) or change request document that captures scope, impact, benefits, rollback considerations, milestones, and required approvals. Planning and approvals •  A release manager coordinates planning and execution. •  Changes undergo review and approval by the appropriate governance body (e.g., Change Advisory Board or delegated approvers) based on change type and risk. • Impact assessments and release plans are…
+
+### How do you ensure stakeholder alignment and manage project governance?
+- category: Business requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Project Initiation and Governance Framework At project kickoff, we establish a formal governance structure designed to remove ambiguity and accelerate decision-making. This includes a Team Charter that defines ways of working, scope boundaries, escalation paths, change control, Agile ceremonies, tooling (e.g., Jira, Confluence), and communication norms. A RACI matrix is created to clearly assign accountability across client and Bounteous stakeholders, ensuring decisions are made at the right level and by the right owners. Financial and capacity governance is supported through disciplined weekly time tracking and project management oversight. Status Reporting and Steering Governance Weekly status meetings provide operational governance, covering progress, risks, dependencies, decisions, and upcoming milestones. For strategic oversight, we establish a Steering Committee composed of senior client and Bounteous leaders. This forum addresses escalations, resolves cross-organizational issues…
+
+### What is your approach to change management, training, and user adoption?
+- category: Business requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Our approach is designed to minimize disruption while accelerating adoption and long-term ownership. As we begin our engagement with BECU and better understand your internal team’s specific needs and capabilities, we are happy to tailor our approach to fit your organization’s needs.  Throughout the engagement o Maintain comprehensive functional user stories, project artifacts, solution and architecture diagrams, code and test documentation, release plans, and project records. o Provide practical job aids, quick reference guides, and a searchable knowledge base to support ongoing learning o Support client throughout UAT windows in Agile development cycles  o Deliver role-based training for end users, administrators, and support teams using instructor-led sessions, hands-on sandbox exercises, and recorded e-learning. As we get closer to launch of the website/immediately after launch o Conduct structured knowledge transfer sessions with code walkthrough, detailed technical design reviews,…
+
+### Describe your implementation methodology. Do you follow Agile, hybrid Agile, or waterfall—and why?
+- category: Implementation methodology
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We follow an integrated Agile approach applied across the full delivery team and plan to leverage that for this engagement as well. Some key aspects include: • Cross-functional Agile teams that maintain continuity through project phases (strategists, analysts, engineers, QA and DevOps). Teams collaborate from discovery through delivery, so designs are implementable, back-end constraints inform early planning, and development begins with confidence. • Practical, disciplined Agile practices and ceremonies (daily stand-ups, sprint planning, backlog refinement, product demos, and retrospectives) where clients are encouraged to attend allow for maximum transparency and visibility, help facilitate better decision making, and ensure predictable outcomes while remaining flexible to changing priorities. • Ability to operate across the Waterfall–Agile continuum if needed (e.g. when clients require upfront requirements and firm budgets), we are able to adapt to fit the realities of our client’s n…
+
+### How do you structure project phases (discovery, design, build, QA, launch, hypercare)?
+- category: Implementation methodology
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Overall, we have outlined the 2 core phases for our engagement based on the RFP's input:  Phase 1: MVE Delivery and Phase 2: Scale & Optimize Phase 1: MVE Delivery *Discover & Align - We will align on priorities and constraints based on the selected DXP platform and recommendation and a phased roadmap to move forward with the proper foundational architecture that lays the groundwork for the re-imagine BECU.org program. *Technical Design, Build, & Launch - We will leverage our agile sprint-based processes to develop and test a flexible core DXP architecture that not only enables the launch of BECU.org but also sets the foundation for the organization’s future growth. Phase 2 - Scale & Optimize *Continued Enhancement & Optimization - We’ll leverage our collaborative team structure to continue supporting the BECU re-imagine program built upon the Phase 1 foundation.  Our team will support strategic initiatives aligned to BECU digital roadmap, as well as continue to enhance the recently la…
+
+### What does your typical team structure look like for a project of this size? Please outline roles, responsibilities, and time allocations.
+- category: Implementation methodology
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+• Client Service Director (~.1 FTE) : Manages client relationships and ensures the delivery of high-quality services that align with client goals. This role involves strategic planning, team leadership, project oversight, and collaboration with client’s leads to foster lasting partnerships and drive mutual success. • Senior Project Manager (~.5 FTE) –Serves as the NA lead, responsible for the day-to-day delivery of the engagement, ensuring the project is delivered on time, within budget, and to the required quality standards.  • Scrum Master (~1 FTE) - Facilitates the Scrum process and ceremonies (daily stand-ups, sprint planning, demos, retros, etc.), ensures adherence to Agile principles, and removes blockers, manages cross-functional dependencies and sprint scope, and drives predictable delivery across platform configuration, integrations, content, and release cycles. • DXP Solution Architect (~.5 FTE): Defines the end-to-end technical architecture for the DXP implementation, ensuri…
+
+### How frequently do you provide status updates, and what does a sample project dashboard look like?
+- category: Implementation methodology
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We provide structured status updates on a weekly basis, with ad-hoc issue reporting as needed and a quarterly business review with senior leadership. Typical weekly status report / project dashboard includes: • Inventory of work completed to date and planned for the upcoming week • Open issues and risks with severity, impact, resolution plans, owners, and target dates • Project dependencies with mitigation plans and owners • Detailed project budget view (hours and dollars) • Overview of upcoming broader milestones • Any other activities or items that could materially affect scope, timeline, or costs Example of the weekly status report template is provided in the supplementary Bounteous deck.
+
+### Describe your change‑request process and how scope changes are evaluated and priced.
+- category: Implementation methodology
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We follow an Agile Scrum approach.  • Smaller changes: we can accommodate the change as long as they do not have material impact to the resources, timeline, or budget. Typically if the change would affect user stories in the active sprint, those stories are separated and moved into a future sprint commitment but are still implemented within the engagement.  • Larger changes: When a change requires additional resources, time, or budget, we use a formal change-management process. A change request document is prepared that details the reason for the change, the precise scope, the expected impact to project timeline and budget, and any required milestones (Please note there are also scenarios where you can decide to exchange/swap scope to avoid timeline or budget impact as well).  The change request is then reviewed by relevant stakeholders and work proceeds only after approval.  Please note as part of our proposed working model, once we get through the initial BECU.com launch, we are prop…
+
+### What documentation do you typically provide (technical, admin, user training, etc.)?
+- category: Training support
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We provide a full set of documentation and training materials to support implementation, operations, and handoff. Some examples include: • Technical & Architecture Training Documentation – Technical documentation covering the architecture, component development standards, configuration, integrations, workflows, and deployment patterns. • Administration & Operations Training Documentation:  Administrator-focused documentation detailing user and permission management, environment configuration, monitoring, maintenance, and operational governance. • Authoring & End-User Training Documentation: Role-based documentation for content authors and editors covering page creation, component usage, asset consumption, workflows, and day-to-day content operations. • Digital Asset Management (DAM) Training Documentation: Documentation covering asset ingestion, metadata and taxonomy, approvals, search, renditions, and asset lifecycle management within the DAM solution. • Personalization, Reporting & O…
+
+### What training formats do you support (train‑the‑trainer, live workshops, on‑demand videos), and how do you measure adoption?
+- category: Training support
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We support variety of training methods including but not limited to: • Train-the-Trainer: Enable core client leads with deep platform knowledge and documentation to support internal knowledge transfer post-launch. • Role-Based Training: Targeted training aligned to specific roles (authors, admins, developers) to ensure relevant and efficient adoption. • Hands-On / Scenario-Based / On-Deman Training : Use-case-driven sessions based on real workflows and content scenarios rather than generic platform overviews. All training sessions can be recorded to be used in the future. How adoption is typically measured • User Adoption & Usage: Active user rates, login frequency, and volume of content and assets created or updated in the new DXP/system • Content Velocity: Time to create, approve, and publish content compared to pre-implementation baselines. • Governance & Quality Compliance: Adherence to templates, workflows, accessibility, SEO, and DAM metadata standards. • Training Effectiveness:…
+
+### What options do you offer for post‑launch support, hypercare, and ongoing enhancements?
+- category: Client support
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous plans to continue supporting BECU upon the launch of the BECU.com. We will collaboratively determine the right team size and structure for this phase but based on what we know, we propose 2 models for this phase: • Enhancements Team • Managed Services Team The below represents some example activities our Enhancement team can conduct as part of an ongoing co-innovation partnership. The specific activities will be defined as we get closer to the launch of the website, and as we get a better sense of your specific needs: • Continue to enhance the new BECU.org with new features, capabilities, and integrations  • Integrate additional platforms and data for unified member engagement (multi-channel orchestration) • Build on the measurement framework and enhance the existing analytics tracking/dashboards • Advance Personalization strategy and A/B testing • Implement content recommendation engine and dynamic audience segmentation Our Managed Services team will partner with you on unde…
+
+### What communication and collaboration tools do you use with clients (e.g., Jira, Teams, Confluence)?
+- category: Client support
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Typical tools used with clients include: • Project and task management: Jira (Agile workflows) and Smartsheet (traditional project planning) • Documentation and file sharing: Confluence (central intranet/extranet documentation/user stories), Dropbox, and SharePoint • Communication: Microsoft Teams and Email • Design and collaboration: Figma, MIRO and Lucidchart (diagrams and planning)
+
+### Please describe your change control process
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous embeds change control directly into our delivery cadence and sprint plans. We operate with an agile-first methodology on most engagements, using structured sprint planning, backlog refinement, and iterative delivery to manage scope, priorities, and outcomes in a controlled, transparent manner. During project initiation and planning, we align to each client’s unique governance and control requirements and incorporate them into the integrated project plan (e.g., approval workflows, required artifacts, release gates, and stakeholder forums). For Discount Tire specifically, we will adopt and adhere to DT’s established change control process and ensure it is operationalized within the delivery approach.
+
+### What is your typical release cycle?
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Typical release cycle follows an Agile sprint cadence of 2 weeks
+
+### Please describe your proposed implementation plan, including:
+- category: Implementation
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous will deliver the B2B Quote-to-Purchase capability through a three-phase approach: Plan (2 weeks) to confirm scope, finalize requirements, align cross-system data/logic, and complete architecture readiness. Build & Test (8 weeks) to implement, test, support DT-led UAT/SIT/performance testing. Hypercare (2 weeks) to provide hypercare.
+
+### Project methodology, scope, and deliverables
+- category: Implementation
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Methodology Bounteous will execute this initiative using a structured, Agile delivery methodology designed to promote transparency, speed, and cross-team alignment. The engagement will follow a sprint-based approach, with clearly defined planning, development, testing, and stabilization activities. Scope The implementation will enable Quote-to-Purchase for Fleet B2B customers by leveraging the existing B2C Q2P pattern and updating required functionality across impacted systems, including: Integration Layer, Hybris, Salesforce Marketing Cloud (SFMC), and Redshift (CDP)) Key Deliverables Finalized Data Flow Diagram​ Detailed task breakdown and implementation plan (in JIRA or similar)​ Risks, Dependencies, and Open Decisions Log​ Implemented changes across systems.​ Functional and Unit testing.​ Knowledge transfer materials. ​ Issue resolutions and logging post-production deployment.
+
+### Schedule
+- category: Implementation
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+The overall time to market is approximately 17 weeks, followed by 2 weeks of Hypercare support. Plan (2 weeks – Month 1) The project begins with kickoff and planning activities to finalize scope, align on requirements, and prepare for development. Build (8 weeks – Months 1–2) Development is executed across four sprints. During this phase: GKPOS, Integration Layer, Hybris, SFMC, and Redshift updates are developed Functional QA is performed alongside development Workstreams progress in parallel to maximize efficiency Development is completed near the end of Month 2. Test (7 weeks – Months 3–4) Testing includes: System Integration Testing (SIT) User Acceptance Testing (UAT) Performance & E2E validation Discount Tire leads formal testing, with Bounteous supporting defect resolution. Go-Live occurs near the end of Month 4. Hypercare (2 weeks – Month 4/5) Post-launch Hypercare provides production monitoring, issue triage, and stabilization support to ensure a smooth transition to steady-stat…
+
+### Resource Plan
+- category: Implementation
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Program Leadership  VP, Client Service (NA) VP, Technology (IN) Sr. Director, Delivery (IN) Program Manager (NA) Project Manager (IN) Core Delivery Team Solution Architect (NA) BSA (NA) Tech Lead (IN) Hybris Developers (IN) Front End Developer (IN) Integrations Developers (IN) SFMC Developer (IN) Data Lake Engineer (IN) Sr. QA Analysts (IN)
+
+### Communication and project management approach
+- category: Implementation
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous uses a structured, Agile-based delivery management approach focused on early alignment, transparent communication, and proactive risk management. At project kickoff, we establish clear ways of working, governance, roles, and communication cadences to ensure all stakeholders are aligned from day one. Delivery is executed using a two-week sprint cadence with standard Agile ceremonies, supported by robust governance across executive, program, and delivery levels. Progress, risks, issues, and dependencies are tracked and communicated through weekly status reporting and an active RAID log to ensure full transparency. Bounteous leverages proven collaboration and delivery tools—including Jira, Confluence, Teams, Slack, and SharePoint—to support efficient execution and close partnership with Discount Tire throughout the engagement.
+
+### Describe your company's commitment to providing resource continuity throughout the engagement
+- category: Implementation
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous is committed to maintaining resource continuity throughout the engagement, particularly across key roles such as delivery leadership, solution architecture, and core development team members. Our delivery model emphasizes stable, cross-functional teams supported by clear role definitions, documented ways of working, and shared ownership of outcomes. Knowledge is continuously captured through architecture artifacts, data flow diagrams, backlog documentation, and regular Agile ceremonies to ensure continuity and consistency across phases.
+
+### Describe how your company will handle unplanned turnovers
+- category: Implementation
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous mitigates the risk of unplanned turnover through proactive documentation, structured knowledge sharing, and governance controls. Project knowledge is maintained in shared repositories (e.g., Confluence, Jira) and reinforced through regular status reviews, backlog grooming, and technical walkthroughs. In the event of a resource change, Bounteous follows a formal transition process that includes knowledge transfer, onboarding support from delivery leadership, and continuity oversight through the Project Manager, Solution Architect, and Tech Lead to minimize disruption to delivery timelines and quality.
+
+### Please describe the organization structure / team within Discount Tire that would support the solution post-implementation
+- category: Implementation
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Following implementation, the solution will be supported by existing Discount Tire platform and product teams, aligned to each impacted system. Ownership will transition as part of knowledge transfer and hypercare to ensure operational readiness and long-term sustainability. - GK POS: Supported through the Bounteous POS Co-Development team, continuing the existing co-delivery model - Integration Layer: Supported by the Discount Tire Integrations team - Salesforce Marketing Cloud (SFMC): Supported by the Discount Tire SFMC team - Hybris: Supported by the Discount Tire Hybris team - Data Lake (Redshift): Supported by the Discount Tire Data Lake team - Analytics (Tableau): Supported by the Discount Tire Analytics team Bounteous will provide documentation, knowledge transfer sessions, and hypercare support to ensure a smooth transition to these teams post-launch.
+
+### Please describe your recommended approach and timeline for the design and build
+- category: Build
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous recommends a focused, phased approach to design and build that balances speed with alignment and quality. The engagement begins with a 2-week Plan (Design) phase, during which we will confirm scope, finalize detailed business and technical requirements, validate data flows, align cross-system integrations, and ensure architecture readiness. This phase results in a refined backlog and implementation plan to support efficient execution. The Build phase spans approximately 8 weeks, executed using a sprint-based Agile methodology. During this period, required updates will be implemented across the Integration Layer, Hybris, SFMC, and Redshift (CDP), with functional and unit testing performed in parallel. The Test phase spans approximately. 7 weeks, where Bounteous will support Discount Tire–led SIT, UAT, and performance testing to validate the end-to-end flow. This approach enables structured delivery, early issue identification, and a controlled path to production readiness.
+
+### Please describe your recommended approach to change management and communicating to our Associates on the purpose of the technology
+- category: Build
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous’ change management support for this initiative is focused on explaining the technology and the operational changes being introduced. As part of implementation, Bounteous will deliver the system updates and conduct walkthroughs with Discount Tire stakeholders to review what has changed, how the solution works, and any impacts to existing processes. Supporting documentation and knowledge transfer materials will be provided to enable internal communication and training efforts. While Bounteous will support Discount Tire in understanding and communicating the functional and technical changes, development of broader business value messaging or strategic change narratives is assumed to be led by Discount Tire.
+
+### Please identify and describe theHypercare / support that would be provided along with a list of the courses and their descriptions, training locations,
+- category: Hypercare and support
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+During the hypercare period Bounteous will support stabilization, adoption, and transition to steady-state operations, inlcuding: - Moniting production performance and key workflows - Triaging, diagnosing, and resolving aP1 post-launch defects/issues, the priority definitions will be defined in collaboration with DT - Support Discount Tire teams during early adoption - Facilitate daily or regular check-ins as needed based on issue volume
+
+### Explain ongoing training support. Post-implementation, what training options do you offer?
+- category: Hypercare and support
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Given we will not implement net new systems/platforms that require functional training, we propose conducting knowledge transfer sessions focused on operational understanding of the newly implemented changes across the existing systems. They can be conducted in the approach that best suits DT (e.g. in-person or virtual sessions). Below are topics we may include in our knowledge transfer sessions: - B2B Quote-to-Purchase data flow, system interactions, and key design decisions - Common failure points, error handling, and escalation paths - B2B Fleet reporting, key metrics, and data flows - Release & Change Management Overview
+
+### Strategic Partnership and Customer Support Model: How do you intend to support IQVIA as a strategic or flagship customer and build a long-term partnership? (Adobe's answer)
+- category: Commitments
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Adobe intends to support IQVIA as a strategic enterprise customer through an outcome-oriented partnership model combining executive alignment, implementation governance, customer success engagement, support escalation paths, and ongoing optimization planning.
+
+### Provide documentation for admin operations (configuration, releases, fixes, enhancements, troubleshooting).
+- category: Delivery - Implementation & PM
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+Yes. Bounteous will be providing admind documentations specific Configuration is governed by documented standards for naming, governance, and environment promotion. Releases follow a Dev → Prod model on a two-week sprint cadence with explicit approval gates. Bug fixes have defined hotfix and rollback paths; enhancements are intake-managed and prioritized by the CoE. Each platform has a runbook covering symptoms, diagnostics, and Adobe support escalation. The full documentation suite — Operations Manual, Environment Runbooks, Integration Map, Governance Standards, Incident Protocols, and Knowledge Base — is treated as a living artifact, updated alongside every release.
+
+### Provide a formal issue escalation and resolution process (severity levels, response/resolve targets, escalation path).
+- category: Delivery - Implementation & PM
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+Yes. Both Bounteous and Adobe have formal issue escalation and resolution processes, established by SLAs and governance model that are collectively agreed upon as part of the initial phase of the engagement. Typically,  the issues are categorized through four severity levels from Critical through Low, each with defined response and resolution targets. As we continue our conversations, we are happy to further refine the process and establish the SLAs aligned to IQVIA's specific needs and requirements.
+
+### Proposal submitted as a single PDF, not to exceed 20 pages, excluding appendices and team bios
+- category: Submission compliance
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Compliance: Partial. We have exceeded the 20-page guideline to provide the depth and detail we believe this engagement warrants, including sample deliverables and supporting context that demonstrate our approach. Organizing the content to follow the RFP's section order also contributed to the additional length.
+
+### Proposal follows the section order of the RFP (Sections 3-8) to ease evaluation
+- category: Submission compliance
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Compliance: Yes. Our proposal is structured to follow the RFP's section order to ease evaluation. However, we have also included supporting materials as part of the Appendix.
+
+### What percentage of migration activities would your team perform directly versus require client resources to perform?
+- category: Roles and responsibilities
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Our team performs most of the hands-on migration work. The split depends on the option FCB selects (see 4.1.1), measured as a share of total migration effort hours:
+
+- Net New and Reuse: Bounteous approximately 85 percent; FCB approximately 15 percent.
+- Partner (shared delivery): Bounteous approximately 70 percent; FCB approximately 30 percent.
+- Bounteous performs: inventory validation, rationalization, requirements and design (BRD, SDDs and architectures), instance configuration, asset migration, data hygiene and deduplication, Marketo-side integration setup and testing, system integration testing, validation, cutover leadership, hypercare and handoff documentation.
+
+FCB performs, per FCB's direction in its clarification responses, in every option: provisioning the net-new instances and sandboxes with Adobe; CRM builds and field changes in Salesforce, owned by FCB's Salesforce teams; domain and sending-authentication configuration; consent and compliance approvals; user acceptance testing and sign-off; and final decommissioning. We also assume FCB creates the least-privilege API user and access FCB has approved for our team.
+
+In the Partner option, FCB Marketing Operations also completes work from the standards, templates and worked examples we provide: the forms and Marketo landing pages beyond the first ten of each that we migrate; simple programs beyond our first ten; nurture programs beyond our first three; segmentation beyond the first in each instance; most of the standards retrofit in Equipment Finance and the Direct Bank; the remaining operational programs in those two instances; and the later Commercial Bank IP-warming sends. Bounteous migrates the medium and complex programs and QA spot-checks FCB-completed work before each cutover.
+
+CRM builds by FCB's Salesforce teams are not counted in either share because they are separately funded programs.
+
+### Identify the proposed project team, including the below: roles and number of people in each, relevant certifications and/or years of experience, onshore/offshore mix, expected allocation.
+- category: Team and resourcing
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+The team is US-led with an offshore delivery pod, and every role works with AI-assisted tooling. The table shows the Net New option; allocations and engagement windows vary by role as shown. The Reuse and Partner options use the same roles with the differences noted below.
+
+| Role | People | Location | Allocation while engaged | When | Experience and certifications |
+|---|---|---|---|---|---|
+| Program and engagement manager | 1 | Onshore | 50% (20 hrs/week) | Full program | 10+ years; financial-services program delivery |
+| Delivery (project) Manager | 1 | Offshore | Sized at 10% of delivery + architect + QA hours | Full program | 8+ years; Agile delivery of Adobe programs |
+| Product Owners | 2 | 1 onshore, 1 offshore | Onshore 50% (20 hrs/week); offshore 50% of PO hours | Onshore: Discover through Build; offshore timing to be confirmed | 5+ to 8+ years; marketing operations product ownership |
+| Lead Platform Architect, Marketo | 1 | Onshore | 50% to 100% (40 hrs/week in Discover and Conceive; 20 hrs/week through Build) | Discover through Build | 10+ years Marketo; Adobe Certified Marketo Engage Architect |
+| Marketo Consultant | 1 | Onshore | Near full time (about 35 to 40 hrs/week) | Full program | 7+ years; Adobe Certified Marketo Engage Business Practitioner |
+| Solution Architect | 1 | Onshore | 50% (20 hrs/week) | Discover and Conceive only | Consent and Real-Time CDP; integration design |
+| Salesforce (CRM) Architect | 1 | Offshore | 50% (20 hrs/week) | CRM design window | Salesforce certified |
+| Senior Marketo Campaign Developers | 7 | Offshore | 100% | Not all for the full program: Dev 1 Discover to Hypercare; Dev 2 Discover to Build; Devs 3-4 Build; Devs 5-6 through Build; Dev 7 first 10 weeks of Build | 4+ years; Adobe Certified Marketo Engage |
+| Integration developer | 1 | Offshore | 100% (40 hrs/week) | Late Conceive through Build | Marketo REST API, Salesforce sync, SSO; bulk data migration |
+| QA lead and senior QA analyst | 2 | Offshore | 100% | QA Lead: last week of Conceive through Build; Sr QA Analyst: mid-Build through last go-live | Marketing automation, email, form and integration testing |
+| Total | 18 | 5 onshore, 13 offshore | Varies by role; about 25% of hours onshore | 25 weeks | |
+
+- Reuse: the same 18 people (5 onshore, 13 offshore) over 23 weeks; the Marketo consultant works near full time, as in Net New.
+- Partner: 14 people (5 onshore, 9 offshore): four campaign developers and one QA lead, because FCB Marketing Operations completes part of the forms, landing pages, simple programs, nurtures, segmentation and retrofit work (see 2.3); the Marketo consultant works near full time.
+
+Offshore team members work under FCB's standard background-check and virtual-desktop requirements, with access to production data and personal information by approved request. Onshore team members use FCB-issued laptops. Named team members and profiles are confirmed at selection.
+
+### How much training will be required to get users up to speed? How soon after signature could resources start?
+- category: Team and resourcing
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+FCB's Marketing Operations teams already administer Marketo, and formal training is not part of the scope FCB described. Instead, we hand off each instance with documentation of the target-state standards, naming conventions, program templates and operating procedures, in the formats FCB's Enterprise Project Office specifies, and walk administrators through them.
+
+Resources can begin discovery as soon as FCB's vendor onboarding is complete. FCB estimates onboarding at 6 to 10 weeks (third-party risk management, sourcing and PO generation), so we recommend starting onboarding at verbal selection to protect the May 2027 milestone. Our plan assumes kickoff on Monday, January 11, 2027, with the team confirmed at selection.
+
+### Identify what "hands-on-keyboard" work your team will be doing vs. the internal FCB team. Specifically state anything that would be out of scope from your side during the engagement.
+- category: Roles and responsibilities
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous hands-on: inventory validation and complexity review; rationalization; target architecture and standards design; instance configuration; asset rebuilds and migrations; Marketo-side CRM field mapping and sync configuration; data hygiene and deduplication; re-establishing and testing integrations with the target instances; QA and validation; cutover support and hypercare; and documentation.
+
+FCB hands-on, per FCB's direction in its clarification responses: provisioning the net-new instances and sandboxes with Adobe; CRM builds, field creation and sync setup in Salesforce; consent platform changes; domain and email authentication changes; legal and compliance approvals and user acceptance testing; vendor onboarding; and final decommissioning. We also assume FCB creates the least-privilege API user and credentials FCB has approved for our team.
+
+In the Partner option, FCB Marketing Operations also completes the remaining forms, Marketo landing pages, simple programs, nurtures and segmentation, the retained-instance retrofit, operational programs and IP-warming sends from our standards, templates and worked examples, with Bounteous QA spot checks (see 2.3).
+
+Integrations included per target instance: Commercial Bank and General Bank: Salesforce sync, OneTrust, Okta SSO, Snowflake data export, Knak and Munchkin tracking verification. Equipment Finance: Salesforce re-map, OneTrust, Okta SSO, Knak and tracking. Direct Bank: OneTrust, Okta SSO, Knak and tracking. We also disconnect integrations from each retiring instance. Bounteous configures the Marketo side; FCB owns changes on the connected platforms.
+
+Out of scope unless agreed by change order: report and dashboard builds; training; ongoing managed services; Salesforce or Salesforce Financial Services Cloud build or redesign; Real-Time CDP implementation beyond the Marketo integration; AEM site changes and releases; website rebranding; new email or landing page template design; content and creative production; and software licensing.
+
+### Key assumptions and timelines
+- category: Assumptions and timeline
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Assumptions:
+
+- Six current instances consolidate to four: Commercial Bank net-new; General Bank net-new (Net New) or on a reused existing instance (Reuse and Partner); Equipment Finance and the Direct Bank retained. Four current instances retire (three when the General Bank reuses one). Which instances are retained is confirmed in Discover.
+- Each target instance maps to one CRM org: Commercial Bank Salesforce (new), General Bank Salesforce (existing, expanded) and Equipment Finance Salesforce. The Direct Bank has no CRM. FCB's Salesforce teams deliver CRM builds on the schedule each go-live depends on.
+- FCB and Adobe provision the net-new instances (two in Net New, one in the Reuse and Partner options) and a sandbox for each target instance in time for the plan.
+- FCB provides its existing inventory, complexity scoring and architecture documentation at the start of discovery, and details of custom objects, activities and code at kickoff. Volumes are confirmed in discovery; material variance is handled through change control.
+- Four email templates and four landing page templates per instance are migrated; no new templates are designed.
+- Only active and compliance-required assets migrate, under a definition of active agreed with FCB.
+- OneTrust remains the consent source of truth; changes arising from FCB's OneTrust architecture work are handled through change control.
+- Integrations are re-established and tested against the target instances as listed in 3.3 (Salesforce, OneTrust, Okta, Knak, the Snowflake export and tracking).
+- Working volumes, validated in Discover: about 410 active programs across the retiring instances, 19 nurture programs, 110 forms, 115 Marketo landing pages and 1.3 million person records. Variance above 15 percent, and custom objects beyond those found at kickoff (up to three in the Partner option), go through change request.
+- IP warming: Bounteous plans and runs warming for each net-new instance for about eight weeks from the first Build sprint. FCB provides any dedicated IPs, DNS and email authentication, approves warming content and supplies engaged, opted-in audiences.
+- Each instance's Salesforce org is ready when its Build starts; FCB testers are available in each UAT window; offshore background checks and virtual-desktop access are complete by week 8.
+- FCB provides Marketing Operations, compliance and CRM subject-matter experts for scheduled working sessions, testing and sign-off.
+- An FCB-approved, least-privilege API user is available for inventory and automation, no AI tool is connected to FCB's systems and no FCB data is used in AI tools.
+
+Timeline: vendor onboarding (6 to 10 weeks, per FCB), then one continuous program: Discover 3 weeks, Conceive 4 weeks, Build 14 weeks (12 in Reuse and Partner) and Hypercare 4 weeks, for 25 active weeks (23 in Reuse and Partner). With kickoff on January 11, 2027, the Commercial Bank goes live in May 2027, FCB's first major milestone, and the other instances follow in consecutive weeks. Hypercare ends in early July 2027 (mid-June for Reuse and Partner). This is the earliest achievable plan: each instance goes live when its Salesforce org and FCB's testers are ready, and if a CRM date lands later, including into Q1 2028, that go-live moves under the continuity approach in 4.2. Go-live dates are confirmed once FCB shares its CRM schedule.
+
+### Please address how you would handle a lengthy engagement that will require work through Q1 2028, but with gaps in between the delivery.
+- category: Engagement continuity and scheduling
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+We recommend running the program as one continuous engagement, and we have priced all three options that way. Our plan completes the consolidation in about 25 weeks (23 for Reuse and Partner). If FCB's CRM programs move go-lives into late 2027 or Q1 2028, we keep the same team and standards and follow one of the options below, with the hours bank covering support between go-lives. We also know FCB's CRM programs, blackout periods and business plans may not line up neatly, and we will be flexible about how the schedule plays out.
+
+Why continuous delivery:
+
+- Team continuity. The same architect, consultants and offshore developers carry FCB's standards, design decisions and instance knowledge from kickoff to closeout. A full stop usually means people move to other work, and replacements need FCB's background checks, virtual-desktop access and time to rebuild context.
+- Lower total cost. Every stop and restart adds remobilization, re-planning, regression testing and another cutover and hypercare cycle. That cost buys FCB no additional outcome.
+- Earlier value. The retiring instances can be decommissioned sooner, which shortens the period FCB licenses and supports overlapping platforms.
+- Lower risk. Standards, integrations and consent rules proven on the first go-live are applied to the next while they are fresh, under one consistent set of quality gates.
+
+How we stay flexible:
+
+- Go-lives follow CRM readiness. If an instance's Salesforce org is not ready, that instance's migration and cutover move to its CRM date and the rest of the program continues.
+- A continuity plan instead of a full stop. If FCB needs to slow or hold work, for example to align with other workstreams, adoption and rollout schedules, CRM go-lives or the Marketo business plan, we agree a continuity plan: a reduced core team with the same named architect and program lead, sprint scope re-sequenced to work that is not blocked, and a clear restart date.
+- Pause and restart terms once the schedule is known. When FCB's CRM schedule is defined, we agree which option below fits and confirm its terms by change request.
+- Support between go-lives. A prepaid hours bank (4.3) covers readiness, optimization or support work through Q1 2028 without keeping a full team in place.
+
+How a pause and restart could work. While our response is continuous delivery, we have considered the impact of pause and restart. If FCB's schedule needs gaps, the work can be grouped so each pause falls at a clean seam. Equipment Finance (existing Salesforce org) and the Direct Bank (no CRM) do not wait on a new CRM, so they can always move early; the Commercial Bank and General Bank go-lives depend on FCB's Salesforce programs. The options below run from least to most disruption. Sizes show the cost impact relative to the continuous plan (S, M or L); the exact cost is confirmed by change request once the schedule is known:
+
+| Option | What is grouped together | Best when | Cost impact (size) and risk |
+|---|---|---|---|
+| 1. Continuous (recommended) | All four instances in one program; go-lives staggered week by week | CRM orgs are ready by the start of Build | Base. One team, one mobilization |
+| 2. Pause after design | Discover and Conceive, then a hold before Build | CRM dates are still unknown at Conceive sign-off | S. Restart from the signed-off BRD, SDDs and architectures |
+| 3. Stand up, then migrate | Instance foundations and the Equipment Finance and Direct Bank retrofit first; migrations and cutovers later | Instances are provisioned but CRM orgs are late | M. IP warming is timed to end at restart |
+| 4. CRM-ready first | Equipment Finance, Direct Bank and Commercial Bank first; General Bank and its retiring instances later | One CRM org (most likely the General Bank expansion) lands later | M. One extra cutover and hypercare cycle |
+| 5. Net-new together | Equipment Finance and Direct Bank first; Commercial Bank and General Bank together later | Both new CRM orgs land at about the same time | M. Commercial Bank moves past May 2027 |
+| 6. Rolling by instance | Each instance as its own wave, with pauses between | CRM dates are spread across 2027 and into 2028 | L. Repeated restarts; team changes likely |
+
+Ground rules for any pause:
+
+- Pauses fall only at a seam: after Conceive sign-off, after instance foundations are built, or after a go-live completes hypercare. We do not pause in the middle of an instance's migration or between a cutover and its hypercare.
+- Four weeks' notice to pause and four weeks' notice to restart, so the offshore team can be scheduled and FCB access is ready.
+- FCB keeps the team's accounts, virtual-desktop access and API user active during the pause, so restart does not repeat background checks or provisioning.
+- At each pause we hand over a state snapshot: what is complete, what is in progress, open decisions and the restart plan.
+- FCB chooses a full stop or a continuity core (named architect and program lead, plus a small build team on work that is not blocked). The continuity core keeps the same people and shortens the restart.
+- The fixed fee for the remaining work, and any remobilization cost, is confirmed through change request before the pause starts. Rates are held for the term.
+
+### What are the top three risks you foresee and how would you mitigate them?
+- category: Risk management
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+1. Consent and data integrity during cutover. People who legitimately exist in more than one instance, and opt-out or consent state that fails to carry over, create compliance exposure. Mitigation: keep OneTrust as the consent source of truth, resolve duplicates to a single record per CRM before migration, treat consent and sync reconciliation as a go or no-go gate for every go-live, and run source and target in parallel.
+
+2. CRM dependency and schedule slippage. The net-new instances and the Equipment Finance re-map depend on Salesforce work owned by FCB's Salesforce teams. Mitigation: build the net-new instance foundations early, keep an integrated plan with the Salesforce teams, sequence go-lives by CRM readiness so one late org does not hold the others, and use a continuity plan and change control when dates move.
+
+3. Hidden complexity and integration breakage. Custom objects, undocumented smart campaigns, tokens and forms that feed websites, CRM and reporting often surface late. Mitigation: validate FCB's existing inventory through read-only API access in the first weeks, review custom objects and code at kickoff, rationalize before migrating, test every form, landing page and integration path, and obtain business-owner sign-off on the migration roster.
+
+We also plan for two further risks: a change to the target state during the program, handled by planning for both a net-new and a reused General Bank instance; and FCB's ongoing OneTrust architecture work, handled by treating the consent integration design as an explicit assumption and joining the relevant architecture sessions.
+
+### What policies apply on max hours per assignment or tenure caps?
+- category: Working Hours and Shift Coverage
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous does not apply a fixed tenure cap on how long a resource may remain assigned to a client account. Assignment duration is driven by engagement need, client satisfaction, and continued fit, with resource changes governed by mutually agreed timelines for additions, performance-based transitions, and standard offboarding.
+
+### Identify proposed account team, classify as dedicated or shared, and provide specific role types and headcount (e.g., named lead, recruiters, sourcers, onsite managers)
+- category: Account Management
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous proposes a fully dedicated account team for KnitWell, sized in two phases to match demand rather than applying a flat structure throughout the engagement: Ramp-up phase (initial build-out): 1 Account Manager (named lead) + 1 Recruitment Lead + 6 Recruiters + 3 Sourcers, sized to fulfill the engagement's scope in a staggered manner over an accelerated initial window. Steady-state phase (post-ramp, ongoing): 1 Account Manager + 1 Recruitment Lead + 1 Recruiter + 1 Sourcer, sized to sustain replacement hiring driven by natural attrition, with capacity to flex back up if KnitWell's scope expands. This structure is tailored as an initial assumption to fulfill the RFP's stated ~300,000 annual hours in a staggered, phased approach. Once the exact resource count, role mix, and onboarding timeline are confirmed with KnitWell, the composition of the team will be adjusted accordingly to match actual demand.
+
+### What is your standard turnaround for background check, drug screen, and other pre-start requirements? [Business Days]
+- category: SLA Start Readiness
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+12 business days.
+
+### What is your cost-free replacement window when an associate's qualifications are unsatisfactory for engineering & architecture roles? [Business Days]
+- category: SLA Replacement Guarantee
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+10 business days.
+
+### What is your cost-free replacement window when an associate's qualifications are unsatisfactory for product & business roles? [Business Days]
+- category: SLA Replacement Guarantee
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+10 business days.
+
+### What is your cost-free replacement window when an associate's qualifications are unsatisfactory for PMO/VMO roles? [Business Days]
+- category: SLA Replacement Guarantee
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+10 business days.
+
+### Provide standard time from candidate request to first qualified candidate slate and number of candidates per request for engineering & architecture roles [Business Days; Count]
+- category: SLA Candidate Slate
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+7 business days to first qualified slate; 3 candidates per request.
+
+### Provide standard time from candidate request to first qualified candidate slate and number of candidates per request for product & business roles [Business Days; Count]
+- category: SLA Candidate Slate
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+5 business days to first qualified slate; 3 candidates per request.
+
+### Provide standard time from candidate request to first qualified candidate slate and number of candidates per request for PMO/VMO roles [Business Days; Count]
+- category: SLA Candidate Slate
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+5 business days to first qualified slate; 3 candidates per request.
+
+### Provide standard time from candidate request to start date for engineering & architecture roles [Business Days]
+- category: SLA Time to Fill
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+45 business days.
+
+### Provide standard time from candidate request to start date for product & business roles [Business Days]
+- category: SLA Time to Fill
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+30 business days.
+
+### Provide standard time from candidate request to start date for PMO/VMO roles [Business Days]
+- category: SLA Time to Fill
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+30 business days.
+
+### What share of requests do you fill within the agreed time to fill estimate above for engineering & architecture roles?
+- category: SLA Fill Rate
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous commits to the following fill rates within the agreed time-to-fill window, scaled to request volume: Up to 10 roles: 90% fill rate. 11 to 20 roles: 80% fill rate. Beyond 20 roles: 70% fill rate. Fill rate thresholds reflect the increased coordination complexity of large concurrent requests while maintaining realistic, deliverable commitments. For requests exceeding 20 roles, Bounteous will provide a detailed staffing plan at the time of request outlining sourcing strategy, timeline, and phased onboarding approach to ensure delivery continuity.
+
+### What share of requests do you fill within the agreed time to fill estimate above for product & business roles?
+- category: SLA Fill Rate
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous commits to the following fill rates within the agreed time-to-fill window, scaled to request volume: Up to 10 roles: 90% fill rate. 11 to 20 roles: 80% fill rate. Beyond 20 roles: 70% fill rate. Fill rate thresholds reflect the increased coordination complexity of large concurrent requests while maintaining realistic, deliverable commitments. For requests exceeding 20 roles, Bounteous will provide a detailed staffing plan at the time of request outlining sourcing strategy, timeline, and phased onboarding approach to ensure delivery continuity.
+
+### What share of requests do you fill within the agreed time to fill estimate above for PMO/VMO roles?
+- category: SLA Fill Rate
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous commits to the following fill rates within the agreed time-to-fill window, scaled to request volume: Up to 10 roles: 90% fill rate. 11 to 20 roles: 80% fill rate. Beyond 20 roles: 70% fill rate. Fill rate thresholds reflect the increased coordination complexity of large concurrent requests while maintaining realistic, deliverable commitments. For requests exceeding 20 roles, Bounteous will provide a detailed staffing plan at the time of request outlining sourcing strategy, timeline, and phased onboarding approach to ensure delivery continuity.
+
+### Do you offer additional guarantees for direct hire conversions or longer-term placements? If so, what are the guarantees?
+- category: SLA Replacement Guarantee
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+We understand that on long-term deployments there is usually compounding of knowledge across your brands over time. Hence, we would like to ensure that there is no delivery disruption and loss of historical knowledge for KnitWell. We will ensure complete transition through proactive demand planning and active shadow pool on bench with no business impact to KnitWell.
+
+### Provide your historic average (last 12 months) time to backfill a key project resource if replacement is required during an active SOW [Number]
+- category: SLA Issue Escalation
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+20
+
+### How many resumes/ applications do you receive on a monthly basis? (Please describe and provide specifics regarding different skillsets)
+- category: Recruiting
+- source: Pilot Flying J Non-IT Labor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Bounteous operates a high-volume, technology-enabled sourcing engine rather than relying on a static resume database. Candidate flow is driven by Talent Titan's multi-channel sourcing agent (TARA), which runs continuously across job boards, social platforms, local and community hiring networks, referral programs, and Bounteous' proprietary candidate database — expanding reach by up to 10x versus conventional job-board sourcing. Across the categories in Pilot's scope, this generates a substantial, continuously refreshed applicant pipeline, segmented by skillset and location so volume can be reported by role category. At platform scale, Talent Titan has processed 8M+ candidates in live environments, and Bounteous reports monthly application volumes by skillset through its workforce-planning analytics.

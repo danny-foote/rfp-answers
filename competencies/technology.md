@@ -1,6 +1,6 @@
 # Technology
 
-_219 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
+_413 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
 
 ### Number of apps that were built and/or are currently being maintained, including several major feature releases.​
 - category: Mobile
@@ -532,6 +532,11 @@ Bounteous is, first and foremost, a digital solutions engineering company. As su
 Furthermore, Bounteous continuously invests in this partnership. Adobe selected Bounteous to develop the integration between Magento and AEM and, we are in the process of being certified by Adobe to provide Tier 1 Campaign Support. We have included information on our other strategic vendor partnerships including Google, Magento and Salesforce in the Appendix.
 
 ### Content Management (CMS) / DAM Training Approach, Methods + Experience
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 What’s your approach to knowledge transfer/training for it, front-end development and authors during platform configuration and migration? What’s your approach post-migration? What are the deliverables related to training?
 - category: CMS
 - source: Edward Jones / Rockwell
@@ -565,6 +570,7 @@ Not only do our consultants work each day on transforming the digital lives of o
 - source: Edward Jones
 - last_updated: 2026-05-29
 - links: DAM approach deck
+
 google doc that outlines our approach use cases for DAM (doesnt include methodology used in a project for walking a client through those use cases)
 
 There is a high-level four part process to get from zero to ready in the Conceive phase of a project:
@@ -620,7 +626,6 @@ We follow a different approach for media assets, leveraging platform-specific to
 - Develop and implement search indexing strategy to optimize findability
 
 ### - Guidance on how to structure the international site content in AEM to best satisfy a internationalization-localization strategy
-- Guidance on whether using proxy translations for internationalization or AEM native translation is best to ensure support for future phases and dynamic applications.​
 - category: Translation services
 - source: Princess Cruise Lines
 - last_updated: 2026-05-29
@@ -812,6 +817,11 @@ Report to Province on all material deficiencies identified by TRA and recommende
 Check the Digital Maturity deck
 
 ### Adobe/AEM vs. Drupal/Acquia
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 CMS Comparison, CMS Evaluation
 - category: Platforms
 - source: Edward Jones
@@ -854,6 +864,7 @@ Adobe/Sharepoint Intranet Pros and Cons
 - source: 
 - last_updated: 2026-05-29
 - links: Mobility confluence page
+
 Mobility deck with case studies
 
 Mobility confluence page
@@ -897,6 +908,11 @@ Refer to Assets Management deck for slides and detailed content, including relat
 See slide in this deck for more detailed response: https://hs2solutions.sharepoint.com/:p:/g/EQuovBEqvVhLiGQEEUZW3wUB-vNKAX5IQgvjxHRUftdseQ?e=Wtk5Nx
 
 ### GUIDANCE ON AEM INTEGRATION WITH OTHER APPLICATIONS INCLUDING BEST PRACTICES AND STANDARD OPERATING PROCEDURES. ​
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 How will the implementation partner work with our internal team or third-party providers for integrations (e.g. back-end applications and solutions, reporting)?​
 - category: Adobe
 - source: CUNA
@@ -1163,7 +1179,12 @@ We are accustomed to managing DNS configuration, certificates and cookies for cl
 
 Drupal / Acquia vs AEM - AEM Headless
 
-### We would like to understand your organizations services, capabilities and experience with the following: 
+### We would like to understand your organizations services, capabilities and experience with the following:
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 Front-end web/iOS/Android app development
 - category: Mobile
 - source: Save-On-Foods RFP 2021
@@ -1176,7 +1197,12 @@ We specialize in building the right technology solutions spanning from native iO
 _x000b_We leverage the Agile Scrum framework utilizing an agile mindset for developing, delivering, and sustaining products in a complex environment. This allows us to deliver results quickly and dynamically.
 Our development architecture is based on atomic design principles so that we can build out “atoms” and “molecules” that can be put together to form all of the proper structures on the different device sizes from small mobile devices to desktop screens. The development teams work closely with experience design teams to ensure fluid scaling of typography, to build flexible layouts, sites accessible to all and to enforce the serving of optimized media assets.
 
-### We would like to understand your organizations services, capabilities and experience with the following: 
+### We would like to understand your organizations services, capabilities and experience with the following:
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 Back-end web/iOS/Android app development
 - category: Mobile
 - source: Save-On-Foods RFP 2021
@@ -1188,7 +1214,11 @@ With this Composable Architecture we are able to use our backend solutions for w
 Although we will leverage platforms to increase speed to market, we are also fully capable of building custom solutions on top of platforms or building microservices or middleware often leveraging serverless cloud environments. 
 In the past Bounteous has also engineered solutions that embed other FE solutions within platforms to accomplish the objectives of the project at hand.
 
-### We would like to understand your organizations services, capabilities and experience with the following: 
+### We would like to understand your organizations services, capabilities and experience with the following:
+- category: 
+- source: 
+- last_updated: 
+- links: 
 
 POS Integrations
 - category: POS
@@ -1215,6 +1245,11 @@ A common approach, Bounteous and CLIENT would both engage in the development of 
 Bounteous has over a dozen resources with experience and a core focus on strategizing, implementing, and scaling Marketo solutions. We currently have 4 active ‘Marketo Certified Expert - Business Practitioner” certifications with expiration dates ranging from 10/2022 to 11/2023. More detail can be provided if needed.
 
 ### In addition, we would like to gather more information regarding Adobe Experience Manager (AEM). Specifically, we’d like to know your level of experience, service offerings, & specialized skill-sets related to the following:
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 Website experience - Web design, User experience, Site architecture, SEO, Web analytics, Content strategy, Content development (copywriting) 
 Customer experience & journeys - Journey design, Segmentation, Research
 Conversion rate optimization - Testing, Optimization, Machine learning, Lifecycle automation
@@ -1268,6 +1303,11 @@ Bounteous has a CDP practice, inclusive of data engineers and strategic analytic
 Specific to AEP, our team has executed full AEP implementations from start to finish for both B2B and B2C clients and was one of the first two firms authorized by Adobe to independently implement AEP. We have also been invited by Adobe to sit on the AEP certification exam writing board. Current AEP clients include: CVS Health, Change Healthcare, and Duluth Trading Company.
 
 ### What is your experience and methodology for assessing strategic objective, ​
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 value, total cost of ownership, & monetization opportunities of Websites? ​
 - category: Ownership
 - source: HGV Website Consolidation RFP 2022
@@ -1286,6 +1326,9 @@ Assessing Business Value Creation of Websites
 ### List partnerships with POS providers, past and present, and describe your level of experience integrating with those systems.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1297,6 +1340,9 @@ We have integrated directly with NCR's Aloha system to subscribe to webhooks, in
 ### Describe and detail your experience with managing end-to-end POS integrations.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1308,6 +1354,9 @@ Most of our experience with POS systems involve building out middlewear to store
 ### Describe your expertise level and experience with building highly scalable, high volume, transactional web services.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1319,6 +1368,9 @@ For Staples Canada, we engineered a web ecommerce application including a transa
 ### Describe your expertise level and experience with building resilient and fault tolerant web services.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1330,6 +1382,9 @@ For Mars Treat Town, we built a web and mobile app experience based on fault tol
 ### Describe your expertise level and experience with micro service architectures and containers.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1341,6 +1396,9 @@ The NomNom platform, which is used by a number of clients in the Dining industry
 ### Describe your expertise level and experience with AWS tools and services.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1352,6 +1410,9 @@ The NomNom platform, which is used by a number of clients in the Dining industry
 ### Describe your expertise level and experience with infrastructure as code software.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1363,6 +1424,9 @@ For one of our clients, we are currently in the process of rebuilding a signific
 ### Describe strategies to protect data at rest and in transit.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1374,6 +1438,9 @@ CURRENT CLIENT EXAMPLE:Government of Alberta eServices has strict requirements f
 ### Describe strategies to protect against security vulnerabilities.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1390,6 +1457,9 @@ This is standard practice across all clients.
 ### Describe strategies to protect against reverse engineering.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1405,6 +1475,9 @@ For one of our clients in the dining space, we currently use AppSealing to prote
 ### How do you validate that database changes were released to production correctly?
 - category: Database
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1416,6 +1489,9 @@ We use a comprehensive release plan for all data warehouse clients, and work wit
 ### Please provide details on proactive performance tuning reports your team might provide on a periodic basis, and the performance monitoring/tuning tools used by your team
 - category: Database
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1434,6 +1510,9 @@ CURRENT CLIENT EXAMPLE: With one of our global customers using a unified platfor
 ### What is your adopted SDLC methodology? Describe in detail.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1457,6 +1536,9 @@ This is standard practice across all clients.
 ### Describe your adopted programming processes, e.g. test driven development, feature driven development.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1468,6 +1550,9 @@ We have used feature driven development on most clients, though there are a coup
 ### Describe how adherence to software patterns and programming/naming standards established in the codebase are adopted and repeated.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1479,6 +1564,9 @@ We have had success using ESLint for JavaScript code as well as SonarCloud for n
 ### Describe your build and delivery pipeline.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1491,6 +1579,9 @@ We have also used custom in-house frameworks.
 ### Describe how continuous delivery is managed and ensured.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1502,6 +1593,9 @@ We have successfully used release managers in some instances to help drive the d
 ### Describe your debugging methodology.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1513,6 +1607,9 @@ This is standard practice across all clients and projects.
 ### Describe your strategies around exception handling and fallback behaviors.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1524,6 +1621,9 @@ Pull requests are used to review code to ensure all known uncaught exceptions ar
 ### Describe your strategies around exception/event logging.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1535,6 +1635,9 @@ We have worked with numerous logging vendors and have a short list of those we r
 ### Describe how you analyze, investigate and resolve crash reports.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1550,6 +1653,9 @@ As a standard, we implement crash reporting and monitoring for all clients.
 ### Describe your strategies to resolve defects.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1561,6 +1667,9 @@ This is standard practice across all clients.
 ### Describe how you manage and release hot fixes.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1572,6 +1681,9 @@ This is standard practice across all clients.
 ### Describe your code branching strategies and how merges are managed.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1583,6 +1695,9 @@ This is standard practice across all clients.
 ### Describe how interface development versus application development is managed.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1606,6 +1721,9 @@ All of these developers were part of one team building the React Native applicat
 ### Describe how continuous improvement to the codebase is managed and maintained.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1617,6 +1735,9 @@ This is standard practice across all clients.
 ### Describe how 3rd party dependencies are managed and maintained.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1628,6 +1749,9 @@ This is standard practice across all clients.
 ### Describe how 3rd party integrations are managed and maintained, e.g. VISA Checkout.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1639,6 +1763,9 @@ This is standard practice across all integrations. We have worked with numerous 
 ### Describe how open source vs proprietary libraries and integrations are managed and maintained.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1651,6 +1778,9 @@ Also, Bounteous has worked with clients, such as JP Morgan Chase, with stringent
 ### Describe how open source libraries and integrations are audited for licensing conflicts.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1663,6 +1793,9 @@ Also, Bounteous has worked with clients, such as JP Morgan Chase, with stringent
 ### Describe how analytics SDKs and managed and maintained.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1676,6 +1809,9 @@ This is standard practice across all clients.
 ### Describe how crosscutting concerns are managed.
 - category: Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1692,6 +1828,9 @@ CURRENT CLIENT EXAMPLE: We are currently building on a composable commerce solut
 ### Describe your native app development toolchain, i.e. IDE, package managers, build and delivery tools.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1719,6 +1858,9 @@ Abiomed CI Pipeline uses CircleCI for unit testing, test build distribution, and
 ### Describe your expertise level and experience in native mobile app languages.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1733,6 +1875,9 @@ Domino's Canada iOS is a mix of Swift and Objective-C. Domino's Canada Android i
 ### Describe your expertise level and experience in native mobile app frameworks and SDKs.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1747,6 +1892,9 @@ AccuWeather Android used Android Views with an MVVM architecture. AccuWeather iO
 ### Describe your expertise level and experience with native mobile app interface/UX development.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1760,6 +1908,9 @@ Strictly utilizing the same architecture in both apps while utilizing strong sep
 ### Describe your expertise level and experience with native mobile app digital wallets.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1771,6 +1922,9 @@ Most Dining clients include Apple Pay and Google Pay. Many have Apple Wallet and
 ### Describe your expertise level and experience integrating 3rd party experiences, e.g. VISA Checkout.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1782,6 +1936,9 @@ Treat Town was a complex digital Halloween environment that users could purchase
 ### Describe your experience with developing adaptive user interfaces, i.e. multiple screen sizes and formats.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1793,6 +1950,9 @@ This is an approach that can be viewed on all of our applications. Shake Shack's
 ### Describe your asset management strategies.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1808,6 +1968,9 @@ Another example of a similar, but less aggressive offline caching of assets is B
 ### Describe your expertise level and experience integrating with RESTful services.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1823,6 +1986,9 @@ On the other end of the spectrum, which is where most projects land, is a BFF (B
 ### Describe your strategies around data persistence and in-app cache management.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1842,6 +2008,9 @@ And we sometimes go to a more extreme example where nearly the entire applicatio
 ### Describe strategies to protect mobile app data at rest and in transit.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1855,6 +2024,9 @@ This is standard practice across all of Bounteous' applications. To use Shake Sh
 ### Describe strategies to protect mobile apps against security vulnerabilities.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1866,6 +2038,9 @@ CURRENT CLIENT EXAMPLE: For a mobile banking application, we are handing over ou
 ### Describe strategies to protect mobile apps against reverse engineering.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1877,6 +2052,9 @@ All of Bounteous apps go through the code obfuscation process. Bounteous has a r
 ### Expertise to support CI /CD pipeline and Zero downtime deployments
 - category: Automation & Release Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1888,6 +2066,9 @@ We have executed many releases and deployments for many of our Dining clients da
 ### Building automated IT infrastructure using DevOps tools.
 - category: Automation & Release Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1905,6 +2086,9 @@ Cloud Infrastructure tools: AWS CloudFormation to automate the provisioning of c
 ### Pre-production deployment and back-out testing.
 - category: Automation & Release Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1917,6 +2101,9 @@ All of our clients in Dining vertical use pre-prod deployment methodologies and 
 ### Containerized and Serverless deployments with less impact and faster roil back.
 - category: Automation & Release Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1928,6 +2115,9 @@ The NomNom platform, which is used by a number of clients in the Dining industry
 ### Ability to manage solution with Dynamic configuration release management services.
 - category: Automation & Release Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1939,6 +2129,9 @@ As we discussed, DCM is very common amongst clients for whom we manage infrastru
 ### Swap production payloads from old to new (Blue / Green).
 - category: Automation & Release Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1950,6 +2143,9 @@ Examples of clients where we use blue/green, canary, or similar deployment strat
 ### Automate the refresh of data from prod to non-prod.
 - category: Automation & Release Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1962,6 +2158,9 @@ For Corning, certain systems require occasional refreshes to staging environment
 ### Facilitate during penetration testing and audits.
 - category: Automation & Release Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1973,6 +2172,9 @@ A few examples where we are supporting our customers for penetration testing (wi
 ### Daily review of previous days issues and planning for upcoming changes.
 - category: Automation & Release Management
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1985,6 +2187,9 @@ This is standard practice across all clients.
 ### Describe all AWS services that you have experience with and they are being managed. Do you have resources who are AWS certified? If yes, how many?
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -1996,6 +2201,9 @@ The NomNom platform, which is used by a number of clients in the Dining vertical
 ### Describe how you leverage the various AWS technologies stack to ensure the services meets the highest SLA/Uptime?
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2011,6 +2219,9 @@ By leveraging these AWS technologies, we are able to support our clients via a h
 ### Which CDN services have you worked with and implemented?
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2022,6 +2233,9 @@ All of our hospitality / dining customers are using Cloudflare and we currently 
 ### Describe your change control process.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2053,6 +2267,9 @@ Change Management process steps used for all Managed Services Clients:
 ### Describe your experience with backup/recovery process for the AWS stack?
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2064,6 +2281,9 @@ All of our hospitality / dininig customers (onboarded in AWS) use backup/recover
 ### Describe the vertical scalability planned to leverage additional hardware capacity within a server
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2075,6 +2295,9 @@ Vertical scaling is most commonly used with server-based RDBMS solutions where a
 ### Describe how you will provide monthly performance metrics of the services that you manage.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2086,6 +2309,9 @@ Nearly every client of our Managed Services program receives regular reports on 
 ### Describe how continuous improvement to the infrastructure is managed and maintained.
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2104,6 +2330,9 @@ CLIENT EXAMPLE:• Example 1 - Almost all our hospitality / dining customers use
 ### Describe your process to ensure the OS and Applications are up-to-date. If a vulnerability is identified, how do you mitigate?
 - category: Back-end Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2115,6 +2344,9 @@ This is a service we extend to nearly all clients for whom we maintain servers, 
 ### Dashboarding and reporting of system performance metrics.
 - category: Digital Operations Management Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2136,6 +2368,9 @@ In order for a metric to be used as an indicator, a target trend and value will 
 ### Expertise to optimize and propose new solutions for applications and infrastructure.
 - category: Digital Operations Management Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2147,6 +2382,9 @@ We have optimized and proposed new solutions for applications and infrastructure
 ### Reporting for system and operations team performance against SLA's.
 - category: Digital Operations Management Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2170,6 +2408,9 @@ Almost all of our service reports are weekly, while executive views are released
 ### Build/create backend services infrastructure for initial deployment and growth
 - category: Digital Operations Management Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2183,6 +2424,9 @@ Last year we have onboarded many Dining clients by following this process - incl
 ### Operations resources capable of managing application, infrastructure, database, and web services.
 - category: Digital Operations Management Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2194,6 +2438,9 @@ We are engaged in delivering managed services for over 35 customers on various p
 ### Run critical care for major upgrades and Shake Shack promotions.
 - category: Digital Operations Management Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2206,6 +2453,9 @@ For Shake Shack our service delivery includes Hypercare Elite at no extra charge
 ### Describe your experience deveoping iOS and Android mobile applications for the hospitality and restaurant industry
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2217,6 +2467,9 @@ A few of our favoite examples of mobile apps are Dutch Bros, Five Guys, Blaze Pi
 ### Describe your experience developing iOS based Kiosk applications.
 - category: Mobile
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2231,6 +2484,9 @@ The app was built natively in iOS and connected to APIs to manage registrations 
 ### Manage iPad iOS updates and custom kiosk software rollouts
 - category: Digital Operations Management Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2242,6 +2498,9 @@ Bounteous has experience leveraging multiple MDM solutions to ensure the best se
 ### Describe how you work with other 3rd party engineering companies to ensure consistent and reliable project delivery
 - category: Digital Operations Management Services
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2254,6 +2513,9 @@ We have extensive experience working with other vendors in all types of relation
 ### Describe you experience implementing personalization strategies including but not limited to recommendations.
 - category: Customer Experience Strategy and Design
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2262,7 +2524,10 @@ Bounteous brings together specialists in Data & Analytics, Strategy, CRO and Des
 
 ### Provide an overall description of any products or recurring licensed based services your company offers.
 - category: Products/Licensed Services
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2276,7 +2541,10 @@ NomNom is comprised of:
 
 ### Prototyping, innovation, end user testing/validation.
 - category: Prototying
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2294,7 +2562,10 @@ These tools and methods can help to:
 
 ### Technical consulting, code audits, performance optimization.
 - category: Consulting
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2306,7 +2577,10 @@ Yes:
 
 ### Technical architecture design (for Web, Mobile Apps and Software).
 - category: Architecture Design
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2315,7 +2589,10 @@ Yes. Within our NomNom product we are constantly evolving the technical architec
 
 ### Manage App Stores (for Client Apps) - If yes what aspects (account, credentials, deployment, content, screen shots, rating feedback and customer comments etc..).
 - category: Apps
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2324,7 +2601,10 @@ Yes. We typically manage all aspects of app store releases by default with the e
 
 ### Responsive Website development (technical).
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2333,7 +2613,10 @@ Yes. All of our websites are mobile responsive and we typically build with 3 maj
 
 ### PWA development (technical).
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2342,7 +2625,10 @@ Yes. Developing a PWA is similar in nature to our Responsive Website approch. Th
 
 ### Android native App development (technical).
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2351,7 +2637,10 @@ Yes. We have built Android apps using native Android languages (Kotlin & Java), 
 
 ### iOS native App development (technical).
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2360,7 +2649,10 @@ Yes. We have built iOS apps using native iOS languages (Swift & Objective-C), Io
 
 ### Technical software development (creating new custom software).
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2369,7 +2661,10 @@ Yes. Not only have we built custom software directly for brands such as Shake Sh
 
 ### Front-end Web and Mobile App development (overall).
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2378,7 +2673,10 @@ Yes. We have deep experience in React, Angular, and a number of other web applic
 
 ### Back-end development (overall).
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2387,7 +2685,10 @@ Yes. We have built a number of custom backend server solutions, including our No
 
 ### API development and/or integrations.
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2396,7 +2697,10 @@ Yes, Within our NomNom Cloud API (Node.js/AWS code base), we have built dozens o
 
 ### CMS integrations (if yes what platforms).
 - category: CMS
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2405,7 +2709,10 @@ Yes. Drupal, Adobe Experience Manager, and Contentful are the primary CMS system
 
 ### Cloud (if yes what providers: AWS, Google, Azure).
 - category: Platforms
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2414,7 +2721,10 @@ Yes. We have built on all three major cloud providers, and have built extensive 
 
 ### Application migration and modernization.
 - category: Apps
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2423,7 +2733,10 @@ Yes. Bounteous has built many applications from the ground up; however, we also 
 
 ### Robotic Process Automation (RPA) - Processes that are served on Web and Mobile Applications.
 - category: RPA
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2432,7 +2745,10 @@ Yes. Bounteous has built a robitc vacuum command and control application. On a s
 
 ### AI for Web and Mobile Applications.
 - category: AI
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2441,7 +2757,10 @@ Yes. Our R&D team recently released to production an ML-powered recommendation e
 
 ### Chat Bots, solution configurators for Web and Mobile Applications.
 - category: Chat Bots
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2450,7 +2769,10 @@ Yes. We integrated with Conversable to enable chat-based ordering properties (i.
 
 ### Provide an overview of the technologies you work with (confirm any certifications or partnerships).
 - category: Tools
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2488,6 +2810,11 @@ Bounteous partners with 50+ best-of-breed technology providers. Relevant to KFC,
 AppsFlyer, SOCi and Yext are newer partnerships; and while Bounteous has completed work with these platforms, we have not yet pursued certification.
 
 ### Confirm if your company has experience with any of the following (provide confirmation/summary):
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 Application Technologies
 - category: Platforms
 - source: KFC Global RFP 
@@ -2498,6 +2825,11 @@ March 2023
 React, React Native, Angular, Node.js
 
 ### Confirm if your company has experience with any of the following (provide confirmation/summary):
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 Infrastructure Technologies
 - category: Platforms
 - source: KFC Global RFP 
@@ -2508,6 +2840,11 @@ March 2023
 AWS, Azure
 
 ### Confirm if your company has experience with any of the following (provide confirmation/summary):
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 CMS Technologies
 - category: Platforms
 - source: KFC Global RFP 
@@ -2523,6 +2860,11 @@ Adobe: As an award-winning Adobe Gold Partner and recognized industry thought le
 Using solutions across Adobe Experience Cloud, we will help you enhance your business’ technological depth while bringing teams and resources together to align on common initiatives. Adobe’s product integrations not only connect previously siloed teams, but their capabilities are wonderfully interlinked and enhanced when you use them together.
 
 ### Confirm if your company has experience with any of the following (provide confirmation/summary):
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 Braze
 - category: Platforms
 - source: KFC Global RFP 
@@ -2535,6 +2877,11 @@ Yes. Bounteous has partnered with Braze for about 5 years. We work with Braze to
 As a top Certified Braze Solution Partner, our experience integrating Braze with the technology you already have effectively multiplies its value inside of your existing infrastructure. Our team's extensive expertise will help take your digital experience to the next level. By leveraging your data, we can identify customer groupings for more tailored and personalized experiences. Through a combination of consumer insights, customer experience strategy, human-centered creative, and data and martech advancement, we can help you set realistic goals and create experiences that strengthen customer loyalty and drive ROI.
 
 ### Confirm if your company has experience with any of the following (provide confirmation/summary):
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 mParticle
 - category: Platforms
 - source: KFC Global RFP 
@@ -2547,6 +2894,11 @@ Yes. Bounteous has partnered with mParticle for over 5 years. We work with mPart
 As a top Certified Solution Partner with over 45 Practitioner, Engineer, and Administrator certifications, our experience segmenting your users into real-time audiences and targeting them with contextualized messaging will ensure you're able to deliver consistent, personalized experiences across every channel. In addition, mParticle's extensive network of integrations to popular customer engagement platforms like Facebook, Google, Adobe Campaign Manager, and Braze enable us to enrich profiles with additional data sources such as guest attributes, third-party data, location context, and more – and make them available to teams across your organization.
 
 ### Confirm if your company has experience with any of the following (provide confirmation/summary):
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 Browser Stack Automate, App Automate, Selenium/Appium based automation framework.
 - category: Platforms
 - source: KFC Global RFP 
@@ -2560,7 +2912,10 @@ In addition, Bounteous has a wealth of experience with Selenium/Appium-based fra
 
 ### How do you stay current with rapidly changing technologies relating to Web and Mobile Applications?
 - category: Relevance
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2569,7 +2924,10 @@ Bounteous and the Dining BU have innovation and R&D teams that stay current with
 
 ### Describe any relevant professional certifications required or recommended of your resources, and the percentage of the team that has obtained these certifications.
 - category: Certifications
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2585,7 +2943,10 @@ Bounteous team members are knowledge workers and understand the importance of co
 
 ### Describe any relevant business or IT practice certifications achieved (architect, cloud, other tech related).
 - category: AWS
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2594,7 +2955,10 @@ Bounteous has broad AWS capabilities, including team leadership from a former to
 
 ### Are you an Adobe Partner? If yes what level and for how long?
 - category: Adobe
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2615,7 +2979,10 @@ One of two firms authorized by Adobe to independently implement the new Adobe Ex
 
 ### Are you a Contentful Partner? If yes what level and for how long?
 - category: Contentful
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2624,7 +2991,10 @@ Yes. Bounteous has been a Bronze Tier Contentful Partner since 2017.
 
 ### Include any other relevant certifications.
 - category: Certifications
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2645,7 +3015,10 @@ AWS: AWS Technical Professional and Business Professional certifications and Cer
 
 ### Have you worked with Adobe? If yes, provide examples (link + simple description).
 - category: Adobe
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2668,7 +3041,10 @@ We believe we are the strongest Adobe partner, anywhere.
 
 ### After integration with the relevant CMS, have you managed content publishing for your clients before? If yes, provide examples (link + simple description).
 - category: CMS
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2685,7 +3061,10 @@ We have long-standing, retained clients like Chase United and Wawa where we help
 
 ### Do you use CI/CD and test automation (provide a summary).
 - category: Code / Test Automation
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2696,7 +3075,10 @@ We have also built blue/green deployment systems in order to fully test new prod
 
 ### Do you have a DevOps culture (provide a summary).
 - category: DevOps
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2714,7 +3096,10 @@ Real life examples of the above include:
 
 ### Describe how you confirm development is ready for UAT (do you have a formal criteria). What situations would push the release back into Dev/QA and out of UAT (does this happen often in your development cycles) If yes, what is the cause (gaps in requirements discovered late in the process, quality, etc.),
 - category: Change Management
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2731,7 +3116,10 @@ If there is a critical or high defect found in UAT, these will be fixed, tested 
 
 ### What production support do you offer (provide a summary hours of operation, SLAs for P1, P2 etc.…).
 - category: SLA's
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2742,7 +3130,10 @@ We offer our customers several performance levels and support models:
 
 ### What support do you recommend for BAU (medium or low production bugs/general bug fixing backlog).
 - category: BAU
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2752,7 +3143,10 @@ With this approach, our typical recommendation for clients is that for lower-pri
 
 ### How do you ensure mission critical Websites and Mobile App functions are working in production?
 - category: Testing
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2769,7 +3163,10 @@ For critical incidents (P1), we will have a major incident bridge open and commu
 
 ### How do you ensure performance is stable in production for Websites and Mobile Applications.
 - category: Testing
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2786,6 +3183,9 @@ As needed, corrective actions (update of configurations, code change) can be eit
 ### What about current refund support in the SSMA Portal?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2795,6 +3195,9 @@ Management of refunds would move to Olo and/or the POS.
 ### What about current team makeup regarding apps?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2804,6 +3207,9 @@ Technical skills required for frontend are Angular, Ionic, and CSS. Technical sk
 ### What about the Kiosk?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2813,6 +3219,9 @@ Kiosk was built with direct connection to Olo as a guiding principle. NomNom is 
 ### What about syncing menu/restaurants from Olo?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2822,6 +3231,9 @@ NomNom continuously merges each restaurant's data and menu from Olo. Configured 
 ### What about the POS?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2831,6 +3243,9 @@ NomNom does not interact directly to the POS as a rule. Very few exceptions to t
 ### What about Delivery ("DAAS")?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2840,6 +3255,9 @@ UberDirect is currently used by Shake Shack for in-house delivery (i.e., deliver
 ### What about creating whatever experience we want?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2851,6 +3269,9 @@ An option with NomNom is to "thicken" the persistence layer with permanently req
 ### What about Gift cards?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2860,6 +3281,9 @@ The material impact of utilizing the SVS implementation via Olo is that there wi
 ### What does Shake Shack need that NomNom doesn't already have?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2871,6 +3295,9 @@ Screens currently used by field employees and hospitality staff need to be obsol
 ### What about Tipping?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2880,6 +3307,9 @@ NomNom has 3 different styles of tipping supported. Current Shake Shack approach
 ### What about other relevant restaurant settings in SSMA?
 - category: Nom Nom
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -2894,7 +3324,7 @@ Jan 2023
 - category: Technology / AI Tooling
 - source: Five Guys eCommerce RFP 2026
 - last_updated: 2026-06-25
-- links:
+- links: 
 
 Bounteous moves to an agentic software development lifecycle powered by Bounteous Arc (proprietary AI tooling). Current tooling: engineering uses Claude Code for code generation, refactoring, and inline documentation; QA uses AI-assisted test generation to produce unit, integration, and end-to-end tests from acceptance criteria and code diffs; code review is augmented with AI-powered static analysis (SonarCloud, ESLint) and automated PR summaries that flag risk areas for human reviewers; documentation — release notes, API references, runbooks — is drafted by AI agents and reviewed by engineers; ADA compliance uses Claude for on-demand scanning with CI/CD pipeline integration planned longer-term.
 
@@ -2908,7 +3338,7 @@ Guardrails: every AI-generated artifact (code, tests, documentation) goes throug
 - category: Technology / Architecture
 - source: Five Guys eCommerce RFP 2026
 - last_updated: 2026-06-25
-- links:
+- links: 
 
 Recommended architecture: consolidate separate iOS and Android native apps into a single hybrid codebase using Ionic/Capacitor on NomNom, alongside the existing NomNom web application, and upgrade to NomNom API V5. This gives the client one front-end codebase for mobile (with native device access via Capacitor) and a shared API layer that serves as a universal adapter between the front-end and all third-party platforms including loyalty, CRM, Olo, content, and data.
 
@@ -2917,3 +3347,1790 @@ Rationale: the current architecture requires every feature, fix, and integration
 Cost, speed, quality, and maintenance: this approach front-loads consolidation effort in the first 2–3 months. In return, backlog and loyalty work is built once instead of three times, QA runs against one codebase instead of three, and ongoing maintenance costs drop materially over a 12-month horizon and beyond. API v5's test coverage baseline and Arc-generated tests reduce the manual QA load.
 
 Sequence: Release 1 (approx. July–September) — hybrid app on NomNom Core, migration to V5, GA setup for web and apps, design of loyalty experience. Release 2 (October–November) — as many P1 backlog items as possible, dependent on loyalty/CRM/IDP integrations. Next milestone: loyalty screens. Mid-February pilot launch for new Loyalty Program.
+
+### Please describe how your organization uses AI today to improve speed, quality, insight generation, personalization, and operational efficiency across CRM strategy and execution (AI tools and platforms in production, production vs pilot vs roadmap, measurement of AI value, human-review/governance/security/privacy controls, 12-24 month evolution, grounding in client brand standards, reusable brand intelligence). Provide at least one example where AI measurably reduced effort, cycle time, errors, or cost.
+- category: AI enablement and brand intelligence
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Bounteous is an Anthropic partner, and Claude is in production use across our own delivery organization today: Claude Code for engineering and technical build work, and Claude CoWork for account, strategy, and delivery teams, with roughly 1,000 of our 5,000 people Anthropic-certified today and that number growing. This is workforce enablement and delivery acceleration on Bounteous's side of the engagement, not a proposed addition to Aptive's customer-facing stack; the platform doing the work in every Aptive journey stays Adobe Journey Optimizer, as licensed.
+
+We apply a structured methodology to this, internally called REWIRE, which assesses where AI can responsibly create value within the existing marketing technology environment (grounded in how the team actually works day to day, not just how it's documented), prioritizes candidate opportunities against a consistent scoring model (business value, feasibility, data readiness, and implementation readiness) and sequences them into a phased roadmap that puts data and measurement foundations ahead of decisioning and automation, consistent with the in-production/piloting/roadmap framing above.
+
+We back this with a formal AI Usage and Governance Policy aligned to ISO/IEC 42001 and the NIST AI Risk Management Framework and hold a launch Preferred Services Partner position in Anthropic's Claude Partner Network, the same governance standard we apply across every engagement, regardless of industry. Efficiency is measured against concrete baselines (build time, QA cycle time, error/defect rate, reporting turnaround) rather than claimed generically.
+
+Brand intelligence is built from the client's own approved materials including brand guidelines, prior creative, customer research, and performance history. This is maintained as a living reference the team (and any AI tooling) draws from, rather than a one-time deliverable. Over the next 12-24 months we expect AI to take on more of the mechanical QA and variant-generation burden, freeing the strategist time for making judgment calls on audience prioritization, offer strategy, test design and other tasks that AI should not own outright.
+
+Select examples in production today:
+- AI-assisted QA (link/UTM and rendering checks), AI-accelerated campaign and journey build documentation, and AI-supported analysis/synthesis for reporting and test prioritization.
+- Idea to Approval: To assist one of our clients, we built an internal AI production tool that takes a campaign from a rough idea to an approved, on-brand email through one connected workspace (brief, concept, copy, and imagery) instead of hand-written briefs and manual builds spread across disconnected tools. Brand guidelines and prior creative are digested into a reusable "brand DNA" that every output is auto-scored against, with a human required to approve each stage before it moves downstream, so quality is gated rather than assumed. The tool also improves over time: it captures both campaign performance and the edits reviewers make before approving, turning recurring corrections into standing rules the next draft follows automatically. It's now in use across multiple clients, and the design goal throughout has been the same one guiding our broader AI approach: take the mechanical production and QA burden off strategists so their time goes to judgment calls like audience prioritization and offer strategy.
+- Martech AI-Efficiency Use Case: Bounteous is helping Verizon Marketing re-imagine their growth engine, in 2026 we are building AI solutions at scale to drive over $240 million in incremental revenue over the next 3 years. They have already seen day cycle reduction drop from 30 to 5 days, and active user adoption is 70%. We have built agents for strategy, audiences, rapid creative, adaptive journeys, actionable insights, dynamic pricing & promos and optimized outcomes.
+
+All AI-assisted output goes through human review before anything client-facing ships; this is a standing QA gate, not an exception process. Client data is not used to train third-party models; governance follows Bounteous standard data-handling and security controls, detailed further on request.
+
+### Describe how AI and automation are used to reduce manual campaign work, accelerate builds, create reusable components, support versioning, surface errors, and improve throughput. Include specific tools used and examples of measurable time or quality improvements.
+- category: AI and automation in campaign operations (Peitho)
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Bounteous' AI production suite, Peitho, can automate across these 6 areas and can be customized based on client needs and systems. Not all brands use all capabilities.
+
+1. Reducing manual work. Nine connected tools replace hand-written briefs and hand-built copy/emails with one guided workspace where each tool's output feeds the next: Brief Creator → Campaign Concept → Copy Generator → Visual Generator → Asset Creator → Variation Generator → Email Tester → Campaign Creator, fed by a Brief Extractor bridge.
+- Brief Creator replaces blank-page brief writing with an AI-guided intake chat (type, paste, upload, or speak) that produces an 8-section structured brief, scored for completeness and clarity.
+- Copy Generator produces 3 on-brand copy variants per email automatically rather than requiring a copywriter to draft each one from scratch.
+- Visual Generator produces an on-brand hero image per email, sized to template, without briefing a designer.
+- Asset Creator assembles approved copy + image directly into the brand's HTML email template; no manual coding or copy-pasting between tools.
+- Campaign Creator pushes the finished template (and optionally a full sendable campaign) into Adobe Journey Optimizer/Adobe Campaign via a guided chat, eliminating manual re-entry into the ESP.
+
+2. Accelerating builds. The chained "pass output to" structure means work that used to take days of back-and-forth across disconnected tools is compressed into a single sequential flow. The stated production goal is days → minutes per campaign (illustrative, not a benchmarked figure). Auto-detected template fields, auto-filled image prompts, and pre-filled briefs (arriving build-ready with zero re-entry) all remove steps that previously required manual setup.
+
+3. Creating reusable components.
+- Brand DNA: on upload, an LLM digests each brand's guideline docs (plus optional past-copy or past-image examples) into two reusable profiles: Voice/Tone DNA (consumed by Copy Generator and Campaign Concept) and Design/Photography DNA (consumed by Visual Generator and Campaign Concept) so brand rules are defined once and reused across every generation.
+- Learned best practices: two feedback loops turn one-off corrections into reusable assets. Loop 1 pulls 12 months of email performance from Adobe Campaign/Journey Optimizer, detects A/B tests, and turns confirmed winners into reusable patterns. Loop 2 diffs AI drafts against reviewer-edited final copy, infers the reason for each edit, and merges duplicate reasons per brand into a standing practice.
+
+4. Supporting versioning. Governance is built around per-stage, per-email approval gates (Brief → Concept → Copy → Image → HTML → Push):
+- Editing or regenerating an already-approved item automatically drops it back to pending re-approval.
+- An approved item that already has downstream assets built on it is immutable; to change it, you version it forward rather than editing in place.
+- Deactivating an item cascades down to dependents (with a reason attached); reactivating restores dependents, gated by the parent's status.
+
+5. Surfacing errors.
+- Email Tester is a pre-send quality gate that checks finished HTML against approved copy and brand rules before anything goes to Adobe Journey Optimizer/Adobe Campaign. It's advisory (never a hard block) but comprehensive: content match vs. approved copy, link resolution, UTM presence, image load and alt-text quality, responsive rendering at each breakpoint, WCAG 2.1 AA accessibility, email-client HTML lint, spam scoring (SpamAssassin), AI spelling/grammar review, AI-vision visual-breakage review, and optional real-send delivery checks, with results grouped WARN-first and exportable as a per-check PDF report.
+- Auto-improve to 85%: every AI generation (copy or image) is scored against brand DNA and written guidelines; anything scoring below the 85% threshold is automatically revised (configurable number of attempts) before the best result surfaces to the reviewer.
+
+6. Improving throughput.
+- The cross-sell capability (via an intent-matching service in place of a client-specific engine) automatically suggests up to 3 related services during copy generation, each with a one-line rationale, added without slowing down copy production, and non-blocking if the service is unavailable.
+- The A/B and edit feedback loops compound over time: a correction that recurs across distinct campaigns escalates from Suggestion (1st occurrence, advisory) → Recommended (2nd occurrence) → Mandatory (3rd+ occurrence, a hard rule that overrides even the uploaded brand guideline). This means quality keeps improving pass-over-pass without added reviewer effort, and learning runs asynchronously after approval rather than blocking it.
+
+### Describe your hands-on capabilities within Adobe Journey Optimizer and Adobe Experience Platform (audience creation, journey configuration, event-driven journeys, business rules, personalization, dynamic content, decisioning, offer management, email and SMS execution, suppression logic, frequency management, journey troubleshooting, reporting, governance).
+- category: Adobe Journey Optimizer capabilities
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+This is our core practice area: hands-on AJO and AEP configuration, not strategic familiarity from a distance. We cover audience creation, journey configuration, event-driven journeys, business rules, personalization, dynamic content, decisioning within AJO's native capabilities, offer management, email and SMS execution, suppression logic, frequency management, journey troubleshooting, reporting, and governance. Given the client's confirmed licensing (AJO Campaigns and Journeys, Outbound Delivery, Managed Services delivery, no Offer Decisioning), our proposed focus is maximizing what's already licensed: trigger/event-based journeys, business-rule-driven personalization, and governance, rather than proposing add-on modules the client doesn't have. We'd bring Bounteous's Activate for Cloud Solutions accelerators (our proprietary AJO/AEM/Analytics implementation foundation) to speed up governance and journey-configuration setup rather than starting from a blank instance.
+
+### AJO experience: number of current AJO clients supported, number of hands-on AJO practitioners, relevant Adobe certifications, types of AJO environments supported, examples of journeys currently managed, complex AJO use cases, issues diagnosed and resolved, optimizations made to an existing AJO program, and how your team works with internal technology and data teams when an issue extends beyond campaign execution.
+- category: AJO experience and issue resolution
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+- Number of current AJO clients supported: Bounteous currently supports 7 enterprise clients across financial services, healthcare, hospitality, foodservice, and regulated retail, including CIT Bank, CVS Health, Trulieve, Best Western, Fanatics, Tyson Foods.
+- Relevant Adobe certifications: 300+ individual Adobe certifications, 20+ for AJO.
+- Types of AJO environments supported: Standard production and staging (or equivalent sandbox) environments.
+- Examples of journeys currently managed: Onboarding/welcome series, cross-sell and next-best-offer journeys (e.g., CIT Bank's onboarding and cross-sell journey), renewal/retention journeys, and win-back sequences.
+- Examples of complex AJO use cases: Cross-journey suppression and prioritization logic: ranking and sequencing which message a customer receives when they qualify for more than one concurrent journey (for example, a win-back offer and a service-reminder journey firing in the same window), so messaging stays coordinated rather than conflicting.
+- Examples of issues diagnosed and resolved: Upstream data issues that surface as an AJO symptom (a stale or incomplete audience, a trigger that fails to fire) but originate in the source system. These are diagnosed by tracing the audience/event definition back through the data feed to isolate whether the fault is in AJO configuration or the upstream connector.
+- Examples of optimizations made to an existing AJO program: Consolidating overlapping campaign-based sends into a single triggered journey to eliminate duplicate/conflicting messaging and improve inbox placement; for Tropical Smoothie Cafe, moving from single-channel batch-and-blast to a multi-channel, value-based lifecycle approach drove 5x transactions versus one-off campaigns.
+
+Resolving issues that extend beyond campaign execution: We support standard AJO environments (production/staging or equivalent sandbox configurations) and work directly with a client's internal technology/data teams whenever an issue traces back to the source system: for example, partnering with whoever owns the CRM-to-data-warehouse connector when an audience or trigger issue originates upstream of AJO itself, rather than treating that boundary as someone else's problem.
+
+### Describe how you use or evaluate AI capabilities within AJO/AEP and adjacent tools to improve decisioning, personalization, journey optimization, content assembly, and operational efficiency. Identify capabilities you use today versus those you believe should be on the roadmap.
+- category: AI and decisioning in AJO
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Within AJO/AEP, we use AI today primarily for content variant generation, QA/pre-flight checks, and reporting synthesis rather than decisioning itself; where the client is not licensed for Offer Decisioning, decisioning logic runs on native AJO business rules. We evaluate emerging AI-assisted decisioning capabilities as they mature but do not recommend leading with them before a validated need exists, consistent with a 'prove the gap first' approach to platform expansion. Once we are engaged, complete onboarding and understand current processes and state of technology and use cases we can make recommendations.
+
+### Please describe at a high level what work is currently underway and in development in regards to future proofing your service/technology offering, including the process by which the solution adapts to new market trends and new product development.
+- category: Product roadmap and future-proofing (AEM Guides)
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+Adobe is continuously investing in the evolution of AEM Guides to ensure the platform remains at the forefront of structured content management and aligned with emerging market needs. Adobe's product development roadmap is shaped by direct customer feedback, market research, and collaboration with industry leaders. The platform's modular, API-first architecture ensures rapid adaptability to new technologies, standards, and integration requirements. Current and in-progress roadmap innovations:
+
+1. Ease of Use and Authoring Experience
+- Ongoing enhancements to the web-based editor to streamline authoring workflows and reduce complexity for non-technical users
+- Expanded review and collaboration capabilities, including inline commenting and role-based workflows
+- Improved support for learning content creation, including reusable learning objects and SCORM-compliant outputs
+
+2. Enterprise-Grade Scalability and Governance
+- Built-in content health checks to proactively identify outdated or underperforming content
+- Git connector for seamless content migration and version control
+- Branching and merging capabilities to support parallel authoring and content lifecycle management
+- Integration with Adobe Analytics and third-party tools to track content consumption and inform continuous improvement
+
+3. AI and Generative Innovation
+- AI-assisted content generation to accelerate authoring and reduce manual effort
+- AI-powered metadata tagging to improve content discoverability and governance
+- Support for customer-provided large language models (LLMs) to align with enterprise AI strategies
+- Conversational AI assistant for end users to interact with published structured content in natural language
+
+### Describe the solution implementation at your most complex deployment. Include details about the scope, scale, complexity, and challenges with large and/or complex deployments.
+- category: Most complex deployment - Workday AEM Guides
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+**Workday: AEM Guides, Assets & Sites Implementation.** At Bounteous, one of our most complex AEM Guides deployments was for Workday, where we supported the implementation of Adobe Experience Manager Guides, Assets, and Sites as part of a large-scale documentation transformation initiative. The program was designed to sunset three legacy platforms - IxiaSoft, Fluid Topics, and Oxygen - and consolidate them into a single, modern documentation ecosystem built on AEM. The objective was not simply a technical migration, but an enterprise-wide transformation that would reduce technical debt, lower total cost of ownership, improve operational efficiency, and create a unified authoring and end-user experience across more than 11 teams.
+
+The scale of the deployment was significant. The solution included migration of DITA and related content into AEM Guides and AEM Assets, along with consolidation of multiple Fluid Topics documentation portals into a single AEM Sites experience. The implementation supported both gated and ungated experiences and had to accommodate English plus nine additional languages: French (Canada and France), German, Spanish, Italian, Japanese, Simplified Chinese, Korean, and Brazilian Portuguese. This required not only content migration and platform consolidation, but also a scalable localization approach and a governance model that could support a global documentation operation.
+
+From a technical perspective, the deployment was complex because it combined content management, experience delivery, identity, search, translation, analytics, and downstream integrations in a compressed timeline. The solution included AEM Cloud Manager setup, creation of a new project repository, Okta-based SSO integration, email server integration for workflow notifications, permissions-sensitive caching, logging and monitoring support through Splunk, support for APIs or GraphQL persisted queries for downstream Workday tools, integration with Coveo for enterprise search, Vidyard video support, and DITA publishing outputs across XML, HTML, Markdown, and PDF. The program also included governance workflows, dispatcher redirects from legacy URLs, feedback mechanisms, and support for AEM Guides branching using out-of-the-box functionality.
+
+What made this deployment especially challenging was the combination of platform consolidation, multilingual content, cross-functional stakeholder alignment, and an aggressive delivery schedule. The project was structured as a 16-week engagement with one week of ramp-up, three weeks of planning, four two-week build sprints, two weeks of UAT, and two weeks of post-launch support. Within that timeline, the team needed to stand up a new cloud-based platform, align multiple business and technical stakeholders, establish migration processes, configure integrations, prepare for launch, and support adoption through both author and developer training. The work also had important operational constraints, including the need for a content freeze around UAT and launch, dependencies on client-provided access and brand assets, and coordination across numerous client-side SME groups for integrations such as Coveo, Splunk, Acrolinx, Vidyard, and Okta.
+
+The deployment also required careful change management. Because the new environment had to serve writers, reviewers, engineers, and end users with minimal disruption, Bounteous paired implementation with enablement. The engagement included high-level backlog creation in Jira, sprint-based refinement, experience design for the portal homepage and article templates, UAT support, deployment support, and structured training for authors and developers, including recorded sessions and reusable materials for ongoing onboarding. This was critical to making the implementation sustainable beyond go-live and ensuring that Workday's internal teams could operate and extend the platform effectively after launch.
+
+The team model reflected the scale and complexity of the work. Bounteous staffed an approximately 12-person cross-functional team spanning North America and India, including account and project management, product management, experience design, solution architecture, backend and frontend development, and QA. This blended delivery model enabled continuous progress across planning, build, testing, and launch activities while coordinating closely with Workday's business, marketing, design, engineering, integration, and technical leadership teams.
+
+Overall, this engagement demonstrates Bounteous' ability to deliver complex AEM Guides implementations that go far beyond a basic platform setup. We have experience executing under tight timelines, consolidating multiple legacy systems, supporting multilingual content operations, and integrating AEM Guides into a broader enterprise ecosystem. Most importantly, we understand that large-scale documentation transformations require more than migration; they require governance, enablement, stakeholder coordination, and a practical path to adoption.
+
+### Please describe your company's experience integrating your solution with other 3rd party systems. List the systems (ex. ServiceNow, Jira, etc).
+- category: Third-party integration experience (AEM Guides)
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+Bounteous has significant experience integrating AEM Guides solutions with a broad set of third-party and enterprise systems as part of complex documentation and portal transformations. In some of our AEM Guides implementations, the solution required integration across identity, search, monitoring, video, localization, email, and downstream enterprise applications to support a single gated and ungated documentation portal replacing multiple legacy platforms. Some of the integrated systems include:
+- Okta for single sign-on and gated access management.
+- Coveo for enterprise search. Bounteous supported integration to enable content indexing and search across the AEM Sites experience, with attention to metadata exposure and secure handling of authenticated content.
+- Splunk for logging and monitoring.
+- Vidyard for embedded video delivery within documentation pages.
+- Translation connector / localization tooling to support multilingual documentation delivery and translation best practices across English plus nine additional languages.
+- Enterprise email server to support authoring governance workflows and event-triggered notifications from AEM.
+- Workday internal tools / downstream applications via API services and GraphQL persisted queries so other enterprise applications could retrieve context-specific snippets, deep links, and content from AEM.
+- Acrolinx as a stakeholder-managed integration in the broader ecosystem, with designated integration SMEs identified as part of the client-side operating model.
+- Jira for backlog management and implementation planning.
+
+### Describe technology industry standards and practices (e.g., ITIL) to which your organization adheres, e.g. change management, release management, testing, recovery, monitoring, etc.
+- category: Technology standards and practices (ITIL, SDLC)
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+Bounteous recognizes the importance of established technology standards and practices to ensure stability, quality, and reliability of the solution. Responsibilities for these practices are shared between Adobe (as the platform provider) and Bounteous (as the implementation partner), as outlined below.
+
+**1. Adobe (Platform Provider).** Adobe operates AEM Assets and AEM Guides as a Cloud Service using a mature, ITIL-aligned service management model with documented processes for change, release, incident, problem, and capacity management. The underlying operating model follows industry best practices for SaaS, including: structured change advisory and approval for production changes, standardized blue-green/rolling deployments, and automated and manual testing (unit, integration, regression, and non-functional tests) as part of a continuous delivery pipeline. Service reliability is managed through 24x7 monitoring and observability of infrastructure and application health (latency, error rates, resource utilization, queue health), with automated alerting to Site Reliability Engineering (SRE) teams and documented incident and problem management workflows (severity classification, escalation, RCA and corrective actions). Backup, recovery, and DR runbooks define RPO/RTO targets and restore procedures, and regular security and compliance controls (vulnerability management, patching, access control, logging) follow industry standards and Adobe's corporate security policies. These practices support Adobe in achieving and maintaining third-party security certifications for AEM as a Cloud Service, including SOC 2 Type 2 and ISO/IEC 27001.
+
+**2. Bounteous (Implementation / Solution Delivery Responsibilities).** As the system integrator, Bounteous applies structured delivery and quality practices aligned with agile delivery methodologies and industry best practices. Key areas include:
+- Change Management: Changes to configuration, content models, and workflows are managed through a controlled process, including stakeholder alignment, documentation, and approval to ensure traceability and minimize disruption.
+- Release and Deployment Management (Project Scope): Within the pilot scope, Bounteous manages configuration and deployment activities across environments using established processes to ensure consistency and quality. This includes validation prior to promotion between environments.
+- Quality Assurance and Testing: Bounteous employs a combination of functional testing, user acceptance testing (UAT), and validation against requirements to ensure the solution meets client needs. Testing is aligned to defined acceptance criteria and includes client participation.
+- Documentation and Knowledge Transfer: All configurations, workflows, and content models are documented to support transparency, maintainability, and handoff to client teams.
+- Agile Delivery Practices: Work is delivered in iterative cycles, enabling regular feedback, early validation, and the ability to adjust based on client priorities and constraints.
+
+Together, Adobe and Bounteous provide comprehensive coverage of technology standards and practices across platform operations and solution delivery. Adobe ensures the reliability, security, and performance of the underlying platform, while Bounteous ensures structured, high-quality implementation aligned to client requirements.
+
+### Implementation and Validation Plan: Describe your implementation capabilities, detailing pre-implementation services, a typical implementation plan with key deliverables and timeframes, documentation process, approach to solution testing and validation (load, integration, failover/redundancy), and your transition of service plan.
+- category: Implementation, validation and transition of service
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+**Implementation Capabilities.** We deliver AEM Guides and AEM Assets implementations using a structured, phased approach that balances upfront planning with iterative delivery. Our model is designed to reduce risk, accelerate time to value, and ensure the client can operate the solution independently post-launch.
+
+**Pre-Implementation Services.** Prior to configuration and build, we focus on alignment, definition, and planning to ensure the solution is set up correctly from the outset. Typical pre-implementation services include: stakeholder alignment and requirements validation; definition of content model, taxonomy, and metadata approach; governance and workflow design (authoring, review, approval); roles and permissions (RBAC) definition; environment and access setup (including SSO alignment where applicable); migration planning and content assessment; development of a prioritized backlog and implementation roadmap. Key deliverables typically include a project plan, governance model, content model, taxonomy framework, and implementation backlog.
+
+**Typical Implementation Plan and Timeframes.** For a pilot or initial implementation of similar scope, we typically follow a 3-4-month delivery timeline, structured across two main phases:
+1. Discovery and Definition (1-1.5 months): Focused on confirming scope, defining the content and governance model, and preparing for build. Key deliverables include: confirmed scope and prioritized backlog; content model and reuse strategy; metadata and taxonomy framework; governance workflows and roles; migration approach and authoring standards.
+2. Build, Validation, and Enablement (2-3 months): Delivered using an iterative sprint-based approach, focused on configuration, validation, and user readiness. Key activities and deliverables include: configuration of templates, components, metadata, and workflows; iterative demos and refinement across sprints; User Acceptance Testing (UAT) with defined scenarios and success criteria; role-based training for authors, reviewers, and administrators; production deployment and initial content migration; post-launch support and knowledge transfer.
+This approach ensures the solution is validated early and often, while preparing the client team to adopt and sustain the platform.
+
+**Documentation Process for Deployment, Customization, and Solution Configuration.** Our documentation approach is practical, structured, and developed in parallel with implementation to ensure accuracy and usability for both technical and business teams.
+- Deployment Documentation: We document AEM as a Cloud Service setup and deployment processes, including environment configuration, Cloud Manager pipelines, access controls, and release procedures. This includes clear runbooks for deployment validation and rollback, ensuring the client team can confidently manage ongoing releases.
+- Customization Documentation: All configurations within AEM Guides and AEM Assets are documented in a maintainable format. This includes DITA templates and specialization, metadata schemas and taxonomy, workflows for authoring and approvals, and any custom components or automation. Documentation is structured to support both technical support and day-to-day authoring operations.
+- Solution Configuration Documentation: We provide clear documentation of how the platform is configured to support the client's content model and operating model, including information architecture, governance, roles and permissions, publishing outputs, and reuse strategy. This ensures alignment between system configuration and business processes.
+- Knowledge Transfer and Governance: Documentation is delivered incrementally and reinforced through training and walkthrough sessions. All materials are version-controlled, consistently structured, and designed to be maintained by the client post-implementation, providing a sustainable foundation for long-term platform ownership.
+
+**Approach to Solution Testing and Validation.** Our testing and validation approach is integrated into the delivery lifecycle, ensuring the AEM Guides and AEM Assets solution is stable, performant, and aligned to business requirements prior to launch.
+- Functional and Integration Testing: We validate all core capabilities, including content authoring, DITA workflows, metadata tagging, search, and publishing outputs. Integration points such as identity management (SSO), downstream publishing channels, or content consumption endpoints are tested end-to-end to confirm data flow, permissions, and reliability. Testing is scenario-based, reflecting real user workflows across authors, reviewers, and administrators.
+- Load and Performance Testing: For load and performance, Adobe provides autoscaling, monitoring, and Cloud Manager quality gates at the platform level. Adobe Experience Manager Guides is enterprise-grade SaaS software with a large global customer base, and Adobe continuously performs performance testing, load testing, and infrastructure validation as part of their standard product lifecycle. Load balancing, auto-scaling, and performance optimization are built into the Adobe Cloud infrastructure and maintained by Adobe on an ongoing basis. As such, these capabilities are inherently addressed by the platform itself and are not required within the scope of an implementation partner for a scope such as this.
+- User Acceptance Testing (UAT): We support structured UAT with clearly defined test scenarios, success criteria, and traceability to requirements. This ensures the solution meets business needs, particularly around content governance, reuse, and publishing workflows. Defects are tracked, prioritized, and resolved in alignment with release timelines.
+- Failover and Redundancy Validation: For AEM Assets and AEM Guides on AEM as a Cloud Service, failover and redundancy are handled at the platform level by Adobe: multi-AZ deployment, redundant infra, self-healing Kubernetes pods, autoscaling, and geo-redundant backups with defined RPO/RTO. Adobe validates this via internal BC/DR and HA testing programs and exposes the results through security/compliance documentation. Beyond this, customers or implementation partners (Bounteous) focus on validating that their own application (workflows, integrations, user journeys) behaves correctly when dependencies or services are under stress, not on simulating region failures themselves.
+- Quality Governance: All testing activities are supported by a defined QA process, including test planning, defect management, and regression testing across releases. This ensures consistency, transparency, and a controlled path to production readiness.
+
+**Transition of Service Plan.** Our transition from implementation to steady-state operations is structured to reduce risk at launch while ensuring the client team is fully prepared to assume ownership over time. We differentiate clearly between hypercare (post-launch support) and ongoing operations.
+
+Post-Launch Hypercare (Immediate Support Period): Following go-live, we provide an elevated level of support for a defined period (2 weeks is included in the estimate), focused on stabilization and rapid issue resolution. This includes: daily monitoring of workflows; accelerated response times and direct access to core project team members; triage and resolution of defects, configuration adjustments, and content issues; validation of publishing outputs and system performance under real usage; daily or regular check-ins with stakeholders to review issues and priorities. During this phase, the priority is speed, visibility, and minimizing disruption to business users as they adopt the platform.
+
+Knowledge Transfer and Handover: In parallel with hypercare, we complete structured knowledge transfer to client teams, including: training through structured End User Training Sessions and wrapping up any Office Hours sessions; review of deployment processes; walkthrough of support procedures, escalation paths, and troubleshooting approaches; handover of all documentation. This ensures the client is not dependent on the Bounteous implementation team for ongoing operations. After the hypercare period, support transitions to a standard operating model offered by Adobe.
+
+### Business Continuity and Disaster Recovery: Describe the solution's mechanisms and your processes for ensuring business continuity, the recovery process for brief and extended downtimes, and how solution validation confirms these recovery processes.
+- category: Business continuity and disaster recovery (SaaS CCMS)
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+**Adobe:** Adobe Experience Manager (AEM) Guides and AEM Assets run on AEM as a Cloud Service, a fully managed, multi-zone SaaS platform with built-in high availability and continuous monitoring by Adobe Site Reliability Engineering. The service uses self-healing infrastructure, blue-green deployments, and CDN/edge caching, so brief incidents are typically absorbed by automatic failover and retries, with no customer action needed and no loss of committed data. Adobe operates 24x7 incident management, including automated alerting, escalation, and post-incident root cause analysis. For more significant or extended disruptions, Adobe follows formal business continuity and disaster recovery runbooks: data is protected through regular backups to durable storage, and environments can be restored to a prior point within defined RPO/RTO targets under change-controlled procedures. Recovery prioritizes re-establishing access to public-facing content (publish tiers and CDN) and then full authoring capability, with status and next steps communicated through established channels.
+
+**Bounteous:** While Adobe is responsible for the underlying business continuity and disaster recovery capabilities of AEM Guides as a Cloud Service, Bounteous can ensure that these capabilities are validated and aligned to client requirements as part of the discovery, planning, and implementation plan.
+
+Responsibility Split:
+- Adobe: Platform infrastructure, HA/redundancy, backup, failover, 99.95% SLA
+- Bounteous: Reactive support when outages occur; coordinate with Adobe for recovery. Bounteous responsibility is only applicable at times when Bounteous services are in effect. Bounteous has not proposed support for the duration of the 3 years in which Adobe is providing licensing. During times when Bounteous is not engaged in professional services support the responsibility goes to the client to identify and escalate support to Adobe.
+
+Detection & Response: client users report issues (primary detection); Adobe notifies if they detect and escalate (secondary); Bounteous support engineer confirms outage and contacts Adobe Support.
+
+Recovery Process (All Scenarios):
+- Brief (30 mins): User reports issue. Bounteous: test access; confirm outage (15 mins); alert client. Client: wait for restoration. Next update: 15 mins (once resolved).
+- Extended (4 hrs): User reports issue. Bounteous: escalate to PM; contact Adobe; update client every 1-2 hrs. Client: Option A wait OR Option B use Word workaround for urgent content. Next update: hourly during outage.
+- Catastrophic (24 hrs): User reports OR Adobe critical notification. Bounteous: escalate to Director; coordinate with Adobe; update client every 4-6 hrs. Client: continue with existing protocols; no new content authoring. Next update: every 4-6 hours.
+
+Outage Response Workflow: (1) Bounteous support engineer tests access; (2) if confirmed, escalates to project leadership; (3) Bounteous monitors Adobe status page + opens support ticket; (4) client notified of status and ETA. Communication: brief outage, one update when resolved; extended outage, updates every 1-2 hours; catastrophic, updates every 4-6 hours with leadership engaged. Post-Recovery: Bounteous validates authoring works, publishing works, no data loss; client resumes normal operations; if a temporary workaround is used to continue content writing, team can support content migration back to AEM.
+
+Fallback Option (Extended Outage Only): if AEM is down for 2+ hours and urgent clinical content is needed: use a Word template provided by Bounteous; clinical lead approves in-email (informal); save as draft in a shared folder marked "[Outage Draft]"; re-author in AEM once restored, revalidate approval, and publish.
+
+**Validation.** Content Integrity and Versioning Validation: Bounteous validates that content is properly stored, versioned, and recoverable within the platform by testing content creation, updates, and version history, and validating authoring and workflows. Publishing and Delivery Validation: Bounteous confirms that content can be successfully published and delivered through the defined channels (validating publishing workflows, confirming content availability in the publish environment, ensuring content delivery aligns with expected performance). User Acceptance Testing (UAT): stakeholders validate that content can be accessed, edited, and published as expected, workflows function correctly following configuration, and the system supports operational continuity for content teams. Documentation and Operational Readiness: Bounteous provides documentation of system configuration and workflows, roles and responsibilities, and authoring and publishing processes. While infrastructure-level recovery is managed by Adobe, Bounteous confirms that application configuration, content integrity, and user workflows are fully validated to support continuity of operations.
+
+### Describe your company's comprehensive post-implementation support model (customer support operations, remote and onsite support, ticket triage between break/fix and enhancement requests, self-service resources).
+- category: Post-implementation support operations (Adobe)
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+**1. Customer Support Operations.** Adobe's Customer Support organization is a global, in-house team of highly trained professionals who provide 24x7 support to enterprise customers. Our support engineers are certified in Adobe Experience Manager (AEM) and undergo continuous training to stay current with product updates, security protocols, and best practices. Support is delivered from strategically located centers across North America, Europe, and Asia-Pacific, ensuring global coverage with regional expertise. During the client's business hours, Adobe provides full support coverage. After-hours support is available 24x7 for Priority 1 (P1) and Priority 2 (P2) incidents. Customers can access support through multiple channels: Adobe Admin Console (web-based support portal); email-based case submission; telephone support for urgent issues; Adobe Experience League for documentation, community forums, and self-service resources.
+
+**2. Remote and Onsite Support Coordination.** Adobe's standard support model is remote-first, leveraging secure tools for diagnostics, troubleshooting, and collaboration. When required, Adobe can coordinate with local partners or Adobe Professional Services to provide onsite support. Adobe also works closely with third-party system integrators or managed service providers to ensure seamless coordination and accountability across all support touchpoints.
+
+**3. Ticket Triage and Issue Classification.** All incoming support requests are triaged based on severity and nature. Adobe uses a structured classification model to distinguish between break/fix incidents (e.g., service disruption, performance degradation, security issues) and enhancement or improvement requests (e.g., feature suggestions, configuration changes). Each ticket is assigned a priority level (P1-P4) based on business impact, and routed to the appropriate support tier for resolution. Adobe's support engineers work closely with the client to validate the issue, provide workarounds where applicable, and escalate to product engineering teams when necessary.
+
+**4. Self-Service and Knowledge Resources.** Adobe Experience League (centralized hub for product documentation, tutorials, and best practices); knowledge base articles and troubleshooting guides; release notes and product roadmaps; Experience Audit tools for proactive monitoring and diagnostics; Cloud Manager dashboards for pipeline health, performance, and deployment visibility.
+
+### Service Levels and Escalation: detail the service levels you will commit to (response and resolution times for Critical and Non-Critical issues, during and outside business hours), how SLAs are measured and reported, fee reductions for failure to meet service levels, and your escalation policy.
+- category: Service levels and escalation (Adobe cloud service)
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+Adobe aligns to enterprise, severity-based SLAs for AEM as a Cloud Service (covering AEM Assets and AEM Guides), with 24x7 coverage for critical issues and business hours coverage for non-critical issues.
+- Critical (Priority 1): Production business functions are down, or have significant data loss or severe degradation of services, and immediate attention is required. Response time during and outside business hours: within 1 hour of ticket creation. Resolution target: restore service or an acceptable workaround within 4 hours where feasible; if full resolution requires a longer change window, Adobe provides a documented action plan and ETA and continues working 24x7 until resolved.
+- Critical (Priority 2): Business functions have major service degradation or a major feature is impacted, but there is no complete outage. Response time during business hours: within 2 hours of ticket creation; outside business hours: next support shift with 24x7 monitoring for incident escalation if the situation worsens. Resolution target: restore service or an acceptable workaround within 1 business day where feasible; if not, Adobe provides a clear action plan, ownership, and ETA and actively works the issue until closure.
+- Non-Critical (Priority 3/4): Business functions have minor or no degradation, and a workaround allows business to continue (e.g., "how to" questions, minor defects, enhancements). Response time during business hours: within 4 business hours of ticket creation. Resolution target: resolution or planned fix in an upcoming maintenance release, typically within 5-10 business days depending on complexity and release schedule, with status communicated through the ticket.
+
+SLA measurement and reporting: Response and resolution times are measured from ticket creation in Adobe's support system to first qualified response and to closure or workaround, respectively. SLA performance is tracked automatically in the ticketing system for response/resolution compliance, root causes, and trend analysis.
+
+Fee reductions for SLA noncompliance: Adobe's standard cloud service terms provide service credits when committed service levels (e.g., availability and critical incident handling) are not met. These credits are applied as reductions against future invoices. The exact schedule (thresholds and credit percentages) is finalized in the contract so that it aligns with the client's standard fee reduction framework.
+
+Escalation policy and process: Unresolved or high priority issues follow a defined escalation path. Priority 1 and high impact Priority 2 issues are immediately escalated to a duty manager and on call engineering resources, with an incident lead assigned and regular status updates until resolution. If an issue is not progressing as expected or crosses agreed time thresholds, it is further escalated to senior support management and product engineering leadership. The client will have clear escalation contacts, and can request management escalation at any time for issues of particular clinical, safety, or reputational impact.
+
+### System Maintenance and Upgrades: Describe your capabilities for system maintenance, patches, and version upgrades (policy, frequency, customer impact, communication and notice, version upgrade process and responsibilities).
+- category: System maintenance and upgrades (SaaS)
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+Adobe Experience Manager (AEM) Assets and AEM Guides are delivered as AEM as a Cloud Service, a fully managed SaaS platform. Adobe is responsible for all platform maintenance, security patching, and version upgrades; the client does not need to run OS, database, or AEM application upgrades itself. Maintenance activities include security and platform patches (OS, JVM, AEM runtime, third-party components), feature releases and microservice improvements, and performance/capacity optimizations. These are delivered via continuous delivery as frequent, incremental updates (typically several per month) using blue-green/rolling deployments, so changes are applied with minimal or no downtime and most updates are transparent.
+
+Because AEM is architected for always-on service, most maintenance has negligible impact on availability. When work may have any customer impact (for example, a short maintenance window or a behavioral change in APIs or UI), Adobe schedules it outside local business hours where feasible and provides advance notice through the Adobe Experience Cloud status/notification channels and, where applicable, direct email or portal messages. The client can coordinate with Adobe to align environment-specific activities (such as Cloud Manager deployments of custom code) to internal change windows and to identify blackout periods for critical business events, during which non-essential changes are avoided as far as possible.
+
+Planned maintenance with expected impact is published on the Adobe status page/notification center with the date, time, scope, and expected impact, with lead time that reflects the nature of the change (urgent security patches may require shorter notice to reduce risk). Unplanned service incidents are handled under Adobe's incident management process, with real-time status updates and post-incident summaries. Adobe owns the full upgrade lifecycle for AEM as a Cloud Service tracking vulnerabilities and vendor updates, developing, testing, and certifying fixes and new versions, and rolling them out through hardened CI/CD pipelines. Each release is built and tested with automated unit, integration, regression, and non-functional tests, validated in pre-production before broad rollout, and documented in Experience League release notes.
+
+### Describe all artificial intelligence and machine learning capabilities that are part of your proposed solution, including data flow, methods, and technologies.
+- category: AI and machine learning capabilities (AEM Guides)
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+AEM Assets and Guides Cloud Service AI features include an in-product help assistant to provide conversational search and contextual assistance for Guides users. There is also an authoring assistant with prompts for specific functions.
+- Suggest Reusable Content (Smart content reuse) - AI-driven suggestions based on selected content (example: paragraph, note or list item) to find if a similar reusable component is already available for use. Searches an index of preconfigured folders for semantically similar chunks of content and returns a ranked list of suggestions. The administrator defines the files or folders to index for smart suggestions, the minimum number of characters you need to enter to view the suggestions, and the maximum number of suggestions you can view in the list.
+- Text prompt - Users can type an instruction, question, or statement that guides the AI Assistant in generating a specific response. You can use a text prompt to change the content. For example, you can select the content of your current topic and use the prompt "Make the text more concise." Similarly, you can use a text prompt to add an attribute to the tag used in the selected content.
+- Improve content - Use the Improve content feature to improve the quality of the selected content of the current topic. You can select the content to check spelling, language, and grammatical structure, and suggest a better version of the content. It also enhances the quality of sentences.
+- Create shortdesc - Create a short description for the topic based on the selected content in around 30-50 words. The short description helps users search for and find relevant content.
+- Itemize content - This feature intelligently converts a selected paragraph into a list. It analyzes the content and creates a logical list of items.
+- Translate content - Use this intelligent feature to translate the selected content to the target language, making it highly useful when adding notes in different languages.
+
+### List and describe the processes and technologies for all options for data loads and integration between the Solution and client data sources. Describe how all confidential data is transported via secure protocols and kept cryptographically sound at rest.
+- category: Data loads, integration and encryption
+- source: Alberta Health Services RFP AHS-2025-3044
+- last_updated: 2026-03-01
+- links: —
+
+The solution supports both bulk data loads and ongoing integrations with client systems. For AEM Assets, large document and media collections are typically loaded via bulk import from secure cloud storage (such as S3 or Azure Blob), including associated metadata. Ongoing integrations use secure REST/OpenAPI-based APIs to create, update, and read assets and metadata from client middleware or integration platforms. For AEM Guides, structured content (for example, DITA topics, maps, and related assets) is imported and synchronized using configurable connectors to REST, SQL, and similar systems, so the client remains the system of record while AEM holds the managed content used for authoring and publishing.
+
+All data transfers to and from AEM Assets and AEM Guides are protected with HTTPS using modern TLS (1.2 or higher), so confidential data is always encrypted in transit. Within the Canadian AEM as a Cloud Service environment, all customer content and metadata are encrypted at rest using strong industry-standard encryption (for example, AES-256) managed by the cloud platform. Adobe also uses dedicated cryptographic services and key management to protect internal secrets and configuration, and customer-managed keys are available for more regulated use cases, ensuring the data remains cryptographically protected throughout its lifecycle.
+
+### Corrective and emergency maintenance operating model (intake, useful response and triage, mitigation and permanent correction, closure).
+- category: Product maintenance - corrective and emergency model
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+Maintenance at Bounteous is AI-assisted and human-governed. Nexus, our AI incident resolution assistant (12 agents with deterministic controls and MCP connectors), learns from each product's own ticket history from JIRA, groups tickets into recurring patterns, drafts one playbook per pattern with its evidence and confidence, and serves only SME-approved playbooks and knowledge-base articles into the incident the moment an escalation lands. Engineers decide while Nexus prepares, recalls, and learns.
+
+**Intake.** Level 2 escalates into the agreed engineering queue (Jira or Azure DevOps per product) or pages for Severity 1 and 2. Every case is linked to its engineering work item with severity, owner, status, next action and next-update time. The engineering clock starts at escalation or page, whichever is earlier, and never pauses. As the item lands, Nexus classifies it against the learned patterns and writes the matched pattern, its confidence, similar resolved tickets and suggested knowledge-base articles into the item.
+
+**Useful response and triage.** A qualified engineer, never an automated acknowledgement, responds within 15 minutes for S1 and 30 minutes for S2, confirming impact and severity, immediate action and the next update time. Nexus has the triage pack ready before the engineer joins: probable causes ranked from logs and stack traces against the Engineering Record, and the approved playbook steps. The engineer reproduces the issue in a test environment with masked or synthetic data, then confirms or rejects the match with one click; the feedback sharpens the pattern.
+
+**Mitigation and permanent correction.** A verified workaround goes to Level 2 within 4 hours (S1) or one day (S2); S3 within five business days. Permanent corrections are developed on a hotfix or maintenance branch, peer reviewed, regression tested, security scanned and packaged with release notes, test evidence, SBOM and rollback procedure. Hotfixes are delivered for S1/S2; other corrections ride the product's maintenance-release timetable. Updates follow the cadence in the Severity Definitions.
+
+**Closure.** Bounteous delivers preliminary technical findings within two Business Days and final findings within five Business Days after mitigation, with Provider-owned corrective actions, owners and dates. Agents draft the RCA from the timeline and a person owns it. The client's incident owner closes the incident and RCA. Recurrence of the same root cause within 90 days is tracked against the <=5% Code Defect Recurrence KPI, triggers enhanced RCA and is written back to the pattern's evidence.
+
+Proof Points: At Quest, One Identity and OneLogin, Bounteous provided 24x5 L3/Production support across 10+ products and meeting client SLA expectations of Sev 1/Priority 1 incidents with first response within 30 min and resolution within 4 hrs for priority customers. At WhereScape, Bounteous provides 24x7x365 production support for a multi-cloud analytics product, managing the production issue queue in sprints with the client's product manager and architect and folding fixes into later releases. Outages are reported down 80% and outage turnaround improved 80%, tracked from Azure Monitor. In a Fortune 500 SQL engagement (L1/L2), incidents were tracked from workaround to permanent fix across 9,500 tickets a month.
+
+### Level 3 Support model (coverage, on-call and escalation, code defect ownership and RCA, end customer interaction, handoffs with Level 1 and Level 2, coordination with DevOps).
+- category: Level 3 support model
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+**Coverage.** 24x7 engineering response for Severity 1 and 2 escalations, SaaS products and the highest-priority security events designated by the client; Severity 3 and 4 during agreed business hours with at least four hours of overlap with 9-5 US Central.
+
+**On-call and escalation.** Each product has named primary and backup responders on a follow-the-sun rota, a duty manager, and tested primary and backup paging routes with manual fallback, tested monthly and in the Gate 3 scenario tests (P1 out of hours, missing logs, two concurrent P1s, provider outage). The path is responder → Product Engineering Lead → Service Delivery Manager → Executive Sponsor, and the client can reach a qualified engineer at any time without relying on one person. Nexus serves the same approved playbook to every site, so a shift change hands over the case with its context.
+
+**Code Defect ownership and RCA.** Bounteous owns every Code Defect in what it delivers, including inherited defects in supported versions, deployment models and integrations. Unknown-cause events are worked jointly under client incident command with attribution settled after restoration.
+
+**End Customer interaction.** Bounteous does not contact End Customers; the client retains incident command and all End Customer communications. End Customer data appears only in escalation artifacts, accessed from approved locations through client-approved secure access. Nexus works only inside client-approved environments under the same restrictions.
+
+**Handoffs with Level 1 and Level 2.** A Level 2 handoff needs a qualified case (reproduction steps or logs, environment, severity rationale). Nexus gives Level 2 the matched pattern, suggested solutions and knowledge-base articles at the moment of escalation, so known issues can be resolved before they reach Level 3 and unknown ones arrive better qualified. Bounteous returns workarounds and fix availability through the linked case and Level 2 accepts closure; Bounteous cannot close the support case or stop the customer resolution clock.
+
+**Coordination with DevOps.** For SaaS products, Bounteous joins client incident bridges, provides diagnostic guidance and read-only telemetry analysis, prepares hotfix artifacts and rollback procedures, and supports the client's DevOps through deployment; production changes are executed by the client.
+
+Proof Points: At Quest, Bounteous provides explicit L3 coverage across Information Systems Management, Platform Management, One Identity and OneLogin products, with escalation to product stakeholders; satisfaction (OSAT) average reached 93% in Q4. Discount Tire's L3 scope for SAP Commerce and point of sale covers defect resolution, integration support, and release and deployment support.
+
+### Maintenance automation and AI approach.
+- category: AI-assisted maintenance (Nexus)
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+Nexus is the spine of the AI approach. It learns from the client's own history, and a person approves everything it serves.
+- Learn: Ingest tickets from Jira (and Azure DevOps through MCP connectors) and cluster them into patterns. The clustering threshold is set at the best F1 on a labelled corpus, and accuracy is measured against it, not estimated. Human gate: the client approves the AI tool and model inventory and the data scope before first use.
+- Draft: One playbook per pattern, with its evidence and a confidence that reflects the resolution evidence behind it. Patterns with too few tickets stay emerging; one-off tickets get no playbook. Every playbook starts as a draft; none is served.
+- Approve: A subject-matter expert edits or flags steps, then approves; only approved playbooks are served at intake. Named SME per product; approvals and edits logged.
+- Serve and assist: At intake, Nexus suggests the pattern, resolution steps, knowledge-base articles and similar tickets. Agents draft triage packs, reproduction scripts, fixes with unit and regression tests, RCA and release notes. Engineers confirm or reject every match; each AI-assisted change that affects production is human-validated before deployment.
+- Learn back: Feedback and resolved cases update patterns, known-error records and the Engineering Record. Defects are classified human-originated, AI-assisted or hybrid. Quarterly AI defect trend report.
+- Govern: Each AI-assisted change carries a traceability record (model and version, date, reviewer, input categories, validation performed) and a provenance and license scan before merge. Client source and End Customer data are processed only in approved environments, with zero retention and no training.
+
+Approved tools: Claude Code and Claude PR review, plus Nexus and Bounteous Arc agents, subject to client approval. Playbooks and known-error records live in the client knowledge base in open, human-readable formats and are client property, so no product depends on Bounteous software. Benefit reporting includes mean time to useful response and mitigation, Level 3 cases resolved per engineer, share of escalations matched to an approved playbook, playbook coverage of recurring patterns, and defect rate of AI-assisted versus other changes.
+
+Proof Points: At Discount Tire, Bounteous built Nexus, an AI assistant on the existing ServiceNow instance that reads each new incident, recommends the fix that resolved the nearest past matches, and writes the solution and a knowledge article back to the ticket. In its first month it saved 10 minutes per ticket, halved triage time, cut ageing incidents by 60% and cleared 30% of the backlog.
+
+### Product Development Services: describe your end-to-end delivery model.
+- category: Agentic Delivery Lifecycle (Arc) end-to-end delivery model
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+Product Development at Bounteous runs on the Agentic Delivery Lifecycle (ADLC), powered by Bounteous Arc. Arc moves a team from the SDLC to the ADLC in four steps: each person gets faster, each role gets faster, agents run whole processes end to end, and new orchestration patterns replace the old process shape, each proven against the old flow before it scales. Forward-deployed engineers lead, Arc skills, commands and agents accelerate, and the client keeps every approval point. Arc runs delivery as governed workflows: AI agents do bounded tasks in isolated sandboxes with no standing credentials, and people approve every production-bound change. Arc is a Provider Operating Change. No client product depends on it, and its harnesses, agent configurations, prompt libraries and repository context are client property in client repositories. Arc runs in the client's own cloud or as a Bounteous-hosted service.
+
+Client Product Owners prioritize the Product Backlog and issue PRDs with acceptance criteria.
+- Define: The pod's Product Engineering Lead and engineers hold refinement sessions. Arc's understand-input, create-spec and create-jira-stories skills turn the PRD into a clarification log, a human spec, an AI spec with test definitions, validation criteria, an architecture design and a development plan, and decompose epics into user stories and technical tasks that meet the Definition of Ready. Stories are sized by team consensus against the product's three to five reference stories on the Fibonacci scale and the seven scoring dimensions of the Story Point Framework. The Product Owner may challenge estimates before commitment, and unresolved differences go to the Governance Forum. The Product Owner allocates stories to committed releases, locked at sprint planning.
+- Build: Two-week sprints with continuous integration: AI generates the volume of code, tests and pipelines while engineers judge architecture and intent, and a person reviews every change.
+- Accept and release: The Product Owner accepts against PRD criteria and the Definition of Done (code, reviews, tests, documentation, security checks, release evidence). Release-ready artifacts go to the client for promotion and deployment.
+- Evolve: Agents compare live behavior and escalation patterns with the success criteria set in Shape and feed findings back to the backlog for the Product Owner to prioritize.
+
+Arc brings three actors to every stage: people set direction and decide at the gates, Arc orchestrates and records, and agents do the bounded work. Delivery capacity is set by compute and by how quickly people decide, not by how many engineers write code. Independent items run in parallel waves, each in its own sandbox, branch and quality gates, and every change reaches a reviewer already tested and AI-reviewed, with high-risk changes flagged for four-eyes review. Nothing moves past a gate without a named person's decision, and the client keeps acceptance and release approval.
+
+### Requirements-definition practices, design and architecture practices, and programming, development and configuration practices.
+- category: Engineering practices (requirements, design, development)
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+**Requirements-definition practices.** PRDs go through a structured review that produces a requirements clarification log, functional and non-functional requirements (performance, security, supportability, supported platforms, data residency, accessibility), explicit, testable acceptance criteria, and a traceability matrix from PRD requirement to story, test case and release. In Arc the human spec is the source of truth, and the AI spec, test definitions and validation criteria are derived from it, so a change of intent regenerates the downstream artifacts instead of drifting from them. Agents draft the gap list and candidate acceptance criteria, engineers and the Product Owner review them. The client approves the clarified requirements set, the acceptance criteria and any non-functional thresholds before sprint commitment.
+
+**Design and architecture practices.** Bounteous owns solution-level design within the client's architecture standards. Significant changes produce a design record covering logical and physical design, data-model changes and migrations, API contracts, integrations, supported-platform impact and operability. Arc's data-model-design and implementation-plan skills draft the record. A threat-model skill drafts a STRIDE model for every significant design, which the Architecture Lead and DevSecOps engineer review with client architecture. Architecture Decision Records and approved exceptions are stored in the Engineering Record. Prototypes and spikes are time-boxed and sized separately; Arc's prototype-first Shape step puts running software in front of stakeholders before a build is committed.
+
+Proof Point: For A-EYE, Bounteous designed a hierarchical rules engine that cascades validation from global to client, document and slide level, combined with anomaly detection, computer vision and contextual market research. It was deployed as an embedded, headless application inside the client's hosted environment, with single sign-on and analyst overrides.
+
+**Programming, development and configuration practices.** Two-week sprints run to the client's Definition of Done. Product-specific coding standards (C/C++ static analysis, .NET analyzers, ESLint, Pylint, Apex PMD, SuiteScript lint) are enforced in CI; every change gets peer review plus AI pull-request review, by an engineer who did not prompt it; branches are protected, commits signed and no clones kept outside approved environments. Unit tests carry coverage gates. Arc's /unit-test skill reads the product's testing standards first and writes tests to them, and /e2e-test grows the existing Playwright suite into a tagged regression pack. Database changes are versioned, reversible migrations tested against supported database versions and per-tenant models. Integration work uses contract tests and mocks; technical documentation is generated with each change and kept in the Engineering Record; secure development controls include OWASP ASVS checklists, secret scanning, dependency policies and security unit tests.
+
+Proof Points: Progress Residential's resident app was built with Claude Code across five integrations, shipping 73 features in five months. For Integrate, a Claude skill connected to Salesforce through MCP replaced four manual reporting steps and went from design to production release in one week; the 45 to 60 minutes saved weekly is an estimate, not time-tracked.
+
+### Release-management and pipeline services, and implementation, deployment and migration support.
+- category: Release management, CI/CD and deployment support
+- source: Netwrix Project SourceX RFP
+- last_updated: 2026-10-01
+- links: —
+
+**Release-management and pipeline services.** Bounteous operates the engineering pipelines within client-owned GitHub Actions and Azure Pipelines templated per technology stack. CI on every repository is delivered with Arc's /ci-onboard skill. It pins the toolchain, restores from lockfiles, reads current action versions from GitHub and runs the pipeline locally first; in the demonstration it took active repositories from 0 of 3 to 3 of 3 on CI and caught a build error and a dependency drift before the first push. Gates cover automated unit, integration and regression testing; code quality (coverage, duplication, complexity, enhanced thresholds for AI-generated code) and security (SAST, SCA, secrets and DAST where applicable, with warnings as errors and a dependency audit on every build, which stopped a high-severity advisory in the demonstration). Artifacts are immutable and versioned in client artifact stores with SBOM and provenance attestation; tested rollback ships with every release. Separation of duties: a developer cannot approve their own change, release approval sits with the Product Engineering Lead and Product Owner, and production promotion is by client DevOps only.
+
+**Implementation, deployment and migration support.** For each release Bounteous prepares the implementation plan, configuration specification and tuning guidance, runs an operational-readiness review with client DevOps (monitoring, runbooks, rollback, capacity), provides go/no-go inputs (test and security evidence, known defects, risk assessment), supports the deployment window and the first days of hypercare, and maintains upgrade paths from all supported versions with migration tooling and documentation for End Customers. Arc's upgrade skills de-risk platform moves: a .NET-upgrade skill reads every solution, project and package and checks NuGet live before it changes anything, and /upgrade-readiness produces hop-by-hop plans for Angular and Python.
+
+Proof Point: For a leading Indian telecom operator, Bounteous took over nationwide BSS operations within six weeks of signing, then supported consolidation and migration of the legacy platform to a new stack, including database migration, in gradual stages with no impact on subscribers. The client's system and business KPIs were met or exceeded.
+
+### Describe your experience implementing digital platforms that support multiple brands on a shared technology foundation while maintaining centralized governance and brand-specific experiences.
+- category: Multi-brand platforms
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous has delivered multi-brand platforms for many clients on Adobe Experience Manager, Shopify, Drupal, Sitecore, Optimizely, headless CMS solutions, and custom builds. On every one we centralize what should be common (architecture, components, workflows, standards) and isolate what should differ (brand identity, content, and selected functionality). Two examples: NomNom. Bounteous’s digital ordering and engagement platform is a multi-brand ecosystem by design, supporting [number] brands, including CKE’s Hardee’s and Carl’s Jr. All brands share one codebase, component library, and set of integrations. Brand differences are handled through theming and assets, with minimal custom development. A capability built once reaches every brand, and new brands launch quickly on the existing foundation. Knitwell Group. We built the digital experiences for Chico’s, White House Black Market, Soma, Ann Taylor, LOFT, Talbots, and Lane Bryant on a single codebase. The architecture is composable. E…
+
+### Are any components of the proposed solution subject to vendor lock-in, proprietary restrictions, licensing limitations, or technical dependencies that could materially impact Fortidia's ability to transition to another platform or service provider?
+- category: Vendor lock-in
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+The proposed architecture is deliberately built to keep Fortidia free to transition to another platform or service provider. We propose a headless architecture, a headless CMS such as Storyblok with a React front end, integrating PostNet’s core systems of record (HUB, Sales Speak, SOCi, OneTrust, and GA4/GTM), hosted on AWS as the proposed cloud provider. The defining property of a headless, decoupled design is that the content layer, the presentation layer, and the integration layer are independent. Each can be replaced without rebuilding the others, so Fortidia is never forced into an all-or-nothing migration where changing one component means discarding the whole platform. Several specifics protect Fortidia’s transition rights directly: The systems of record stay Fortidia’s. HUB, Sales Speak, SOCi, OneTrust, and GA4/GTM are your platforms under your accounts, integrated through documented, standards-based connections rather than proprietary middleware. If Fortidia changes CMS, front…
+
+### What AI tools, platforms, and models are you using (proprietary, third-party, open-source)? Please list by function.
+- category: AI tooling
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Bounteous runs AI under an enterprise Approved Tools List that our AI Security Council owns and reviews quarterly. Every tool passes a Security Architecture Review before use. - General productivity: Claude Enterprise (our preferred platform), Microsoft 365 Copilot, ChatGPT Enterprise, Gemini on Google Cloud Enterprise. - Software engineering: Claude Code and GitHub Copilot Enterprise for code, tests, documentation and review support. - Design and content: Figma, FigmaMake, FigmaAgents, Claude Design and Adobe Firefly Enterprise for design ideation, prototyping, draft imagery and draft assets. - Sales and communication: Gong and Grammarly. - Legal support: GC AI. - Proprietary: Bounteous Arc, our agent platform for designing, orchestrating, measuring and governing agent workflows. Arc is model-flexible: Claude powers it today, and the architecture is built for portability across providers and clouds. For the PostNet site itself, model and vendor choices (on-site search, conversational …
+
+### What percentage of your total workforce actively uses AI tools in delivering client work? Please quantify by role/function.
+- category: AI adoption
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Every Bounteous engineer on client delivery uses approved AI tools, so 100% of the engineering team on the PostNet engagement works AI-enabled from day one. Our model is AI-enabled engineering. Engineers use AI to accelerate design, code, tests and documentation, and they still do the creative and technical work themselves: they shape the solution, write and refine the code, review every AI output and own its correctness before anything reaches PostNet.
+
+### Which third-party AI providers do you rely on (OpenAI, Anthropic, Google, Microsoft, etc.), and what is your contingency if those providers change pricing or terms?
+- category: AI providers
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+For the Discovery and Delivery Phase of the PostNet engagement, Bounteous plans to leverage our AI delivery tooling built on Anthropic's Claude, including Claude Code. Due to our status as a launch Preferred Services Partner in Anthropic's Claude Partner Network Bounteous benefits from exclusive line of site into Anthropic's roadmap and favorable pricing and terms.                                                                                                                                                                 Should a client require Bounteous to work inside the client's own AI licensing and tool suite, under the client's agreements, we are happy to accommodate that, our teams will use the AI tools PostNet licenses, so PostNet's terms, data protections and spend controls govern our use. While our preferred platform is Anthropic's Claude, we are provider-agnostic, and hold enterprise agreements with Microsoft (Microsoft 365 Copilot, GitHub Copilot), OpenAI (ChatGPT Enterpris…
+
+### What AI capabilities do you expect to deliver for PostNet within the first 12 months of the engagement?
+- category: AI capabilities roadmap
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Our goal matches yours: when a prospect asks an AI assistant about print, shipping or signs nearby, PostNet is named and cited. AI search visibility is live at launch, and the later items are priced options with a plan. Discovery and Design (Q4 2026 to Q1 2027) - AI visibility baseline by center and service across Google AI Overviews, ChatGPT, Gemini and Perplexity, building on PostNet's current AEO tracking. - A center record fed by SOCi (listings, services, reviews, service area) that drives each center page. - An AI guardrail and consent policy covering brand voice, accuracy, human review and the HQ approval workflow. Launch (early Q3 2027) - Answer-first service and center content, with FAQ depth and entity consistency with SOCi. - Full JSON-LD structured data (LocalBusiness, Service, FAQ, Review) on national and center pages. - Unique localized content for every center page, generated and kept current from the center record with no effort from the owner. Owners can still edit with…
+
+### Does your system provide the ability to view and download client user access reports or logs?
+- category: Access control and monitoring
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes
+
+### If Yes, please give a detailed explanation.
+- category: Access control and monitoring
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+The platform provides administrators with clear visibility into user access, roles, permissions, and activity, along with the ability to export or retrieve this information for reporting and compliance purposes. From an operational standpoint, administrators can view who has access to the system, how that access is granted (roles, groups, inherited permissions), and when users authenticate or make changes. Audit trails capture key administrative and content-related actions such as user creation or deactivation, role or permission changes, content edits, workflow actions, and publishing activity. These logs are accessible through the platform’s administrative interfaces and are configurable based on governance and security needs. For reporting and downstream use, this information can be exported directly from the admin UI in standard formats (such as CSV or JSON) or retrieved programmatically via APIs. In enterprise environments, we commonly integrate these logs with centralized logging…
+
+### Can user access be restricted based on roles (e.g., Super User, Administrator, General User)?
+- category: Access control and monitoring
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+The platforms we would propose are capable of providing comprehensive role-based access control, allowing user access to be restricted based on defined roles (Super User, Administrator, author, reviewer, editor, asset view, or any custom defined roles). Roles can be tailored to grant or limit access to specific features, content types, workflows, environments, and administrative functions, ensuring alignment with the principle of least privilege. Access can typically be managed natively within the platform or federated through enterprise identity providers using SSO.
+
+### Will BECU have Super Admin privileges?
+- category: Access control and monitoring
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes. BECU will have designated users with Super Administrator privileges, ensuring full administrative ownership and control of the platform. Super Admin access allows BECU to manage users, roles, permissions, configurations, environments, and governance settings, while still supporting appropriate separation of duties with implementation and support partners. In practice, this means BECU retains ultimate authority over access and configuration decisions, even when day-to-day execution is shared. Super Admin roles are assigned deliberately and in coordination with BECU’s program and security leads. We align on the specific responsibilities associated with the role, confirm how users will be provisioned (manual or via SSO/SCIM), and enforce standard security controls such as multi-factor authentication, audit logging of administrative actions, and periodic access reviews. This approach balances operational flexibility with strong governance and security oversight.
+
+### Will a representative from your company be the only user with the Super Admin role?
+- category: Access control and monitoring
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+No. It is neither required nor recommended that Super Admin access be limited to the implementation partner. BECU can and should designate authorized internal users to hold Super Admin privileges to ensure ownership, continuity, and governance. In practice, we recommend that at least two BECU users be assigned Super Admin access to avoid single-point-of-failure risk and to maintain operational continuity. If implementation partner access is needed, it can be granted in a controlled and time-bound manner, scoped to specific responsibilities, and governed under BECU’s security policies.
+
+### Does your company allow BECU to ingest data from your system?
+- category: Fraud management
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+This question seems specific to the DXP provider. That said, across all the enterprise DXPs under your consideration, BECU can securely ingest data from the platform for use in downstream systems, analytics, reporting, and archival. In practice, BECU has access to content, structured data, metadata, digital assets and asset metadata, as well as publishing and workflow history. Data can be retrieved through secure APIs, scheduled or bulk exports (for example, JSON or CSV), or event-driven integrations, depending on the consuming system and latency requirements.
+
+### If Yes, please specify the ingestion methods available (e.g., API, reports, file exports).
+- category: Fraud management
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+BECU can ingest data from the platform using several standard and secure methods, depending on the use case. In most implementations, data is retrieved through REST APIs (typically JSON or CSV) for on-demand or scheduled ingestion, with support for filtering, pagination, and incremental synchronization. For near–real-time scenarios, event-driven mechanisms such as webhooks can be used to notify downstream systems of content, asset, or publishing changes. Batch-oriented needs are commonly handled through scheduled report exports or file-based deliveries in standard formats (e.g., CSV or JSON), made available via secure transfer or delivery to enterprise cloud storage. Audit and operational events can also be forwarded to centralized logging or SIEM tools where required. All ingestion methods are secured using role-based access controls, encryption in transit, and standard monitoring and error-handling mechanisms.
+
+### Is there sufficient redundancy capacity to ensure services are not impacted in multi-tenant environments during peak usage or above?
+- category: Technology operations
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes. The services are built to run at scale in multi-tenant cloud environments and are designed to handle peak usage and unexpected traffic spikes without impacting availability or performance. These platforms are designed to support enterprise-scale workloads and are operated on modern cloud infrastructure that emphasizes resiliency, scalability, and fault tolerance. Redundancy is provided through deployment across multiple fault domains (such as availability zones), combined with load balancing and automated failover. Core services are horizontally scalable, allowing compute and supporting resources to expand as demand increases and contract when it normalizes. This enables the platform to absorb usage spikes without creating bottlenecks for individual tenants. Operationally, capacity and performance are continuously monitored, and safeguards such as tenant isolation, workload segmentation, and rate limiting are used to prevent “noisy neighbor” scenarios. These measures help ensure p…
+
+### Describe the integration capabilities of your tools. Specifically, indicate compatibility or integration support with the following BECU tools: • Microsoft SCOM • Splunk • AppDynamics • Keynote/Dynatrace • ServiceNow
+- category: Monitoring and integration
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+The platform in consideration support integration with enterprise monitoring, observability, and IT service management tools using standard, non-proprietary mechanisms such as APIs, log forwarding, metrics exposure, and event-based integrations. This allows BECU to integrate with its existing tooling while remaining flexible as monitoring and service management platforms evolve. • Splunk: Operational logs, audit logs, and security-related events can be forwarded to Splunk for centralized logging, alerting, correlation, and compliance reporting. • Microsoft SCOM / Azure Monitor: Metrics and logs can be exposed for consumption by SCOM where required, and the same data can be integrated with Azure-native monitoring services (such as Azure Monitor and Log Analytics) using standard log and API pipelines. This provides continuity today while supporting a transition to cloud-native monitoring approaches over time. • AppDynamics: Application and transaction level performance data can be correl…
+
+### Describe the level of monitoring BECU can perform on your systems and services. Include supported integration methods and visibility into system health, performance, and availability.
+- category: Monitoring and integration
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+BECU can monitor system health, performance, and availability at the service and application level, with visibility aligned to how cloud-hosted, multi-tenant platforms are typically operated. From a day-to-day operations perspective, this includes visibility into service availability and uptime, platform status indicators, and operational signals such as publishing activity, workflow execution, background jobs, API responsiveness, and error conditions. Administrative dashboards and service health pages provide insight into platform status and vendor-reported incidents, while audit logs capture user activity, administrative changes, and key content lifecycle events. As with most SaaS platforms, low-level infrastructure metrics (such as raw CPU or memory utilization) are managed by the platform provider and are not directly exposed to customers. Instead, availability, scaling, and resilience are handled by the provider through automated capacity management and tenant isolation. In practi…
+
+### Specify all support models through which monitoring data from your systems is accessible including: via API (preferred), data extract, and/or file transfer.
+- category: Monitoring and integration
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Monitoring data is accessible through multiple support models, with API-based access as the primary and preferred approach. • API-based access (preferred): Monitoring and operational data - including service health indicators, usage metrics, and audit events - can be accessed programmatically via secure APIs. APIs support authenticated, role-based access and are commonly used for near real-time or scheduled ingestion into enterprise monitoring and analytics platforms. • Data extracts: Monitoring and audit datasets can be generated as exports in standard formats (such as JSON or CSV) for reporting, analysis, or archival purposes. These extracts may be produced on demand or on a scheduled basis, depending on data type and governance requirements. • File-based transfer: For batch-oriented or compliance-driven use cases, monitoring or audit data can be delivered via secure file transfer mechanisms (such as SFTP/FTPS) or made available for automated pickup. This approach is typically used f…
+
+### Describe whether or not your alerting system is configurable to meet BECU’s needs. Include details on: • Threshold customization • Message formatting • Delivery windows and channels e.g., email, SMS, webhook
+- category: Monitoring and integration
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes. Alerting can be configured to meet BECU’s operational needs, either using native platform capabilities or through integration with BECU’s enterprise monitoring and alerting tools. • Threshold customization: Alerts can be configured for platform-exposed health and operational signals such as service availability, error conditions, publishing or workflow failures, API responsiveness, and other supported operational indicators. Thresholds can be tuned by environment, for example production versus non-production, and aligned to warning and critical severity levels. Where thresholds are not defined natively, they are commonly implemented in external monitoring tools using ingested logs, events, or metrics. • Message formatting: Alert messages can include relevant context such as environment, affected service or component, severity, timestamps, and error or event details. When alerts are routed through enterprise monitoring or ITSM platforms, message payloads can be formatted and enrich…
+
+### Does your company support end-to-end synthetic monitoring of your systems and services?
+- category: Monitoring and integration
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes. End-to-end synthetic monitoring is supported through integration with external synthetic monitoring tools. In practice, synthetic monitoring tools can execute scripted tests against publicly exposed services, APIs, and delivery endpoints to validate availability, performance, and user experience across the full request path. This allows BECU to monitor real-world behavior from the point of entry through response, including page loads, API calls, and critical user journeys. As is typical with cloud-hosted SaaS platforms, synthetic monitoring of internal, vendor-managed infrastructure is not directly exposed. However, all externally observable endpoints and end-to-end service paths can be monitored using industry-standard synthetic monitoring solutions, providing meaningful visibility into service health and customer-facing performance.
+
+### If Yes, provide a detailed description of the capabilities and technologies used.
+- category: Monitoring and integration
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+End-to-end synthetic monitoring is implemented using enterprise-grade third-party tools that interact with the platform through externally accessible interfaces such as public URLs, APIs, and delivery endpoints. Synthetic monitoring capabilities typically include scripted user journeys that simulate key interactions like page loads, content delivery, authentication flows, and form submissions. APIs can be monitored to validate availability, response times, status codes, and response integrity for both delivery and integration endpoints. Tests can be executed at defined intervals and from multiple geographic locations to assess availability and performance under different conditions. Synthetic monitoring results are commonly ingested into enterprise observability platforms, where they can be correlated with application performance data, operational logs, and audit events. This correlation helps teams distinguish between platform issues, integration problems, and downstream dependencies,…
+
+### If No, explain the limitations and any alternative monitoring options available.
+- category: Monitoring and integration
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Native synthetic monitoring of internal, vendor-managed infrastructure components is not provided, which is typical for cloud-hosted, multi-tenant SaaS platforms. Internal service health, capacity management, and failover are monitored by the platform provider and communicated through service status dashboards, SLA reporting, and incident notifications. To provide meaningful monitoring coverage despite this limitation, several alternative approaches are supported. External synthetic monitoring tools can be used to test publicly exposed services and APIs, enabling true end-to-end validation from the point of entry through response. Application performance monitoring can be applied at the consuming application and integration layers to track performance, latency, and errors. In addition, logs, events, and audit data can be integrated with centralized monitoring or SIEM platforms to support operational visibility and alerting. Together, these options allow BECU to achieve comprehensive, e…
+
+### Does your monitoring solution instrument every tier of the application stack to ensure performance, availability, and adherence to contractual SLAs?
+- category: Monitoring and integration
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes, within the boundaries of a cloud-managed, multi-tenant SaaS environment. Customer-facing tiers of the application stack are instrumented and monitored to ensure performance, availability, and adherence to contractual SLAs. This includes public delivery endpoints, APIs, and core application services that directly impact availability, latency, error rates, and user experience. These tiers are continuously monitored by the platform provider and form the basis for SLA measurement and reporting. Lower-level infrastructure components such as host compute, storage, and internal capacity management are also monitored by the provider as part of the managed service, but those raw metrics are not typically exposed directly to customers. Service health, SLA performance, and incidents are communicated through service status dashboards, SLA reports, and formal notifications. Where additional visibility is required, monitoring may be extended through integration with enterprise logging, observab…
+
+### Is alerting provided for service interruptions (planned or unplanned) and does it generate alerts to the appropriate BECU stakeholders?
+- category: Monitoring and integration
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes. Alerting and notifications are provided for both planned and unplanned service interruptions. Planned maintenance activities are communicated in advance through vendor service notifications and service status portals. Unplanned incidents trigger service alerts and ongoing updates as the situation is investigated and resolved. Notifications can be delivered through channels such as email and service status subscriptions, and can be integrated with BECU’s enterprise monitoring, alerting, or IT service management tools. This allows alerts to be routed to the appropriate stakeholders and aligned with BECU’s escalation policies, on-call rotations, and incident management processes, ensuring timely awareness and coordinated response.
+
+### Is there a self-service portal or API available that allows clients to place a "Legal Hold" on their data (e.g., for litigation or regulatory purposes), without impacting other clients’ data retention or destruction schedules?
+- category: Integration for web-based solutions
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+This seems to be a question specific to the DXP provider.
+
+### Does your company provide Mobile API?
+- category: Integration for web-based solutions
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+While this seems to be a DXP provider question, DXP platforms that are being considered provide APIs that can be securely consumed by mobile applications to support content delivery, data access, and integration use cases. While APIs are not typically designated as “mobile-only,” they are designed to be channel-agnostic and are commonly used to power native iOS and Android applications, as well as other digital touchpoints. Mobile applications can use these APIs to retrieve structured content, digital assets, metadata, and configuration or personalization data in standard formats such as JSON. The APIs support common mobile needs including pagination, filtering, localization, and caching to enable efficient data delivery and optimized mobile performance. Access is governed through standard security controls such as authentication, authorization, encryption in transit, and role-based access. APIs can also be integrated with mobile backends, middleware, or API gateways as part of BECU’s …
+
+### Does your solution provide the robust secure APIs to allow your client to call for extracting data from the system?
+- category: Integration for web-based solutions
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Yes. Secure APIs are provided to allow BECU to programmatically extract data from the system in a controlled and scalable way. The APIs are designed for enterprise integration use cases and support retrieval of content, structured data, metadata, digital assets, and selected operational or audit information, based on authorized access. APIs are typically REST-based and support standard capabilities such as authentication and authorization, encryption in transit, pagination, filtering, sorting, and incremental data access. Access is governed through role-based permissions and secure authentication mechanisms such as service accounts or OAuth, enabling least-privilege access and auditable data consumption. These APIs allow BECU to integrate with downstream systems, analytics platforms, data warehouses, and custom applications while maintaining security, compliance, and data governance standards.
+
+### If Yes, please describe: • API authentication and authorization methods • Available endpoints and data types, e.g., customer data, transaction logs, audit trails • Rate limits and throttling policies • API documentation availability
+- category: Integration for web-based solutions
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+API capabilities vary by platform and service tier, but the following patterns are commonly supported. • API authentication and authorization methods:   - APIs typically support modern authentication standards such as OAuth 2.0 and OpenID Connect, often integrated with enterprise SSO.   - For service-to-service integrations, client credentials or API keys may also be supported where appropriate.   - Authorization is enforced using role-based access control with scoped permissions, such as read-only or environment-specific access, and service accounts are commonly used to support least-privilege access.   - All API traffic is encrypted in transit, and additional controls such as IP allowlists, API gateways, or mutual TLS can be applied depending on the target architecture. • Available endpoints and data types:   - APIs commonly support extraction of content and structured data, including pages, components, content entries, metadata such as tags or taxonomy, localization attrib…
+
+### What test and development environments or licenses are proposed or provided?
+- category: Technology operations
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Multiple non-production environments are supported to enable development, testing, and validation across the delivery lifecycle, without impacting production services. In most implementations, this includes separate environments for development, testing or QA, and staging or pre-production. Development environments are used for active configuration, integration development, and experimentation. Test or QA environments support functional, integration, and regression testing. Staging or pre-production environments are typically aligned closely with production and are used for final validation, user acceptance testing, and release readiness. From a licensing perspective, development and test environments are commonly included as part of enterprise subscriptions or provisioned under non-production licensing models aligned to the selected platform and service tier. The number of environments, usage limits, and feature availability can vary by vendor and contract and are typically finalized …
+
+### If applicable, describe the proposed availability and use by BECU of non-production environments (Test, Stage, Pre-Prod, etc.).
+- category: Technology operations
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+BECU would have direct access to and operational use of non-production environments to support development, testing, and release activities, subject to role-based permissions and governance policies. These environments are isolated from production and support independent access controls, credentials, and deployment pipelines. This allows BECU teams to work in parallel, validate changes safely, and prepare releases without risk to live services. Non-production environments typically support controlled data usage, such as masked or synthetic data, scheduled environment refreshes where appropriate, and defined promotion paths for moving changes toward production. The specific number of environments, feature parity, and usage constraints depend on the selected platform and subscription model and are finalized during contract and implementation planning.
+
+### Please list all software components included in your proposed solution, along with their corresponding technical specifications.
+- category: Computing
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+None. We are bidding as the implementation partner and will implement the DXP solution/software selected by BECU.
+
+### How do you approach solution architecture for CMS implementations? Include integrations, APIs, hosting, and scalability.
+- category: Technical requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Our solution architecture approach for CMS implementations starts with clear alignment on business goals, user journeys, non-functional requirements, and operational constraints. From there, we design a reference architecture that is secure, scalable, and supportable, and then we validate it early through working prototypes and integration spikes before the build commences. Architecture and delivery approach • Discovery and requirements: We define content and experience needs, governance and workflows, security and compliance requirements, performance targets, and integration dependencies. • Composable and integration-first design: We treat the CMS as one part of the broader digital ecosystem. Integrations are designed using standard patterns such as API-driven services, event-based workflows, and middleware or iPaaS where it adds value. This keeps the CMS focused on content and experience while allowing systems of record to remain authoritative. • APIs and integration patterns: We des…
+
+### Describe your experience with migrating content from legacy systems. What tools and processes do you use?
+- category: Technical requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We have extensive experience migrating content from a wide range of legacy systems, including custom CMS platforms, commercial CMS products, document repositories, and static or file-based systems. Our approach is designed to reduce risk, preserve content integrity, and avoid unnecessary rework during and after migration. Migration approach and process: • Content assessment and planning: We begin with a content inventory and assessment to understand volume, structure, quality, ownership, and usage. This helps identify content that should be migrated, archived, remediated, or retired, and informs scope, sequencing, and effort estimates. • Content modeling and mapping: Legacy content structures are mapped to the target CMS content model, including fields, relationships, metadata, taxonomy, and localization. We validate mappings early to ensure the target model supports current and future content needs rather than forcing a one-to-one replication of legacy structures. • Tooling and automa…
+
+### Describe your approach to multi‑environment setups (dev/test/stage/prod), CI/CD, and infrastructure as code (if applicable).
+- category: Technical requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Our approach focuses on a standardized, environment-driven delivery model that emphasizes isolation, repeatability, and controlled promotion of changes. Multi-environment setup • Separate environments are used for development, test or QA, staging or pre-production, and production, based on what the selected SaaS platform supports. • Non-production environments are isolated from production with independent access controls, credentials, and configuration scopes. • Staging or pre-production is aligned as closely as possible with production and is used for final validation, user acceptance testing, and release readiness. • Environment-specific configuration is managed explicitly to support predictable promotion of changes across environments. CI/CD • CI/CD pipelines are used for application code, front-end assets, integration services, and configuration artifacts that are deployable via APIs or supported tooling. • Pipelines typically include validation steps, automated tests where applica…
+
+### How will you handle integration patterns (webhooks, queues, ETL) and error handling/retries?
+- category: Technical requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+For SaaS-based CMS implementations, we use a small number of integration patterns and apply consistent error-handling practices so failures are predictable and recoverable. We use webhooks for near real-time events such as content publish, updates, or workflow changes. Webhook events are typically routed through an integration or middleware layer rather than directly into downstream systems to avoid tight coupling and to centralize security, logging, and retries. We use queues and asynchronous processing when integrations need to handle spikes, protect downstream systems, or process higher volumes reliably. Events are queued and processed asynchronously so temporary outages or slow consumers do not impact the CMS or cause data loss. We use ETL or batch integrations for scheduled synchronization, analytics ingestion, archival, or large data transfers. These jobs usually run on a defined schedule and are designed to support incremental updates rather than full reloads. Error handling is …
+
+### How do you approach PaaS vs Saas implementations?
+- category: Technical requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Our approach to PaaS versus SaaS implementations is driven by ownership boundaries, operational responsibility, and the level of flexibility required, rather than treating them as interchangeable deployment models. For SaaS-based CMS implementations, we lean into the managed nature of the platform. The vendor owns the underlying infrastructure, runtime, scaling, patching, and availability. Our focus is on solution design, configuration, integrations, content models, security integration, and operational readiness. Customization is handled through supported extension points, APIs, and external services rather than modifying the core platform. This approach prioritizes faster time to value, reduced operational overhead, and predictable scalability. For PaaS-based implementations, there is more control and more responsibility. The platform provides managed runtime services, but the client typically owns application code, scaling configuration, and parts of the operational model. In these …
+
+### What is your experience with enterprise‑scale multibrand and multilingual implementations?
+- category: Technical requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We have delivered CMS implementations that support multiple brands and languages at enterprise scale, including global organizations with shared platforms and regionally distributed teams. In these programs, the first decision is always how much should be shared versus isolated. We typically establish a common foundation for content models, components, integrations, and governance, and then layer in brand- or region-specific configuration where needed. This allows teams to move quickly without each brand becoming its own custom build. For multilingual needs, we design content models so language support is built in from the start rather than added later. This includes clear handling of language variants, fallbacks, and region-specific differences. Where translation workflows are required, we integrate with translation services and support review and approval processes that match how content teams work in practice. From an operational standpoint, we pay close attention to scale. Access i…
+
+### How do you ensure your teams stay current with platform updates and releases?
+- category: Technical requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We stay current with platform updates by combining structured awareness with hands-on validation, rather than relying only on release notes. Our teams actively track platform release communications, roadmaps, and deprecation notices from vendors. This information is reviewed regularly so upcoming changes, new features, and breaking updates are understood early, not discovered during delivery or after release. When meaningful updates are introduced, we evaluate them in non-production environments to understand impact and applicability. This includes validating changes against existing integrations, customizations, and delivery patterns, and determining whether an update should be adopted immediately, deferred, or explicitly avoided based on risk and value. Knowledge is shared across teams through internal reviews, architecture discussions, and delivery retrospectives. Lessons learned from real implementations are captured and reused, which keeps guidance grounded in actual platform beha…
+
+### How do you approach solution architecture for CMS implementations? Include integrations, APIs, hosting, and scalability. (also technical)
+- category: Platform requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Our solution architecture approach for CMS implementations starts with clear alignment on business goals, user journeys, non-functional requirements, and operational constraints. From there, we design a reference architecture that is secure, scalable, and supportable, and then we validate it early through working prototypes and integration spikes before the build commences. Architecture and delivery approach • Discovery and requirements: We define content and experience needs, governance and workflows, security and compliance requirements, performance targets, and integration dependencies. • Composable and integration-first design: We treat the CMS as one part of the broader digital ecosystem. Integrations are designed using standard patterns such as API-driven services, event-based workflows, and middleware or iPaaS where it adds value. This keeps the CMS focused on content and experience while allowing systems of record to remain authoritative. • APIs and integration patterns: We des…
+
+### What accelerators, reusable components, or starter kits do you bring that reduce risk, cost, or timeline?
+- category: Platform requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We plan to apply AI selectively to streamline delivery, reduce manual efforts, and accelerate outcomes across development, product support, and content migration. Our approach is pragmatic and responsible, and once we know the selected DXP and better understand your specific AI regulations, we plan to align to your security, governance, and AI usage standards before the engagement begins. Some examples include: - AI in Development: We integrate AI responsibly into our software development lifecycle to accelerate delivery and improve quality. Our teams leverage leading AI development tools (including Cursor, Claude Code, and GitHub Copilot) to boost  velocity and shorten time‑to‑market, all while maintaining strict human‑in‑the‑loop oversight for every code review and critical decision. We are intentionally flexible: our approach adapts to each engagement, and we work within our clients’ approved AI and development toolsets to ensure compliance, transparency, and alignment with their s…
+
+### How do you approach version upgrades, patching, and roadmap alignment with the CMS vendor?
+- category: Platform requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+For SaaS-based CMS implementations, version upgrades and patching are largely managed by the platform vendor, but we treat them as an active part of delivery and operations rather than something to react to after the fact. We stay aligned with vendor release schedules, roadmaps, and deprecation notices so upcoming changes are understood early. This includes reviewing release notes regularly and flagging changes that may affect integrations, custom extensions, authoring behavior, or security posture. When updates are released, we validate their impact in non-production environments. This allows us to confirm that existing configurations, integrations, and front-end implementations continue to behave as expected. If changes introduce risk or breaking behavior, we identify mitigations early rather than discovering issues in production. For longer-running programs, we align platform updates with the client roadmap. New features are assessed based on value, risk, and timeline, and then adopte…
+
+### Enable the flow for van stores only for the initial phase of the project
+- category: Requirements
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Yes. The support for adding the van as stores already exists in DT, this implementation will be just using the existing support/infrastructure/implementation.
+
+### Ensure flow supports sending emailed link within a minute after submitting
+- category: Requirements
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Yes. This implementation is to prepare and initiate the email delivery within an acceptable timeframe. The delivery of the email depends on SFMC and underlying infrastructure/implementation.
+
+### As part of the initial planning phase, the team needs to build/update four views for the fleet. These four views include: a.  System interaction b.  Data flow c.  Deployment d.  NFR these must be reviewed and approved by Discount Tire Solution Architect and maintained by the Vendor.
+- category: Requirements
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Yes: a.System interaction: Subject to any updates to this document. Existing documents will be updated. If anything is to be created as new that will be limited to only this new implementation without elaborating on all existing sub systems/functionality. b.Data flow: Subject to any updates to this document. Existing documents will be updated. If anything is to be created as new that ll be limited to only this new implementation without elaborating on all existing sub systems/functionality. c.Deployment: Subject to any updates to this document. Existing documents will be updated. If anything is to be created as new that ll be limited to only this new implementation without elaborating on all existing sub systems/functionality. d.NFR: Subject to any updates to this document. Existing documents will be updated. If anything is to be created as new that ll be limited to only this new implementation without elaborating on all existing sub systems/functionality.
+
+### Describe the architecture of your product.  If the solution, requires both hosted and on-premises components, clearly identify those locations and components.
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Architectural Artifacts - High-level flow diagram → Shows how data moves between React (frontend), Hybris (commerce), Java/Spring (POS & APIs), Salesforce (CRM), and the ROME integration layer. - Sequence diagram → Captures the step-by-step interactions across systems (e.g., order placement, API orchestration, CRM sync). - These diagrams serve as the baseline discovery artifacts for stakeholders and developers. Deployment Approach - Cloud-based deployment → Leveraging existing infrastructure (likely the organization’s chosen cloud provider).
+
+### Please provide diagrams for the architecture of your product
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Architectural Artifacts - High-level flow diagram → Shows how data moves between React (frontend), Hybris (commerce), Java/Spring (POS & APIs), Salesforce (CRM), and the ROME integration layer. - Sequence diagram → Captures the step-by-step interactions across systems (e.g., order placement, API orchestration, CRM sync).
+
+### Describe the environments used to create development, test, and production environments
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Development Environment:  Azure VDI is used to provide developers with a secure, cloud-hosted workspace for building and configuring applications. Testing Environments:  Existing DT QA2 and STG environments are leveraged for quality assurance, integration testing, and user acceptance testing. Production Environment:  The existing DT Production environment is used for live deployment, ensuring stability, scalability, and high availability.
+
+### What is the process for creating environments---focusing on the time to spin up an environment and the automation to ensure level configuration across the entire landscape?
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Development Environment   - The environment will be set up once on Azure VDI.   - After the initial setup, automation will be applied for all other developers either by:      - Using scripts to replicate the configuration, or      - Capturing the base image after setup and provisioning it across developer instances.   - This ensures rapid spin-up time and consistent configuration for every developer. QA, Staging (STG), and Production Environments   - The existing implementations of DT QA2, STG, and Production will be leveraged.   - These environments will be tweaked and aligned for the new deployment requirements.   - Adjustments will be made in collaboration with the stakeholders/owners of these environments to ensure consistency across the landscape.
+
+### Describe your SaaS or hosted delivery models
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+This solution follows a hosted delivery model, deployed within the DT infrastructure.
+
+### Please describe how you can provide Security/Errors Logging/Application Error Logging to our organization
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+The deployment will be hosted on the DT cloud infrastructure, and therefore this implementation will reuse and integrate with the existing security and logging framework already in place. Specifically: Security  -  Managed through DT’s established cloud security monitoring tools and policies. Error Logging & Application  -Error Logging- Integrated with DT’s existing logging channels such as CloudWatch and Splunk Access to Logs -  Your organization will continue to use the already established channels for accessing logs, alerts, and dashboards, maintaining consistency with current operational practices.
+
+### What development language is the application code written in? Please detail at the presentation, application, transaction, and database layers.
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Languages & Platforms  Frontend:     - DT React → Modern UI layer for customer-facing applications.     - Hybris (SAP Commerce) → E-commerce platform handling product catalog, pricing, and order management. Backend / Middleware:    - Java & Spring → Core backend services, especially for POS (Point of Sale) and APIs.    - ROME Framework → Integration layer framework, ensuring consistency across APIs and services.    - Salesforce Marketing Cloud → CRM platform for customer data, marketing, and service integration. Integration Layer (ROME Framework)   Purpose: Acts as the glue between frontend (React/Hybris) and backend (Java/Spring, Salesforce).   Architecture:   - Follows existing layered architecture (Presentation → Business → Integration → Data).   - Provides API orchestration and data transformation.   - Ensures decoupling between systems (Hybris, POS, Salesforce).
+
+### Is your product capable of being externally controlled for any time- and event-based processing?
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+No. The enhancement does not introduce externally controlled time‑ or event‑based processing. All processing occurs within the existing system and is not triggered or governed by external schedules or events.
+
+### Please describe your software environments (dev, QA, staging, prod)
+- category: Architecture and design
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Development Environment:    Azure VDI is used to provide developers with a secure, cloud-hosted workspace for building and configuring applications. QA/STG Environments:    Existing DT QA2 and STG environments are leveraged for quality assurance, integration testing, and user acceptance testing. Production Environment:     The existing DT Production environment is used for live deployment, ensuring stability, scalability, and high availability.
+
+### Does your product provide a web service API?
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Yes, as part of an existing system. This is an enhancement to an existing DT subsystem. The new implementation will create or update web service APIs within that existing system. Bounteous will not provide or host a standalone web service API of its own.
+
+### What functional areas are included in this API? Which ones are not?
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+This is defined in high level solution diagrams as listed below
+
+### Does your product provide API mocks/doubles to allow development and testing without creation of full environments?
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+This API development will follow standard industry practices. The API contract (e.g., specifications and schemas) will be provided in advance, and integration testing will be conducted in the QA environment prior to deployment.
+
+### Is the web service API a SOAP API?
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Web Service
+
+### Is the web service API a RESTful API?
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Yes
+
+### If SOAP, which WS* standards are supported?
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+No
+
+### Does your product support HTTPS?
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Yes
+
+### Can your product participate in a centrally controlled automated process, like BPMN?
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+No. This is an enhancement to an existing system and does not participate directly in a centrally controlled automated process, such as BPMN. The implementation does not include orchestration or workflow control managed by an external BPM or process‑automation engine.
+
+### Please describe how you have integrated with an Enterprise Service Level Assurance monitoring solution in the past.
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Bounteous can establish a support and SLA agreement to provide ongoing monitoring and support services for the deployed solution, including support coverage for custom integrations and code written by Bounteous. We are also currently engaged with Discount Tire on multiple Managed Services enagements that are SLA-based.
+
+### As part of the initial planning phase, the Vendor needs to build/update four views for the fleet. These four views include: a.  System interaction b.  Data flow c.  Deployment d.  NFR these must be reviewed and approved by Discount Tire Solution Architect, and maintained by the Vendor.
+- category: Integration
+- source: Discount Tire Fleet Mobile Quote to Purchase RFP
+- last_updated: 2026-02-01
+- links: —
+
+Accepted. Subject to any updates to this document, existing architecture artifacts and documents will be reviewed and updated as required. If any new views (System Interaction, Data Flow, Deployment, or NFR) need to be created, they will be limited strictly to the scope of the new implementation.  Bounteous will not recreate or elaborate on documentation for existing subsystems or functionality beyond what is impacted by this enhancement.
+
+### Help Desk and Support Coverage: What help desk and customer support coverage do you provide (hours, regions, escalation model)? (Adobe's answer)
+- category: Commitments
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Adobe provides enterprise support coverage with regional support operations, case management, escalation paths, and access to technical support resources. Support coverage and severity response targets vary by support package and should be aligned to IQVIA's operational requirements in final contracting. [Needs support package validation]
+
+### Enterprise Data Platform Connectivity & Data Access: Describe how your platform connects to enterprise data platforms such as data warehouses or lakes, including ingestion patterns, audience activation, secure scheduled extracts, BI connectivity, availability of raw datasets, schema documentation, retention and historical access, and change management for datasets and integrations.
+- category: Critical capabilities - Integration and interoperability
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+Capability: Yes. [Summary response is Adobe's] Adobe is strong here. Adobe can connect to enterprise data warehouses, lakes, and operational platforms through Adobe-native ingestion patterns, APIs, connectors, scheduled extracts, and governed data activation. Schema governance, change management, and data access are strengths of the integrated Adobe architecture, while some sources may still require custom development or data modeling. (The detailed response cell in the source contains only the placeholder "Correct Response".)
+
+### System Interfaces - Salesforce CRM (Sales / Service Cloud): Integration available, type, data flow? (Examples: lead, contact, and account sync; bi-directional data flow; native app vs API; sync reliability and latency; update/conflict handling)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: Native. Data Flow: Bi-Directional. Details: Native Marketo Engage CRM synchronization supports lead, contact, account, campaign, and related operational data flows. In the recommended Adobe architecture, AJO B2B uses this foundation together with Adobe-native data services to orchestrate account and buying-group engagement. Exact object coverage, latency, and conflict handling depend on the CRM data model and solution design.
+
+### System Interfaces - Microsoft Dynamics CRM: Integration available, type, data flow? (Examples: standard lead/contact/account opportunities sync - lead generation capabilities, lead scoring, customer profile view etc)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: Native. Data Flow: Bi-Directional. Details: Marketo Engage provides native Microsoft Dynamics CRM integration patterns, with AJO B2B positioned as the orchestration layer in the broader Adobe B2B architecture. Exact support depends on Dynamics version, authentication model, and customer-specific schema/governance requirements.
+
+### System Interfaces - Sales Enablement Platforms (Highspot): Integration available, type, data flow? (Examples: CRM-embedded experience, sales engagement, alerts)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: API. Data Flow: Bi-Directional. Details: Highspot integration is typically delivered through API and/or CRM-mediated patterns to share engagement context, content references, alerts, and sales enablement signals. Final design depends on whether IQVIA prefers direct integration, CRM-led integration, or middleware.
+
+### System Interfaces - Sitecore (Web / CMS): Integration available, type, data flow? (Examples: contact integration web-MA platform, ability to customize web experience based off customer profile data and campaign engagement)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: API. Data Flow: Bi-Directional. Details: Sitecore/web CMS integration can support behavioral capture, identity linkage, form/event exchange, and personalization signals through Adobe web/data collection and API-based integration patterns. Customer-specific implementation is typically required for the exact Sitecore architecture.
+
+### System Interfaces - Digital Asset Management (DAM) (Bynder): Integration available, type, data flow? (Examples: access and pull assets from DAM; DAM as system of record; no asset duplication or re-uploading)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: API. Data Flow: Inbound. Details: External DAM integration such as Bynder is typically handled via API-based retrieval and governed asset access patterns. Adobe recommends clarifying whether the DAM remains the system of record and whether assets are referenced vs replicated for execution surfaces.
+
+### System Interfaces - Video Platform Integration (Brightcove): Integration available, type, data flow? (Examples: video engagement tracking; form or lead capture via video; writing activity data back to MAP / CDP)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: API. Data Flow: Bi-Directional. Details: Video platform integration such as Brightcove is generally implemented through APIs and event/data exchange patterns to capture engagement activity, form completions, or lead signals and write those into the Adobe B2B operating model.
+
+### System Interfaces - Enterprise Data Platform (e.g., Snowflake): Integration available, type, data flow? (Examples: ability to pass system data to data lake)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: API. Data Flow: Bi-Directional. Details: Enterprise data platform connectivity is a strength of the Adobe architecture. Adobe can exchange data with Snowflake or similar environments using APIs, batch/file patterns, and Adobe-native platform ingestion/export patterns for audience, profile, reporting, and activation use cases.
+
+### System Interfaces - Event / Webinar Platforms (ON24, Cvent, Zoom, etc.): Integration available, type, data flow? (Examples: registration, attendance, engagement signals)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: App / Connector. Data Flow: Bi-Directional. Details: Event and webinar integrations are commonly supported through native/event partner connectors, LaunchPoint-style patterns, and APIs. Registration, attendance, and engagement data can be brought into the Adobe B2B workflow for scoring, routing, and follow-up orchestration.
+
+### System Interfaces - Email Delivery / ESP Infrastructure: Integration available, type, data flow? (Examples: IPs, domains, deliverability signals)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: Native. Data Flow: Bi-Directional. Details: Email delivery is a core Adobe capability. In the recommended solution, AJO B2B uses connected Marketo email infrastructure and supports domain configuration, deliverability setup, bounce/complaint handling, and feedback signals needed for governed B2B operations.
+
+### System Interfaces - HR System (Workday): Integration available, type, data flow? (Examples: employee attributes (name, title, signatures))
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: API. Data Flow: Inbound. Details: Workday or other HR systems can be integrated through APIs or middleware when employee attributes are needed for signatures, sender identity, routing, approval context, or related internal-user attributes.
+
+### System Interfaces - Legacy MAP Co-existence: Integration available, type, data flow? (Examples: migration or coexistence scenarios)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: API. Data Flow: Bi-Directional. Details: Adobe supports phased migration and coexistence patterns with legacy MAPs during transition. Common patterns include controlled data exchange, suppression alignment, domain/IP governance, segmented use-case cutovers, and reporting continuity planning.
+
+### System Interfaces - Other (Specify): Integration available, type, data flow? (Examples: additional integrations proposed by vendor; relevance to marketing execution)
+- category: Technical - System interfaces
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Integration Available: Yes. Integration Type: Native. Data Flow: Bi-Directional. Details: Additional Adobe integrations can be proposed where relevant, including Adobe Experience Platform / Real-Time CDP capabilities, Adobe Experience Manager repositories, and related Adobe services that strengthen data readiness, asset governance, and activation.
+
+### Confirm responsibility for platform operations throughout contract (patching/upgrades/maintenance/backup activities) and how customer impact is minimized.
+- category: Delivery - Implementation & PM
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe operates the SaaS platform and manages patching, upgrades, and maintenance within the service boundary, with customer impact minimized through standard release governance and operational controls. Exact backup/maintenance commitments should align to contracted service terms.
+
+### Multi-Brand / Multi-Workspace Configuration: Confirm support for multi-brand and multi-workspace configurations, including shared global assets, governance controls, regional autonomy, and reporting rollups.
+- category: Technical - Enterprise architecture & deployment
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe supports multi-brand and multi-workspace operating models through a combination of Marketo governance patterns and the broader Adobe architecture. Shared assets, regional autonomy, and reporting rollups should be defined deliberately during solution design.
+
+### Deliverability Resilience & IP Strategy: Describe support for multiple IP addresses and sending domains, including IP warm-up, redundancy and failover, blacklist mitigation approach, and ongoing deliverability monitoring.
+- category: Technical - Enterprise architecture & deployment
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe supports multiple domains/IPs, warm-up planning, sender configuration, and deliverability governance. Redundancy/failover and blacklist mitigation should be described as part of the final sending and deliverability operating model rather than as a generic universal default.
+
+### Deployment Model (Single vs Multi-Instance): Describe available deployment models (single instance vs multiple instances), including pros and cons, governance implications, operational overhead, and impact on reporting and scalability.
+- category: Technical - Enterprise architecture & deployment
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe can support single-instance and multi-instance patterns depending on governance, scale, data separation, and operating model requirements. Adobe recommends choosing the simplest model that still supports governance, autonomy, and reporting needs.
+
+### Provide online and phone technical support (hours, regions supported, languages if applicable).
+- category: Support services
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe provides online and phone-based support options through global support operations. Available hours, regional coverage, and languages depend on the selected support package.
+
+### Provide a customer incident/request tracking system for support tickets (categories, priorities, statuses).
+- category: Support services
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe provides case and request tracking for support tickets through standard support channels and case management workflows. Categories, priorities, and workflows align to Adobe support processes.
+
+### Provide customer visibility into submitted incidents (status, notes, timestamps, owner, next actions).
+- category: Support services
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Customers can obtain visibility into submitted support incidents through the support experience and case-management process. Visibility depth depends on the support model and case workflow.
+
+### Provide a clear model for enhancements and configuration changes (what is included vs paid, lead time, governance).
+- category: Support services
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe can define a model for enhancements and configuration changes, including what is handled as standard configuration, what requires services, and what may be considered custom work. Lead times and governance depend on the operating model.
+
+### Provide 24-hour support options (if not standard, specify premium coverage model).
+- category: Support services
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. 24x7 support options are available through applicable premium/enterprise support offerings. Exact coverage should be aligned to the final support package.
+
+### Provide an online support portal (knowledge base, release notes, known issues, best practices).
+- category: Support services
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe provides an online support and documentation model including knowledge resources, release information, product documentation, and best-practice content.
+
+### Offer Priority/Premium Support with a dedicated product specialist/CSM (define scope and SLAs).
+- category: Support services
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Priority or premium support options can include elevated support and customer-success engagement. Exact scope, named resources, and SLA treatment depend on the purchased service level.
+
+### Support global enterprise users and high-volume campaign execution with documented scalability characteristics.
+- category: Technical - Performance & reliability
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. The Adobe architecture is designed to support global enterprise users and high-volume execution. Documented limits and performance guardrails should be referenced from the applicable product descriptions.
+
+### Provide performance testing approach/tools (load/stress methodology; what customers can validate).
+- category: Technical - Performance & reliability
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe can describe its performance testing and guardrail approach; however, customer-specific performance validation should be aligned to target use cases, contracted capacity, and implementation design rather than assumed generically.
+
+### Provide availability and downtime management approach (monitoring, maintenance windows, incident response).
+- category: Technical - Performance & reliability
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe provides availability, monitoring, maintenance, and incident-management processes. Specific uptime and downtime commitments should be taken from approved service commitments and final contracts.
+
+### Provide customer-facing service health visibility (status reporting, incident communications, RCA availability).
+- category: Technical - Performance & reliability
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe provides customer-facing service health and incident visibility through status communications and support processes. RCA availability and detail depend on the incident type and Adobe support process.
+
+### Describe performance under peak loads (large sends, high API throughput, large segment refreshes).
+- category: Technical - Performance & reliability
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe can describe peak-load behavior using documented product limits and performance guardrails for sends, APIs, and audience refresh patterns. Actual performance outcomes depend on licensed capacity and solution design.
+
+### Support industry-standard web browsers for full functionality (list supported browsers/versions).
+- category: Technical - Standards
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe supports industry-standard browsers for full product functionality. Final browser/version lists should be confirmed against current official product documentation at submission time.
+
+### Support CMS/web integration for behavioral capture, identity linkage, and personalization signals.
+- category: Technical - Integration & data
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe supports CMS/web integration for behavioral capture, identity linkage, and personalization signals using API, web instrumentation, and Adobe-native data collection/personalization patterns.
+
+### Provide configuration options for workflows/journeys/scoring/segmentation without custom code (clarify what requires code).
+- category: Customization
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe provides substantial configuration flexibility for journeys, workflows, segmentation, and scoring without custom code. Where code or custom integration is required, Adobe recommends documenting those dependencies explicitly during implementation.
+
+### Support addition of custom fields/objects and explain impact on upgrades and ongoing support.
+- category: Customization
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe supports custom fields and object extension patterns. Impact on upgrades and support depends on the product, data model, and whether the extension is configuration-led or custom-built.
+
+### Ensure UI adapts based on user entitlements (admins vs marketers vs analysts vs sales users).
+- category: User interface & adoption
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. The Adobe solution adapts user experience and capabilities based on role, entitlement, and admin configuration. Exact UI separation varies by product.
+
+### Support different UI views for different teams (BUs/regions) within a single instance.
+- category: User interface & adoption
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Different teams can be supported within a single overall deployment using role, workspace, governance, and operating-model controls. Final BU/region separation design should be agreed during architecture and governance planning.
+
+### Allow users to tailor views/preferences without programming skills (dashboards, views, saved filters).
+- category: User interface & adoption
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Users can tailor many views, saved filters, dashboards, and working patterns without programming skills, subject to product surface and permissions.
+
+### Provide context-sensitive help where possible (inline guidance based on screen/task).
+- category: User interface & adoption
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe provides in-product guidance, documentation, and learning resources; the amount of inline/context-sensitive help varies by product surface.
+
+### Support user grouping and role assignments at scale (teams, agencies, regions).
+- category: User interface & adoption
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe supports user grouping and role assignment at enterprise scale through admin, entitlement, and identity-governance patterns.
+
+### Please describe each use of Artificial Intelligence (AI) and Machine Learning (ML) in your solution.
+- category: General
+- source: Jackson National EB Testing RFP
+- last_updated: 2026-08-01
+- links: —
+
+Our proposed solution uses AI in multiple ways: - Test case generation from Jira tickets and acceptance criteria - Synthetic test data generation across the annuity submission schema  - Automated script authoring for Playwright - Self-healing automation that repairs broken locators on UI changes - Form tag validation across the forms library (PDF + XML) - Defect drafting into Jira/Xray with summary, repro steps, and severity recommendation -  Failure triage that classifies test failures as defects, infrastructure, data, or flake. The solution does not train custom ML models on Jackson data. It uses Claude's pretrained reasoning through a controlled prompt library, with human review at every gating checkpoint (test cases, scripts, defects).
+
+### For each use of AI and ML, please describe how you monitor and control for bias and fairness across both the component itself, and the data it uses and is trained with.
+- category: General
+- source: Jackson National EB Testing RFP
+- last_updated: 2026-08-01
+- links: —
+
+Our solution includes:  - No custom ML trained on Jackson data. This eliminates training-data bias, label skew, and drift risk at the source. - Three control layers: Anthropic's bias evaluation on Claude, Bounteous-governed prompts, and human-reviewed outputs.  - Human-in-the-loop review at every gating checkpoint (test cases, scripts, defects). - Synthetic data only (no PII, PHI, or customer demographic data is processed). - Versioned prompt library that re-tests each prompt against a fixed regression set before promotion. - Test case generation scored against a coverage checklist spanning jurisdictions, ownership types, products, and edge cases. - Synthetic data generation enforces representative spread across all states and product variants - Self-healing events logged with confidence scores and reviewed frequently before promotion into source. - Defect drafting and failure triage track AI recommendations vs. actual severity and root cause to surface systematic skew..
+
+### Please describe your change control processes, specifically as they relate to the AI and ML components of your solution.
+- category: General
+- source: Jackson National EB Testing RFP
+- last_updated: 2026-08-01
+- links: —
+
+Our change control process: - AI artifacts are version-controlled (prompt library, model version pins, parameters, rules engines, and framework code). Any change to a prompt, model version, or parameter triggers the standard change-control process - Staged promotion: UAT shadow execution → Production cutover - Reversible by PR revert; previous prompt and model versions remain available for minute-scale rollback. - Anthropic model version updates are treated as changes (shadow-evaluated before promotion; Jackson is never "auto-upgraded") - Every AI invocation logs prompt version, model version, parameters, input hash, output, and reviewer for audit. - All processes and runbook are transitioned to Jackson at engagement end.
+
+### Do you have previous experience working on iPipeline Affirm. Yes or No.
+- category: Prior experience
+- source: Jackson National EB Testing RFP
+- last_updated: 2026-08-01
+- links: —
+
+Yes. Bounteous has experience in consuming data and building integrations with the platform or similar products within this domain.
+
+### Do you have previous experience working on iCapital Firelight. Yes or No.
+- category: Prior experience
+- source: Jackson National EB Testing RFP
+- last_updated: 2026-08-01
+- links: —
+
+Yes. Bounteous has experience in consuming data and building integrations with the platform or similar products within this domain.
+
+### Do you have previous experience working on Zinnia AN4. Yes or No.
+- category: Prior experience
+- source: Jackson National EB Testing RFP
+- last_updated: 2026-08-01
+- links: —
+
+Yes. Bounteous has experience in consuming data and building integrations with the platform or similar products within this domain.
+
+### For each of the AOE partners, please describe your prior scope and work product.
+- category: Prior experience
+- source: Jackson National EB Testing RFP
+- last_updated: 2026-08-01
+- links: —
+
+We have worked with clients in the domain exposed to the above and similar partners, although it may not have involved working directly or for these partners. Our experience includes back-end integrations and front-end experience builds supporting QBI (Quote, Bind, Issue), Case Management workflows and document management.
+
+### Audit of the current commerce platform, CMS, hosting/infrastructure, custom code, and third-party extensions, including technical debt
+- category: Pillar 2 Tech Stack - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We begin with Justrite's existing technical documentation (architecture diagrams, known issues documentation, release notes, and hosting configuration). We then inventory every production component: platform version, hosting and infrastructure, custom code, and third-party extensions. We assess the customization depth and divergence from core, as typically that is where technical debt concentrates and most constrains future change. Finally, we validate documented debt against what we observe directly, producing a prioritized view of what limits the platform and what remediation requires. Tools/Methodology: Codebase static analysis, including any custom and third-party modules not sourced from the Adobe Marketplace; Git history and commit review; module and extension inventory scripts; server and database log review (New Relic APM, Blackfire.io). Assumptions/Exclusions: Assumes read access to production/staging repos, long and Cloud Manager/hosting admin console. Excludes penetration testing (covered under Security pillar). Notes: Output: prioritized technical-debt register with severity/effort scoring per module.
+
+### Composable / MACH-readiness assessment: API coverage, headless capability, and extensibility of the current stack
+- category: Pillar 2 Tech Stack - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We score the current stack against a defined MACH and composable maturity framework covering API coverage, decoupling, cloud-native readiness, and headless capability. Tools/Methodology: MACH Alliance maturity scorecard against each module, API Endpoint, Adobe Commerce GraphQL/REST coverage review, headless feasibility for each module. Assumptions/Exclusions: Assumes access to existing API documentation Excludes live load-testing of APIs (covered under Performance pillar)
+
+### Integration architecture across ERP, PIM/DAM, CRM, tax/payments, distributor portal, and quoting systems
+- category: Pillar 2 Tech Stack - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We map each integration through architecture diagrams and API and data-flow review, and rate each connection for health, latency, and fragility. We assess integrations individually because a platform decision often hinges on how tightly the current system is wired to everything around it, and that risk only becomes clear connection by connection. Tools/Methodology: Architecture diagramming, API and data-flow log review, stakeholder interviews with ERP/PIM/CRM/tax-payment/distributor-portal owners. Assumptions/Exclusions: Assumes Justrite provides current integration diagrams and read-only API/log access for each system connected to Adobe Commerce Excludes latency (covered under Performance pillar)
+
+### Multi-brand / multi-site management model and its scalability
+- category: Pillar 2 Tech Stack - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We assess the current multi-site configuration against projected brand and catalog growth, using existing configuration and traffic data to assess whether today's model scales. Tools/Methodology: Admin Store/Website/Store View configuration review, GA4 traffic and catalog-growth analysis, multi-site governance workshop with Business stakeholders to know their roadmap like new markets, products, websites been considered for expansion. Assumptions/Exclusions: Assumes access to current multi-site config in Admin and historical traffic/catalog data; Notes: Assessment is forward-looking against Justrite's stated growth projections, not just current-state config
+
+### Should Justrite remain on its current CMS/commerce platform, replatform entirely, or pursue a phased, composable approach?
+- category: Pillar 2 Tech Stack - Question to answer
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. Based on our initial assessment, and given how heavily customized and deeply embedded Adobe Commerce is in Justrite's environment, we do not recommend a full replatform. We recommend Justrite remain on Adobe Commerce and pursue a phased, composable approach, optimizing and extending the existing platform rather than replacing it. This recommendation will be validated and refined through the audit itself.
+
+### If a change is recommended, what target architecture is proposed (specific platform categories and patterns), and what is a realistic migration path?
+- category: Pillar 2 Tech Stack - Question to answer
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. Consistent with our recommendation to optimize rather than replace the platform, any proposed changes focus on getting more out of Adobe Commerce rather than a full replatform. Where warranted, these could range from configuration and targeted enhancements layered onto the existing platform, through to a potential move toward a headless architecture, decoupling the front-end experience from the Adobe Commerce back end to allow greater flexibility and modernization of the user experience. Where a headless or phased approach is recommended, we outline a high-level, directional migration path, typically spanning two areas: a headless front end to rework the user experience, and a back-end data approach to manage data flow and migration between systems. The migration path is directional, intended to guide planning, not a full implementation plan.
+
+### Core Web Vitals and page-speed audit across key page types (homepage, category, PDP, cart/checkout) and devices
+- category: Pillar 3 Performance - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We measure Core Web Vitals using both synthetic testing and real user monitoring at the level of each key template. We test by template and by data source because a single aggregate score hides where the real problems are, and field data confirms whether lab findings match what customers actually experience. Tools/Methodology: PageSpeed Insights. Assumptions/Exclusions: A sample set of key page types will be tested, not all of them. Excludes third-party ad-network performance issues outside Justrite's control. Notes: Sample set of pages to be tested can be shared by business or decided during discovery or before this activity.
+
+### Front-end delivery review: JS/CSS bundling, image optimization, and third-party script load (tags, chat, personalization, analytics)
+- category: Pillar 3 Performance - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We run waterfall and network analysis on page loads to isolate render-blocking assets, oversized images, and heavy third-party scripts, ranking each by its individual contribution to load time. Attributing delay to specific assets is what turns 'the site is slow' into a fix list a developer can act on in priority order. Tools/Methodology: WebPageTest waterfall analysis, Chrome DevTools Network/Performance panels, GTM container audit. Assumptions/Exclusions: Assumes access to GTM container and theme/CMS code for bundling review Excludes redesign of third-party scripts owned by external vendors (chat, personalization, analytics providers). Notes: Third-party scripts ranked by load-time contribution (ms) to build a prioritized defer/remove list.
+
+### Back-end performance: time-to-first-byte, catalog/database query performance at current and projected scale
+- category: Pillar 3 Performance - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We profile server-side response and analyze catalog and database query performance, using APM traces where available, at both current and projected scale. We look at the back end separately because front-end optimization cannot fix a slow time-to-first-byte, and query performance that holds today may degrade as the catalog grows. Tools/Methodology: New Relic/Blackfire APM traces, MySQL slow-query log review, Adobe Commerce indexer/cron health check, scale-projection model. Assumptions/Exclusions: Assumes APM tooling is installed or can be temporarily enabled.
+
+### CDN configuration and caching strategy
+- category: Pillar 3 Performance - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We audit the current CDN and cache-hit-ratio configuration against commerce-specific caching best practices to find the misconfigurations driving cache misses. Caching is often the single highest-leverage performance fix on a Magento site, so we isolate it specifically rather than folding it into general infrastructure review. Tools/Methodology: CDN configuration review (Fastly/Cloudflare), cache-hit-ratio reporting, Adobe Commerce full-page cache (Varnish) audit. Assumptions/Exclusions: Assumes access to CDN admin console and cache analytics. Notes: Focus on Magento-specific cache invalidation patterns, a common driver of low hit ratios.
+
+### Infrastructure scalability under peak/promotional load
+- category: Pillar 3 Performance - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We review infrastructure configuration alongside historical peak-traffic and incident data to model scalability headroom. We treat this as a configuration-based assessment rather than live load testing unless separately scoped, because we can establish real risk from existing evidence without introducing the cost and risk of stress-testing production. Tools/Methodology: Infrastructure configuration review (Cloud Manager/AWS), historical peak-traffic and incident data analysis, capacity headroom model. Assumptions/Exclusions: Assessment is configuration- and historical-data-based, not live load/stress testing.  Load testing is suggested to be done on a non-prod, but prod equivalent setup. Assumes Justrite shares peak-season traffic and incident data. Notes: Live load testing recommended on Prod equivalent environment.
+
+### Monitoring and observability maturity (APM, real-user monitoring, alerting)
+- category: Pillar 3 Performance - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We assess the existing monitoring and observability tooling against specific criteria defined in collaboration with Justrite (e.g. detection speed, diagnostic depth, and alerting coverage). Tools/Methodology: APM tooling review (New Relic/Blackfire), RUM tooling audit, alerting/on-call runbook review, criteria-definition workshop with Justrite. Assumptions/Exclusions: Assumes access to existing monitoring dashboards and alert history; evaluation criteria (detection speed, diagnostic depth, alerting coverage) to be confirmed with Justrite before scoring.
+
+### What are the specific, measurable root causes behind the reported performance complaints?
+- category: Pillar 3 Performance - Question to answer
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. Answer is derived directly from the technical assessments above; no independent methodology beyond that. Tools/Methodology: Root-cause synthesis consolidating findings from the rows 4-9 assessments. Notes: Each root cause will be tied to measurable evidence (e.g. specific query time, asset size, cache-miss rate).
+
+### What is the prioritized remediation plan, and what ongoing performance targets/SLAs should Justrite adopt?
+- category: Pillar 3 Performance - Question to answer
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. Answer is derived directly from the technical assessments above; no independent methodology beyond that. Tools/Methodology: Impact-vs-effort prioritization framework, SLA/target-setting workshop benchmarked against industry standards.
+
+### Current product data model — attributes, categorization, compliance metadata, and variants — and where that data actually lives today (commerce platform, spreadsheets, ERP, DAM, or elsewhere)
+- category: Pillar 5 Data & PIM - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. Using extracts from the current systems, we apply a combination of AI and Pandas analysis to evaluate the data, generate reports of inconsistencies and issues, and produce a data lineage workbook. This workbook documents each attribute along with its type, example values, source, destination, and relevant notes, typically covering products, categories, and assets. Tools/Methodology: Claude.ai, Pandas Data Analysis Library. Assumptions/Exclusions: Bounteous needs access to Current PIM, DAM, Integration Documentation, and provided with exports from the PIM and all other systems where data can be modified.
+
+### Data quality, consistency, and governance across brands and storefronts
+- category: Pillar 5 Data & PIM - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. This question is answered directly by Data Audit and Analysis described above.
+
+### Digital asset management workflow for images, spec sheets, and compliance/SDS documentation
+- category: Pillar 5 Data & PIM - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. This question is answered directly by Data Audit and Analysis described above.
+
+### Syndication requirements: distributor catalogs, third-party marketplaces (e.g., industrial distributors), and print/PDF catalogs
+- category: Pillar 5 Data & PIM - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We identify and document the current and future destinations for product data, including the requirements of downstream systems and syndication channels. Assumptions/Exclusions: Bounteous would have access to key stakeholders for interviews and followup questions.
+
+### Data requirements to support search, faceting, and any future personalization
+- category: Pillar 5 Data & PIM - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We document the data requirements that support search and filtering. Ensuring these attributes are consistent and well governed is critical to the success of a PIM. Assumptions/Exclusions: Bounteous would have access to key stakeholders for interviews and followup questions.
+
+### PIM/MDM feasibility and fit: build vs. buy, candidate platform categories, and integration model with commerce and ERP systems
+- category: Pillar 5 Data & PIM - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. Our assessment includes documenting the product lifecycle and understanding where the PIM fits within the current and future landscape. We identify the business and technical pain points and work with Justrite to develop a plan to address them. Assumptions/Exclusions: Bounteous would have access to key stakeholders for interviews and followup questions.
+
+### Is product data structured well enough today to support scale, richer merchandising, and syndication?
+- category: Pillar 5 Data & PIM - Question to answer
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. This question is answered directly by Data Audit and Analysis described above. Assumptions/Exclusions: Bounteous would have access to key stakeholders for interviews and followup questions.
+
+### Should Justrite adopt a PIM (or comparable capability), and if so, what architecture and integration approach is recommended?
+- category: Pillar 5 Data & PIM - Question to answer
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. Architecture and Integration approach is determined by several factors. This includes: • The PIM itself (what integrations are supported and pre built) • Existing corporate tools providing access to data from upstream systems • The required cadence of data flowing from the PIM to downstream systems. • Long term cost and support of iPaaS vs custom built
+
+### How did you measure success after implementation of the given in question 1.3? What governance, monitoring, or operational-review processes did you establish live to ensure the environment remained standardized and performant over time?
+- category: Marketo governance and monitoring
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Success measures: For Alteryx, success was measured on completing the consolidation within the planned window (about four months), migrating the agreed programs, templates and records (about 160 programs, more than 60 email templates, 2.8 million records) and avoiding the redundant platform renewal (about USD 500,000 per year).
+
+Governance: A migration decision log records each asset-level decision (retain, retire, rebuild). Naming conventions and folder structure (business unit, asset type, description, version) are set before any build, so every new asset lands in a standard location.
+
+Monitoring: A Marketo health scorecard and repeatable API-driven audits check instance configuration, asset hygiene (drafts, tests, orphaned assets), integration status and program standards on a regular cadence. For FCB, we bring the same scorecard and audits, run as scripted API checks, so drift from the standards is flagged for a person to review.
+
+Lessons learned: Settle governance decisions (folder structure, naming, dynamic content approach) before build; inventory with read-only API access instead of manual exports; separate production assets from tests and drafts early.
+
+### Have you implemented or migrated integrations involving the following? Salesforce (Yes/No)
+- category: Marketo integrations
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Yes.
+
+### Have you implemented or migrated integrations involving the following? CDP/Data Warehouse (Yes/No)
+- category: Marketo integrations
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Yes.
+
+### Have you implemented or migrated integrations involving the following? Adobe Analytics (Yes/No)
+- category: Marketo integrations
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Yes.
+
+### Have you implemented or migrated integrations involving the following? AEM (Yes/No)
+- category: Marketo integrations
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Yes.
+
+### Have you implemented or migrated integrations involving the following? SSO/Okta (Yes/No)
+- category: Marketo integrations
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Yes.
+
+### Have you implemented or migrated integrations involving the following? One Trust (Yes/No)
+- category: Marketo integrations
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Yes.
+
+### Have you implemented or migrated integrations involving the following? Knak (Yes/No)
+- category: Marketo integrations
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Yes.
+
+### Describe your approach for consolidating six Marketo instances into four target-state instances. Please be specific about how you would create consistency and scale while still allowing for legitimate business-unit differences.
+- category: Marketo migration methodology
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Our approach separates what must be standard across FCB's four target instances from what can legitimately differ by business unit.
+
+Target state: Commercial Bank (net-new, synced to the new Commercial Bank Salesforce org, including legacy Silicon Valley Bank businesses); General Bank (synced to the expanded General Bank Salesforce org, including Wealth and Private Client Solutions, either as a net-new instance or on a reused existing instance; we price both, see 4.1.1); Equipment Finance (synced to its own Salesforce org); and the Direct Bank (no CRM). Four of today's six instances retire, or three if the General Bank reuses one.
+
+Standard across all four instances: one architecture and governance model covering naming conventions, folder and program structure, lead and program-member field standards, program types and channel templates, token conventions, consent and compliance controls, and integration patterns for Salesforce, OneTrust, Okta and Knak. We use the consolidation to put FCB's documented best practices and a unified set of processes and business rules into everyday use, then hold them in place through templates and recurring audits.
+
+Allowed to differ: business-unit content, audiences, campaigns, lifecycle models (FCB's banking products follow different sales cycles) and CRM-specific field mappings. No partitions are planned; where an instance uses two workspaces, the same standards apply inside each.
+
+How we deliver: one continuous program in four phases, about 25 weeks (23 when the General Bank reuses an existing instance), starting once FCB's vendor onboarding is complete.
+
+- Discover (3 weeks): governance plan, RACI and communications plan; a read-only, API-assisted inventory of all six instances, validated against FCB's existing inventory and complexity scores; current-state architecture and integration inventory; rationalization criteria and an agreed definition of an active asset; Business Requirements Document (BRD) sections by line of business.
+- Conceive (4 weeks): the signed-off BRD and requirements traceability matrix (RTM); North Star, Reference and Integration architectures; a Solution Design Document (SDD) for each target instance; the standards and business-rules playbook; CRM mapping specifications for the three Salesforce orgs; consent design with OneTrust; the data migration plan; the test strategy, SIT scripts and UAT plan; the cutover and rollback runbook template; and a prioritized backlog and release plan.
+- Build (14 weeks, or 12 with reuse): two workstreams in parallel two-week sprints. Stand-up and Optimize configures the net-new instances once FCB and Adobe provision them (integrations, consent, Okta SSO, Knak connections, templates and IP warming) and retrofits the standards into Equipment Finance and the Direct Bank. Migrate and Retire moves only active, rationalized assets from the retiring instances, with deduplication and consent reconciliation.
+- Staggered go-lives: go-lives are staggered week by week, Commercial Bank first in May 2027 (in the Reuse and Partner options, Equipment Finance and the Direct Bank cut over in the same week). Every go-live passes SIT, FCB UAT sign-off and a go or no-go decision, with a rollback plan ready.
+- Hypercare (4 weeks) and decommission readiness: issue triage and stabilization, operational handoff documentation for each instance in FCB's Enterprise Project Office formats, and a validation sign-off pack so FCB can archive and shut down each retired instance under its retention policy.
+
+How we use AI: AI speeds up our own work that is repetitive and checkable: drafting requirements and design documents from our proven templates, writing and testing migration scripts, building test templates and preparing status reporting. Inventory, builds and QA on FCB's instances run as scripted automation through a least-privilege API user. No AI tool is connected to FCB's systems and no FCB data is used in AI tools; people make every design decision and review every change. Our fixed fee already reflects AI-assisted delivery, so FCB does not pay for the hours it saves.
+
+Business continuity is protected by a go or no-go gate before every cutover, consent preserved end to end, and staggered go-lives so the team supports no more than two cutovers in any week. Go-lives follow CRM readiness: if an instance's Salesforce org or FCB's testers are not ready, that go-live moves and the rest of the program continues (see 4.2). If the target state changes, for example reusing an existing instance for the General Bank, the design adjusts through change control without reworking instances already live.
+
+### For each asset type below, identify your migration approach. Please select: Automated / Semi-Automated / Manual. (overall)
+- category: Marketo migration methodology
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Scripted automation through a least-privilege API user runs through every asset type below, with a person reviewing every change. AI supports only our own work (documents, scripts and test templates); no AI tool is connected to FCB's systems. Selections show how much of each migration is automated end to end.
+
+### Marketo migration approach by asset type: Programs (Automated / Semi-Automated / Manual)
+- category: Marketo migration methodology
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Semi-Automated. Scripted analysis of the inventory groups programs by pattern, flags inactive or redundant programs and drafts the program-to-target mapping. Program structures, channels, tokens and tags are then created and cloned through the Marketo API; CRM campaign sync, member statuses and cross-asset references are re-mapped and verified by a consultant.
+
+### Marketo migration approach by asset type: Landing pages (Automated / Semi-Automated / Manual)
+- category: Marketo migration methodology
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Semi-Automated. Landing pages that live in Marketo are created through the Marketo API on FCB's four standardized templates per instance, with content sections and forms populated from the inventory. A developer finishes and verifies each page, and automated checks validate form binding, links and tracking. Pages hosted in AEM stay in AEM; we verify their Marketo form and tracking connections. Redirects and tracking continuity are planned per page. For preference center and unsubscribe pages, we recommend Marketo-hosted pages for consistent consent handling and tracking, confirmed in Conceive.
+
+### Marketo migration approach by asset type: Forms (Automated / Semi-Automated / Manual)
+- category: Marketo migration methodology
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Semi-Automated. Each form's field mapping to the target CRM schema is generated by script from the inventory, with mismatches flagged. Forms are then created through the API from a master template (including field visibility rules and autofill) and verified against the target CRM field map by a consultant.
+
+### Marketo migration approach by asset type: Email templates (Automated / Semi-Automated / Manual)
+- category: Marketo migration methodology
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Semi-Automated. FCB builds email in Knak, so the four email templates per instance are migrated with their Knak connections re-pointed to the target instance. Templates are uploaded and checked through the API, with automated checks for leftover source tokens and missing unsubscribe or legal elements, and a designer performs rendering QA on one template per structural family. If FCB chooses to consolidate to one or two master templates with shared fragments, that redesign is done by hand. Sending-domain setup (DKIM, SPF and branded subdomains) is manual and owned by FCB, using our specifications.
+
+### Marketo migration approach by asset type: Segmentation (Automated / Semi-Automated / Manual)
+- category: Marketo migration methodology
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Manual. Existing segmentations and dynamic content rules are documented from the inventory; a consultant proposes simplifications, decides and rebuilds them, because no reliable cross-instance transfer exists.
+
+### Marketo migration approach by asset type: Smart campaigns (Automated / Semi-Automated / Manual)
+- category: Marketo migration methodology
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Semi-Automated. Scripted analysis of smart lists and flows groups repeating patterns and flags trigger-heavy or complex logic. Repeating patterns are cloned or rebuilt programmatically. Operational programs (scoring, lifecycle, routing and data management) and trigger-heavy flows are rebuilt and verified by hand. Test cases built from our templates exercise each campaign with test records.
+
+### Marketo migration approach by asset type: Tokens (Automated / Semi-Automated / Manual)
+- category: Marketo migration methodology
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Automated. Program, folder and calendar tokens are created through the API from the inventory and verified automatically, with automated read-back checks.
+
+### Marketo migration approach by asset type: Reporting structures (Automated / Semi-Automated / Manual)
+- category: Marketo migration methodology
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+Manual. Per FCB's direction, report and dashboard builds are owned by FCB's reporting teams and are not part of our scope. The selection refers only to the structure work we do: preserving the program, channel and field structures that FCB's reporting depends on, including the feed to Snowflake as the central reporting source, and confirming them in a structure audit. If FCB later wants us to rebuild Marketo reports, we will scope and price that by change request.
+
+### Our environment includes Marketo, Salesforce Financial Services Cloud, AEM, Adobe Analytics, and Adobe RT-CDP. How would you approach an implementation where the platforms are integrated, but the solution needs to leverage the full capabilities of each platform rather than simply connect them?
+- category: Platform integration architecture
+- source: First Citizens Bank Marketo Consolidation RFP
+- last_updated: 2026-10-01
+- links: —
+
+We start with use cases and data ownership, not connectors. For each journey we decide which platform is the system of record, which decides and which acts:
+
+- Real-Time CDP: identity resolution and unified profiles, real-time and streaming segments, and consent and governance labels. Audiences activate to Marketo for orchestration and to AEM for on-site personalization.
+- Marketo: the system of record for lead and email data, running complex lead lifecycle and orchestration (scoring, nurture, routing, multi-step campaigns and email) with separate lifecycles by line of business. It consumes CDP audiences and writes engagement back.
+- Salesforce Financial Services Cloud: the system of record for clients, households, financial accounts and banker workflows, with one Salesforce org per target Marketo instance. Marketing uses the FSC objects and relationships that drive eligibility, lifecycle stage and banker follow-up.
+- AEM and Adobe Analytics: AEM delivers experiences, forms and landing pages; Adobe Analytics measures outcomes across channels; Snowflake serves as the central warehouse for gold-source reporting.
+
+We define a shared identity key and event model, choose event-driven or batch integration per use case, keep OneTrust as the consent source of truth so consent is enforced everywhere, and test each end-to-end journey. For this engagement, our scope is the Marketo instances and their integrations with these platforms; broader cross-platform use cases can follow as a separate phase.
+
+### Describe your solution's capability to export or expose business rules for use in an external Business Rules Management System (BRMS).
+- category: Technical considerations
+- source: Jackson National AEM Conversion RFP
+- last_updated: 2026-08-01
+- links: —
+
+Not Applicable to this engagement
+
+### Describe how your solution can incorporate or execute business rules maintained outside the system.
+- category: Technical considerations
+- source: Jackson National AEM Conversion RFP
+- last_updated: 2026-08-01
+- links: —
+
+Not Applicable to this engagement
+
+### Describe how your solution enables non-technical business users to create, modify, and maintain business rules without IT or developer intervention.
+- category: Technical considerations
+- source: Jackson National AEM Conversion RFP
+- last_updated: 2026-08-01
+- links: —
+
+Not Applicable to this engagement
+
+### Describe how business rules are organized and managed within your solution.
+- category: Technical considerations
+- source: Jackson National AEM Conversion RFP
+- last_updated: 2026-08-01
+- links: —
+
+Not Applicable to this engagement
+
+### Which VMS platforms can you integrate with?
+- category: VMS and Technology Integrations
+- source: Chico's KnitWell IT Labor Vendor RFP
+- last_updated: 2026-07-01
+- links: —
+
+Our ATS supports integration with VMS platforms as well as third-party assessment and auto-scheduling tools, among other use cases. We can integrate with any VMS platform in use to ensure seamless data flow and end-to-end visibility across your systems.
+
+### Is this AI stand alone or embedded into a product/service?
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+Any AI capabilities delivered in this engagement will be embedded into Amtrak's existing products and services rather than offered as standalone tools, leveraging agentic features native to Amtrak's licensed software where available, or built into Amtrak's GCP environment (for example, as Vertex AI agents) when a custom solution is warranted.
+
+### Can your AI be classified as Machine Learning, Generative AI, both, or other?
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+The solutions delivered in this engagement will primarily leverage Generative AI, though Machine Learning capabilities may also be incorporated where appropriate to the use case; the specific classification will be determined as each problem is scoped, with preference given to out-of-the-box capabilities within Amtrak's existing tools before considering configuration or custom development within Amtrak's GCP environment.
+
+### Is your solution using a third party for the AI or is it your intellectual property? If third party, please provide name(s).
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+Bounteous will not introduce third-party AI solutions or Bounteous-owned intellectual property into this engagement
+
+### List all AI processing use cases that apply. (Automator, decider, recommender, illuminator, or evaluator).
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+All five categories — automator, decider, recommender, illuminator, and evaluator — are potentially in scope; the applicable classification will be confirmed per use case as it is scoped, with solutions prioritized against out-of-the-box capabilities in Amtrak's licensed tools before progressing to configuration or custom development within Amtrak's GCP environment.
+
+### Please provide the names and versions, of all Models being leveraged.
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+Specific model names and versions have not yet been determined, as model selection will be driven by the use cases identified during the engagement and constrained to those available within Amtrak's licensed tools and GCP environment (for example, Gemini models available through Vertex AI, or models embedded within Amtrak's existing licensed software); selections will be confirmed collaboratively with Amtrak as each use case is scoped.
+
+### Provide source(s) of the training
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+Bounteous will not train or fine-tune foundation models as part of this engagement; any models leveraged will be pre-trained offerings provided through Amtrak's licensed tools and GCP environment (such as Google's Gemini models via Vertex AI), with their training data governed by the respective model providers, and any retrieval-augmented or grounding data sourced exclusively from Amtrak-owned content within Amtrak's controlled environment.
+
+### If data is being retained.
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+No data will be retained by Bounteous; all data processed by AI capabilities will remain within Amtrak's GCP environment and licensed tooling, governed by Amtrak's existing data retention policies and the terms of Amtrak's agreements with its model and software providers.
+
+### What is the retention policy and for how long?
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+N/A
+
+### Who has access to the data that is being retained?
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+N/A
+
+### Please provide details related to your AI Subsystem Roadmap.
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+Bounteous does not maintain a proprietary AI subsystem or roadmap that would be introduced into this engagement; the AI capabilities delivered will follow the roadmaps of Amtrak's existing licensed tools and GCP services (such as Vertex AI), with any custom agents or components built to align with Amtrak's own architectural direction and evolved collaboratively as Amtrak's platforms and priorities progress.
+
+### Please provide details on how your organization leverages people, processes, and technologies to ensure appropriate AI Safeguards are in place.
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+Bounteous applies a layered approach to AI safeguards: our people are trained in responsible AI practices and include dedicated AI engineering and governance expertise; our processes embed safeguards across the SDLC — including use-case risk assessment, human-in-the-loop checkpoints for higher-stakes decisions, prompt and output validation, and alignment with client security and compliance requirements; and our technology approach favors Amtrak's licensed, enterprise-grade tooling and GCP-native services, which provide built-in controls for data residency, access management, logging, and model governance, ensuring that all AI capabilities operate within Amtrak's established security and compliance perimeter.
+
+### Does your AI Subsystem offer grounding patterns that interact between trained models, and a corporate provided model with our company values and policies as the context?
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+Yes; when use cases warrant a custom solution, Bounteous can implement grounding patterns — such as retrieval-augmented generation (RAG), system prompt engineering, and policy-aware context injection — that allow pre-trained models to operate against an Amtrak-provided knowledge base encoding Amtrak's values, policies, and approved content, implemented within Amtrak's GCP environment (for example, using Vertex AI with Amtrak-curated data sources) so that model outputs are consistently grounded in Amtrak's authoritative context.
+
+### Does your AI Subsystem generate confidence scoring?
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+When use cases warrant, Bounteous can implement confidence scoring within custom-built agents and AI components — leveraging native capabilities of Amtrak's licensed tools and GCP services (such as Vertex AI) where available, and supplementing with techniques such as model-reported probabilities, self-evaluation prompts, or secondary evaluator models — with the specific approach determined by the use case and its tolerance for uncertainty.
+
+### Does your AI Subsystem contain processes to obfuscate, anonymize, or mask any sensitive information such as Customer PII, HIPAA, or PCI identifiers.
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+When use cases involve sensitive information, Bounteous can implement obfuscation, anonymization, and masking controls — such as pre-processing redaction of PII, PHI, or PCI identifiers before model invocation, tokenization of sensitive fields, and policy-based output filtering — using capabilities native to Amtrak's licensed tools and GCP services (such as Cloud DLP and Vertex AI controls), with the specific approach determined by the data classification and regulatory requirements of each use case.
+
+### For any AI processing done by third-party vendors, describe the agreements you have with them that set out who is responsible, what their obligations are, and how they protect our data.
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+Bounteous is not introducing third-party AI vendors into this engagement; all AI processing will occur within Amtrak's existing licensed tools and GCP environment, meaning the governing agreements, responsibilities, and data protection obligations are those already established between Amtrak and its respective software and cloud providers.
+
+### Provide a short list of medium or large size US clients currently in production with your product.
+- category: AI Questions
+- source: Amtrak Vendor Assessment RFP
+- last_updated: 2026-04-01
+- links: —
+
+Bounteous is not bringing a proprietary product or custom AI solution to this engagement, and therefore does not have a production client list to provide for a specific offering; however, if helpful, Bounteous can share a list of medium and large US clients for whom we have delivered AI and generative AI-based solutions in production.

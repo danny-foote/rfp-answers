@@ -1,6 +1,6 @@
 # Experience Design
 
-_47 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
+_67 entries. Maintained by the questionnaire-to-rfp-answers skill. Do not edit by hand._
 
 ### Customer Journey Mapping examples
 - category: Customer Journey Mapping
@@ -166,6 +166,7 @@ We work closely with stakeholders to provide prototypes, mood boards, UI designs
 - source: Rockwell
 - last_updated: 2026-05-29
 - links: Accessibility Audit Overview
+
 Heather’s Accessibility overview slide deck ((as a PDF) for an internal L&L, goes into more detail on what web accessibility entails and why it matters)
 Bounteous Accessibility Experience/Overview
 
@@ -273,6 +274,9 @@ Refer to these slides here
 ### Describe how you work with other 3rd party design (UX/UI) experience agencies / vendors
 - category: Delivery
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -284,6 +288,9 @@ Bounteous partnered with One Design Company on a replatform and redesign of the 
 ### Describe your experience with UI/UX design.
 - category: Content and Creative Development
 - source: Shake Shack
+- last_updated: 
+- links: 
+
 Jan 2023
 - last_updated: 2026-05-29
 - links: 
@@ -301,7 +308,10 @@ Since the early pandemic, our experience design team has worked directly with Sh
 
 ### Experience design and creative services (UI/UX/production design).
 - category: Capabilities
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -318,7 +328,10 @@ Content Strategy​: We plan, create, deliver, and govern meaningful content tha
 
 ### Solution design.
 - category: Solution Design
-- source: KFC Global RFP 
+- source: KFC Global RFP
+- last_updated: 
+- links: 
+
 March 2023
 - last_updated: 2026-05-29
 - links: 
@@ -414,6 +427,11 @@ Integrating user testing into our design process allows us to collect user feedb
 • Allows us to address issues and iterate ahead or early in development, reduce development and redesign costs.
 
 ### Provide a detailed summary of the proposed approach to content transformation, including project plan and a detailed resourcing plan (per the RFP requirements it is expected that the successful vendor will provide resources for content migration/population in the destination Digital Experience Platform). Please also include detail on the proposed order in which the in-scope sites should be migrated. The proposed approach should describe the end to end process for combining the list of in scope websites into one future state web property, including at a minimum the following steps:
+- category: 
+- source: 
+- last_updated: 
+- links: 
+
 a) Content audit/inventory 
 b) Content assessment/triage
 c) Information Architecture Development
@@ -517,6 +535,9 @@ Figma
 
 ### How do you ensure you incorporate user experience (UX) and usability best practices? How do you approach user research and user testing?
 - category: UX & Usability Best Practices
+- source: 
+- last_updated: 
+- links: 
 
 User Research & Testing
 - source: Carrier RFP
@@ -923,3 +944,169 @@ Design Quality Assurance: To proactively manage design quality, our design leads
 4. Design QA discrepancies are clearly documented in Jira and managed through tickets.
 5. Prioritization criteria is used for addressing bugs and issues found, considering severity, impact on user experience, and development effort.
 6. Retesting and validating fixes are carried out through established processes.
+
+### Describe your capabilities in CRM creative strategy, email best practices, messaging guidance, copywriting, email design, modular email systems, personalization, dynamic content, creative testing, versioning, production support, and direct mail creative support. Explain how you work when creative development is handled outside your organization and how you translate CRM strategy into actionable creative requirements.
+- category: CRM creative strategy and production flexibility
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Our creative capability covers CRM creative strategy, email best practices, messaging guidance, copywriting, email design, modular/reusable email systems, personalization and dynamic content, creative testing, versioning, and production support, sized as a supporting capability rather than a full in-house creative department which is consistent with the flexibility this RFP asks for.
+
+When creative is developed outside Bounteous (by internal client resources, freelancers, or another agency), we translate CRM strategy into a structured creative brief covering audience context, journey context, messaging objective, personalization requirements, channel requirements, technical requirements (specs, dynamic-content variables), and testing requirements so external creative partners receive the same inputs our own team would work from, keeping execution consistent regardless of who produces the asset.
+
+### Describe your process for learning and operationalizing a brand's voice, tone, value proposition, audience language, approved claims, and creative guardrails (incorporating guidelines, prior creative, research, performance data; adapting voice by audience/lifecycle/channel; consistency across agency/internal/freelance resources; AI for concepting, copy, modular content, personalization, versioning, testing; preventing generic AI output; capturing creative learnings). Provide an example showing how your team learned a brand and translated that into effective CRM creative.
+- category: Brand intelligence, voice and AI-enabled creative
+- source: Aptive CRM Strategic Services RFP
+- last_updated: 2026-09-30
+- links: —
+
+Brand voice and tone are learned from the client's own approved materials including brand guidelines, prior creative, customer research, performance data, and stakeholder feedback and captured as a living reference the team (and any AI tooling) works from, and revisited as new performance data comes in. Voice adapts by audience, lifecycle stage, and channel (a win-back message reads differently than an onboarding message) within a shared set of guardrails, so tone flexes without brand consistency breaking down. The same reference keeps output consistent when work is split across agency, internal, and freelance resources.
+
+AI supports concepting, copy variants, modular content assembly, personalization, versioning, and creative testing, always grounded in that same brand/customer intelligence. This control keeps AI output from drifting generic, repetitive, or off-brand.
+
+Client Example: With CIT Bank, brand voice was built directly from the client's own email performance rather than from guidelines alone. Reviewing key add to your account email journeys alongside their campaign data surfaced what was actually driving engagement, and that analysis was distilled into six brand guiding principles grounded in results rather than aspiration, including "Frictionless first" (a sharper reframing of "minimize the distance between attention and action" once testing showed the simpler version performed better), plus six tactical creative best practices spanning email, paid social, organic social, and display. Paid and organic social required distinct messaging even on the same platform, so that distinction was documented as its own guardrail rather than left to individual judgment. Those principles are now the working reference for CIT's next creative cycle: a rate-boost campaign, and the next round of ads and email, are being built directly from that same brand intelligence rather than from a blank brief. That's the "living reference" model in practice, the guardrails get sharper and more specific with each round rather than being rewritten from scratch, so CRM output stays on-brand while compounding in effectiveness.
+
+### Explain how mobile-first design principles are incorporated throughout the project lifecycle. Describe how mobile usability, page speed, navigation, local search behavior, click-to-call actions, lead forms, and conversion paths are optimized specifically for mobile users.
+- category: Mobile-first design
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+Mobile-first means we design for the hardest case first: one hand, a slow connection, and someone who needs an answer now. We then scale up to larger screens. We apply this at every phase, not only in visual design. Across the lifecycle Discovery: We analyze traffic, search behavior, and conversion gaps by device, so mobile priorities come from data. Strategy and design: Wireframes and prototypes start on mobile, with content prioritized for a small screen. Design system components are specified for touch use and performance budgets from the outset. Build: We build lightweight, server-rendered pages with minimal JavaScript, optimized images, lazy loading, and CDN delivery. QA and launch: We test on real iOS and Android devices and major browsers, with throttled 4G, against agreed performance targets. Post-launch: We monitor mobile behavior and performance and run mobile-specific tests in the ongoing optimization program. Usability, navigation, and speed Navigation is simple and thumb-f…
+
+### Describe your design system approach.
+- category: Design systems
+- source: Fortidia PostNet Website Redesign RFP
+- last_updated: 2026-10-01
+- links: —
+
+We treat the design system as a product. It is the shared foundation that lets design, development, and content teams build consistent, accessible, high-performing experiences quickly, and keeps them that way as the site grows. What it includes Foundations (design tokens): Color, typography, spacing, grid, elevation, iconography, and motion are defined once and shared between design and code, so brand changes propagate everywhere. Components: Navigation, cards, forms, calls to action, location modules, review blocks, and other reusable pieces. Each is documented with usage guidance, variants, states, and content rules. Patterns and templates: Page-level patterns for key journeys, such as location pages, service pages, landing pages, and lead forms, so teams assemble pages from tested parts. Content guidelines: Voice, tone, and microcopy standards that keep content consistent across editors. How we build it Start from the brand and the journeys. We audit existing assets and the highest-…
+
+### If your company is providing a member-facing product or service via a website, does that website conform to WCAG 2.2 standards?
+- category: Accessibility
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+We will be following WCAG 2.2 best practices during the implementation of BECU.org.
+
+### Provide three examples of prior experience with Design System integrations into DXP or CMS implementations that reference coded components, not just UI branding alignment.
+- category: Technical requirements
+- source: BECU PaaS & CMS RFP 7166110
+- last_updated: 2026-02-01
+- links: —
+
+Please see our supplemental response for a full breakdown of our JPMC, Chico's, Fiserv and CIT Bank implementation and digital transformation case studies. All these engagements included Design System integrations into implemented DXP solutions.
+
+### Comply with accessibility expectations (e.g., Section 508 / EU e-accessibility) where applicable.
+- category: User interface & adoption
+- source: IQVIA Adobe B2B CJM RFP
+- last_updated: 2026-05-01
+- links: —
+
+[Adobe's answer, not Bounteous's] Yes. Adobe publishes accessibility-related information and product conformance resources where applicable. Product-specific accessibility assertions should be validated against the most current customer-facing Adobe accessibility materials.
+
+### Site-wide information architecture and navigation/taxonomy review across all brand storefronts (Justrite, Eagle, Checkers, NoTrax)
+- category: Pillar 1 Experience & IA - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We begin with a full-site crawl and content assessment across the site to capture the URL inventory and navigation structure, and to document other key points of content considerations (what content is diplayed, how it is displayed, cross linking, etc.). We also hold stakeholder interviews to understand content challenges, opportunities, needs, and gaps, and compare that against how customers actually search. Alongside user/customer insights, the auditing process sets us up for site structure/AI and content recommendtaions, including navigation label changes and content additions and removals. The site structure/IA recommendations will be based on considerations for site scalability and future localization (as businesses and gbrands are acquired, for example). Tools/Methodology: Screaming Frog
+
+### Category and product detail page (PDP) UX audit: search, filtering, variant/configuration selection, presentation of compliance/spec information, and content hierarchy
+- category: Pillar 1 Experience & IA - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We will evaluate category and product detail page (PDP) experiences to understand how effectively customers can search, filter, compare, configure, and evaluate products. The assessment will review search and filtering, product variants and configuration, presentation of compliance and specification information, and overall content hierarchy to identify friction points that impact product discovery and decision-making. Where available, we will validate findings against site analytics and user behavior to prioritize recommendations based on business impact.
+
+### Identify dead-end pages, high-traffic content that does not guide users to a product or conversion path, disconnected educational/compliance content, weak internal linking, and missed paths to quote, purchase, distributor handoff, contact, document download, or sales support
+- category: Pillar 1 Experience & IA - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. The content audit process, alongside the consideration of page analytics and engagement data, will involve identifying current-state conversion paths, weak internal linking, and high-traffic content with weak "next-best steps," and opportunities to organize and connect content across the site in order to achieve the kinds of engagement and conversion the business wants. The output also identifies dead-ends and missed paths to quote, purchase, distributor handoff, or document download.
+
+### Journey mapping for key personas (e.g., safety/EHS officer, procurement or distributor buyer, engineer researching a compliance standard)
+- category: Pillar 1 Experience & IA - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We will validate up to four priority personas through stakeholder and customer interviews, supported by GA4 path and funnel analysis. Journey maps will document how each audience discovers, evaluates, and acts on product information across key paths, while identifying friction points, unmet needs, and missed conversion opportunities. Combining qualitative insight with behavioral data ensures the journeys reflect both what customers say and what they actually do.
+
+### Mobile experience and accessibility conformance (WCAG 2.2 AA)
+- category: Pillar 1 Experience & IA - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We will assess priority page types and customer journeys across mobile and desktop, with particular focus on navigation, search, filtering, product evaluation, forms, and checkout-related interactions. Accessibility will be evaluated against WCAG 2.2 AA through a combination of automated testing and expert review, including keyboard access, focus order, contrast, form usability, responsive behavior, and screen-reader considerations. Findings will be prioritized based on severity, customer impact, and remediation effort.
+
+### Content governance, content model, and localization approach across brands and regions
+- category: Pillar 1 Experience & IA - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We make content governance recommendations based on a thorough understanding of the current teams who influence, create, manage, and otherwise depend on content relevant to the website, as well as the data and information relevant to the website. This knowledge, alongside an understanding of what works well and what doesn't work well with teams and processes, grounds our recommendations. The recomendations may include visual models representing how teams should interact with the site and how information and data should flow across the site in order to minimize redundancy, inefficiencies, difficulties, etc.
+
+### On-site search and faceted navigation effectiveness
+- category: Pillar 1 Experience & IA - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. The on-site search and faceted navigation assessment, alongside the consideration of search-query data and site analytics, will involve evaluating search-result relevance, terminology, zero- and low-result searches, filtering logic, attribute consistency, and filter usability. The process will identify where search, category navigation, and product data create confusion or prevent customers from narrowing a broad need or technical requirement to the right product. The output will prioritize opportunities to improve product findability, reduce friction, and help customers make product decisions more efficiently.
+
+### Benchmarking against best-in-class B2C / industrial e-commerce experiences
+- category: Pillar 1 Experience & IA - Required analysis
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. The benchmarking process will involve evaluating up to four relevant B2B, B2C, and industrial ecommerce experiences against the same criteria used to assess Justrite. The review will focus on how leading organizations support product discovery, navigation, search, filtering, category and PDP experiences, compliance content, and conversion paths. The output will identify proven patterns and approaches that may be adapted to Justrite's audience, catalog complexity, and multi-brand business model.
+
+### Does the current IA reflect how customers actually shop (by hazard type, compliance standard, industry, or task) or how the organization is structured internally?
+- category: Pillar 1 Experience & IA - Question to answer
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. This question is answered by setting the current-state navigation structure against the persona-driven needs and search behavior from our journey-mapping work and from any currently existing customer insights.
+
+### Where specifically is new information architecture and design required, and what is the recommended target model?
+- category: Pillar 1 Experience & IA - Question to answer
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. We identify if changes to the site structure/IA are required by considering the following inputs: the current-state site structure and content considerations from the content audit, behavioral evidence from analytics, inputs from SEO/AEO, the mental models surfaced in customer interviews and journey mapping, our competitive assessment, and content needs as defined by the business. We make site structure recommendations upon consideration of all of these factors, along with any new content models required by changes in the IA.
+
+### What are the specific gaps in customer journeys that need to be addressed, and what is the criticality of them (e.g., product discovery, business discovery, checkout, etc.)?
+- category: Pillar 1 Experience & IA - Question to answer
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. This question will be answered through persona-based journey mapping, supported by interviews, analytics, and findings from the broader experience audit. Gaps across product discovery, product evaluation, business and brand discovery, distributor handoff, etc will be identified and ranked based on customer impact, business value, frequency, and severity. This will allow Justrite to distinguish immediate conversion barriers from longer-term experience improvements.
+
+### Proposed designs/wireframes for any new or significantly changed UIs (to be done post-alignment on most critical items)
+- category: Pillar 1 Experience & IA - Deliverable
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. Following alignment with Justrite on the highest-priority findings, we will translate selected recommendations into up to three page-type wireframes or visual concepts. These concepts will illustrate the intended future-state experience, demonstrate how the recommendation could work in practice, and support leadership alignment around potential implementation. The selected page types will be confirmed collaboratively based on business impact and the findings of the audit.
+
+### Proposed design for a 'home page' / 'starting page' / 'info.justrite.com' allowing visibility of all brands and a seamless experience into brand ecommerce sites (site currently has no home page)
+- category: Pillar 1 Experience & IA - Deliverable
+- source: Justrite Website Audit & Strategy RFP
+- last_updated: 2026-07-01
+- links: —
+
+Capability: Yes. The multi-brand home/gateway page will be considered as one of the priority concepts developed following alignment on the audit findings. The concept will draw from customer journey needs, information architecture and taxonomy recommendations, brand relationships, and relevant benchmark patterns. It will demonstrate how Justrite can introduce the broader organization, help users understand where to begin, and provide clear pathways into the appropriate brand, product category, educational content, or ecommerce experience.
